@@ -1,0 +1,91 @@
+{
+  "modelo": "Regresión logística con regularización L2 (numpy, IRLS)",
+  "objetivo": "Probabilidad de que un afiliado deje de renovar en el ciclo",
+  "fecha_corte": "2026-12-11",
+  "ejemplos": 516,
+  "perdidas_2026": 42,
+  "vigentes": 474,
+  "tasa_base": 0.081,
+  "auc_validacion_cruzada": 0.812,
+  "captura_top20": 0.571,
+  "umbral_alto": 0.163,
+  "umbral_medio": 0.081,
+  "variables": [
+    {
+      "variable": "asistencias",
+      "descripcion": "Asistencias en los 60 días previos (log)",
+      "coeficiente": -0.48,
+      "razon_de_odds_por_desv": 0.619,
+      "media": 0.36
+    },
+    {
+      "variable": "personas",
+      "descripcion": "Personas distintas que participaron en los 60 días previos (log)",
+      "coeficiente": -0.383,
+      "razon_de_odds_por_desv": 0.682,
+      "media": 0.347
+    },
+    {
+      "variable": "lineas",
+      "descripcion": "Líneas de la oferta usadas en los 60 días previos",
+      "coeficiente": 0.003,
+      "razon_de_odds_por_desv": 1.003,
+      "media": 0.421
+    },
+    {
+      "variable": "asistencias_previas",
+      "descripcion": "Asistencias en 2026 antes de esa ventana (log)",
+      "coeficiente": -0.59,
+      "razon_de_odds_por_desv": 0.554,
+      "media": 0.642
+    },
+    {
+      "variable": "respondio_encuesta",
+      "descripcion": "Respondió alguna encuesta en 2026",
+      "coeficiente": -0.466,
+      "razon_de_odds_por_desv": 0.628,
+      "media": 0.074
+    },
+    {
+      "variable": "en_comunidades",
+      "descripcion": "Participa en comunidades",
+      "coeficiente": -0.481,
+      "razon_de_odds_por_desv": 0.618,
+      "media": 0.612
+    },
+    {
+      "variable": "nivel_superior",
+      "descripcion": "Nivel Crecer o Liderar",
+      "coeficiente": 0.371,
+      "razon_de_odds_por_desv": 1.45,
+      "media": 0.19
+    },
+    {
+      "variable": "persona_natural",
+      "descripcion": "Membresía de persona natural",
+      "coeficiente": 0.347,
+      "razon_de_odds_por_desv": 1.415,
+      "media": 0.045
+    },
+    {
+      "variable": "consultora",
+      "descripcion": "Es consultora",
+      "coeficiente": 0.295,
+      "razon_de_odds_por_desv": 1.343,
+      "media": 0.24
+    },
+    {
+      "variable": "antiguedad",
+      "descripcion": "Años como afiliada (máx. 10)",
+      "coeficiente": -0.592,
+      "razon_de_odds_por_desv": 0.553,
+      "media": 4.978
+    }
+  ],
+  "intercepto": -3.354,
+  "limitaciones": [
+    "Solo hay 2026 con asistencia: el modelo aprende de un año y de pocas pérdidas.",
+    "El CRM no registra la fecha de cancelación; se usa la fecha de expiración como fin de la membresía.",
+    "Mide asociación, no causa: sirve para priorizar a quién contactar, no para explicar por qué se van."
+  ]
+}

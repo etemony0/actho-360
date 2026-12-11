@@ -1,0 +1,22 @@
+# Dependencias
+node_modules/
+
+# Datos generados en uso por la app (gestiones, auditoría) y ETL temporal
+app/logs/
+app/datos_app/
+.modelo_datos_nuevo/
+app/.modelo_datos_nuevo/
+
+# Python
+__pycache__/
+*.pyc
+
+# Archivos temporales de Office / sistema
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secretos
+.env
+.env.*

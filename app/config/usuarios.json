@@ -1,0 +1,107 @@
+{
+  "nota": "Contraseñas cifradas con scrypt. Cambiarlas con: npm run usuario -- <usuario> <clave>",
+  "usuarios": [
+    {
+      "usuario": "direccion",
+      "nombre": "Dirección Ejecutiva",
+      "rol": "direccion",
+      "activo": true,
+      "sal": "3858e4003caec3220be439c2b5de5baa",
+      "hash": "c6397d4961f9df37a069cecb557d86af5e211433a48ad08fce394d36200f0729c171b95bf507911a68e0ce26d290d44e123e82a0ddccf55c83748a64e19e4bd9"
+    },
+    {
+      "usuario": "junta",
+      "nombre": "Junta Directiva",
+      "rol": "junta",
+      "activo": true,
+      "sal": "f9c673a493b48e40965a621706bdf0fc",
+      "hash": "5af29cabd77d8042d031926f81b65de4f38b0d0eaa0aac687a4a1a2317d5ba79a97d238ed5019ebf57c268cb5c4a9f0e47b007a16adb5cb43a44d12858b3919e"
+    },
+    {
+      "usuario": "comercial",
+      "nombre": "Gerencia Comercial",
+      "rol": "comercial",
+      "activo": true,
+      "sal": "78e87d02a71f3ca73cc5d019ccd73f4e",
+      "hash": "29270dc347355a162626107e98acf12e071d92ccf696816d3177c6e07b94a306c718a618aa98442231a9df36394791e6816a47c8e91c2c48bbaf4b926d70587a"
+    },
+    {
+      "usuario": "kam.a",
+      "nombre": "Ejecutiva KAM A",
+      "rol": "ejecutiva",
+      "kam": "KAM A",
+      "activo": true,
+      "sal": "277f50e968a2c485fb4727348c7cf1a7",
+      "hash": "73f9d454b612b4112f5d40b36fc66077efa92bf5dab5f0afd0c0204f53507e2ccc6400eeac1aabd70e0cbc6243d687243894d6a5fb5580e9103a0438005e5000"
+    },
+    {
+      "usuario": "kam.b",
+      "nombre": "Ejecutiva KAM B",
+      "rol": "ejecutiva",
+      "kam": "KAM B",
+      "activo": true,
+      "sal": "59db70cae7ca69e40cfbc80e2144dcf5",
+      "hash": "a24137ee79928c4fbcac42c2815791ad2d099d432d530fa727fe2a4605ee2a0d1881b0d277a3036bb8cc17f20b5ade7d38fd2ae176768db7572732ad41226a8b"
+    },
+    {
+      "usuario": "kam.c",
+      "nombre": "Ejecutiva KAM C",
+      "rol": "ejecutiva",
+      "kam": "KAM C",
+      "activo": true,
+      "sal": "be62854420068fd8f9864a3e9cd30e8a",
+      "hash": "6ae29a9dbc7495f6d3b9400f2fa134d1a587f67a3dd748a53d27529654e69d05bf0c0b95f5618b757caa2a610f22d20ab8cc571eb2e0e7adba0713640d2c8254"
+    },
+    {
+      "usuario": "kam.d",
+      "nombre": "Ejecutiva KAM D",
+      "rol": "ejecutiva",
+      "kam": "KAM D",
+      "activo": true,
+      "sal": "0442ffe2bfd6aaf1b3f018d1627f632e",
+      "hash": "78db7efee2452627a62b1838ff19e2b52149f61897a0a71f218eee6b18bb434c5daa0d5bd88cbbb34a10b3fd7d0b534c29c1349d270d75674203628b7aa2c032"
+    },
+    {
+      "usuario": "kam.e",
+      "nombre": "Ejecutiva KAM E",
+      "rol": "ejecutiva",
+      "kam": "KAM E",
+      "activo": true,
+      "sal": "5976947b11cd8d2dcbfe91ea252c4760",
+      "hash": "1d39cd8d49574a81ca68adc1c48c1150ff3d2a76787af98a6203ca11b8f33908ded539b5952edda63660ab6258be64ee25cb66928a72be5928a474c50071b403"
+    },
+    {
+      "usuario": "kam.f",
+      "nombre": "Ejecutiva KAM F",
+      "rol": "ejecutiva",
+      "kam": "KAM F",
+      "activo": true,
+      "sal": "bd2b54eda9d612209a28a8cfc85da4e7",
+      "hash": "80132e1eda23710fc029d030da740af1024d198708876ef04a5297965089d6ddc826f9c4f22de4e786d2e03462bc38bdcc94f8d63f455a13bda98ae76cb571b7"
+    },
+    {
+      "usuario": "experiencias",
+      "nombre": "Experiencias y Eventos",
+      "rol": "experiencias",
+      "activo": true,
+      "sal": "17e595483dc727f2e1bea1258dc46eee",
+      "hash": "9f13e1eaca8894344e667971b60e522d4d5039e1358f002c8d626290b26fd5009a6b268c57053be409c4d78968cfffc69fbfc194439e4e61316078c805b7e5f6"
+    },
+    {
+      "usuario": "comunicaciones",
+      "nombre": "Comunicaciones y Mercadeo",
+      "rol": "comunicaciones",
+      "activo": true,
+      "sal": "24ec2f071a118869e95a579885418dd7",
+      "hash": "500f1a91856827dad904fff0930cc4ec21f45b8ba3623016a0a9ee523ddff7b7d117c308f5d386a9ca95b07a39da1bc0bd1dceaade1a942e070c35ee95ea25a6"
+    },
+    {
+      "usuario": "datos",
+      "nombre": "Gobierno de Datos",
+      "rol": "datos",
+      "activo": true,
+      "sal": "1b42c95800aaa951373073664f3bed48",
+      "hash": "73f1e3df12f5f246d5eee2b25b7554cce73458aa6da81db11c6467c328cee5f3dba30df2e4223ecaf126b387b4e350a1ae35740ec815cd9361ba44b3f0da5fe1"
+    }
+  ]
+}

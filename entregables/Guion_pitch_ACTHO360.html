@@ -1,0 +1,355 @@
+<title>Guion del pitch ACTHO 360</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: una columna de lectura con una línea de tiempo proporcional arriba; cada bloque del pitch es una fila "decir | mostrar". */
+:root {
+  --bg: #f6f5fa; --surface: #ffffff; --ink: #1c1633; --muted: #5f5a73; --line: #e3dfee;
+  --accent: #5a1fc0; --accent-soft: #efe8fb; --warm: #e2560f; --warm-soft: #fdeee6; --ok: #11815f;
+  --say: #f3effc; --show: #eef6f6;
+  --display: "Sora", "Segoe UI", system-ui, sans-serif;
+  --body: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #14111d; --surface: #1d1929; --ink: #ece8f6; --muted: #a8a1bd; --line: #332d45;
+  --accent: #b291ff; --accent-soft: #2a2140; --warm: #ff8a4c; --warm-soft: #3a2418; --ok: #4fd1a5;
+  --say: #241d36; --show: #182629; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #14111d; --surface: #1d1929; --ink: #ece8f6; --muted: #a8a1bd; --line: #332d45;
+  --accent: #b291ff; --accent-soft: #2a2140; --warm: #ff8a4c; --warm-soft: #3a2418; --ok: #4fd1a5;
+  --say: #241d36; --show: #182629; color-scheme: dark; }
+
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 400 15px/1.6 var(--body); }
+.wrap { max-width: 1080px; margin: 0 auto; padding-block: 40px 80px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: flex; flex-direction: column; gap: 40px; }
+h1, h2, h3 { font-family: var(--display); margin: 0; text-wrap: balance; line-height: 1.2; }
+h1 { font-size: clamp(28px, 4.4vw, 42px); font-weight: 700; letter-spacing: -.01em; }
+h2 { font-size: 22px; font-weight: 700; }
+h3 { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+p { margin: 0; }
+ul, ol { margin: 0; padding-left: 20px; }
+li + li { margin-top: 6px; }
+code, kbd { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: .88em; background: var(--accent-soft); color: var(--accent); padding: 1px 6px; border-radius: 5px; }
+b { font-weight: 600; }
+.lede { color: var(--muted); max-width: 68ch; font-size: 16px; }
+header.top { display: flex; flex-direction: column; gap: 14px; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px; }
+.tag { font-size: 12px; font-weight: 600; padding: 4px 11px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
+.tag.warm { background: var(--warm-soft); color: var(--warm); }
+
+/* Línea de tiempo: el ancho de cada tramo es su duración real. */
+.timeline { display: flex; flex-direction: column; gap: 10px; }
+.bar { display: flex; gap: 3px; height: 46px; }
+.bar a { flex: var(--s) 1 0; min-width: 0; background: var(--accent); color: #fff; border-radius: 6px; padding: 5px 7px; text-decoration: none; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; }
+.bar a.demo { background: var(--warm); }
+.bar a span { font-size: 11px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar a small { font-size: 10px; opacity: .85; font-variant-numeric: tabular-nums; }
+.bar a:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: 12.5px; color: var(--muted); }
+.legend i { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+
+/* Bloques del pitch */
+.block { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 16px; scroll-margin-top: 16px; }
+.block-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 16px; }
+.time { font-family: var(--display); font-weight: 600; font-size: 14px; color: var(--accent); font-variant-numeric: tabular-nums; }
+.block.is-demo .time { color: var(--warm); }
+.who { font-size: 12.5px; color: var(--muted); }
+.who code { font-size: 12px; }
+.corto { font-size: 11.5px; font-weight: 600; padding: 2px 9px; border-radius: 999px; border: 1px solid var(--ok); color: var(--ok); margin-left: auto; }
+.corto.no { border-color: var(--line); color: var(--muted); }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 14px; }
+.say, .show { border-radius: 10px; padding: 16px 18px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.say { background: var(--say); }
+.show { background: var(--show); }
+.say blockquote { margin: 0; font-size: 15.5px; line-height: 1.65; }
+.say blockquote + blockquote { margin-top: 4px; }
+.show ol li::marker { color: var(--muted); font-weight: 600; }
+.keys { display: flex; flex-wrap: wrap; gap: 8px; }
+.key { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; font-size: 13px; }
+.key b { font-family: var(--display); color: var(--warm); margin-right: 4px; }
+.tip { font-size: 13px; color: var(--muted); border-left: 3px solid var(--line); padding-left: 10px; }
+
+/* Secciones de apoyo */
+section.part { display: flex; flex-direction: column; gap: 16px; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 14px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.card h4 { margin: 0; font-family: var(--display); font-size: 15px; font-weight: 600; }
+.card p { color: var(--muted); font-size: 14px; }
+.check { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.check li { display: grid; grid-template-columns: 22px 1fr; gap: 8px; margin: 0; }
+.check li::before { content: ""; width: 16px; height: 16px; border: 2px solid var(--accent); border-radius: 4px; margin-top: 3px; }
+.check li.pend::before { border-color: var(--warm); background: var(--warm-soft); }
+.table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: 12px; color: var(--muted); font-weight: 600; }
+tr:last-child td { border-bottom: 0; }
+.pend-txt { color: var(--warm); font-weight: 600; }
+@media (max-width: 640px) { .bar a span { display: none; } .bar { height: 30px; } .corto { margin-left: 0; } }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div class="meta"><span class="tag">Reto Estudia · ACTHO</span><span class="tag">10 minutos</span><span class="tag warm">Versión de 5 minutos marcada en cada bloque</span></div>
+    <h1>Guion del pitch ACTHO 360</h1>
+    <p class="lede">Qué decir y qué mostrar en cada momento. La idea central que debe quedar: <b>ACTHO no tiene un problema de satisfacción, tiene un problema de participación, y ahora puede ver a tiempo a quién llamar.</b> Las cifras son del corte del 28 de noviembre de 2026; las que dependen de la fecha están marcadas para revisarlas el día del pitch.</p>
+  </header>
+
+  <nav class="timeline" aria-label="Línea de tiempo del pitch">
+    <div class="bar">
+      <a href="#b1" style="--s:40"><span>Apertura</span><small>0:00</small></a>
+      <a href="#b2" style="--s:60"><span>El problema</span><small>0:40</small></a>
+      <a href="#b3" style="--s:40"><span>La respuesta</span><small>1:40</small></a>
+      <a href="#b4" class="demo" style="--s:90"><span>Demo Dirección</span><small>2:20</small></a>
+      <a href="#b5" class="demo" style="--s:110"><span>Demo Ejecutiva</span><small>3:50</small></a>
+      <a href="#b6" style="--s:60"><span>La alerta</span><small>5:40</small></a>
+      <a href="#b7" class="demo" style="--s:60"><span>Eventos y comunicaciones</span><small>6:40</small></a>
+      <a href="#b8" class="demo" style="--s:60"><span>Datos al día</span><small>7:40</small></a>
+      <a href="#b9" class="demo" style="--s:35"><span>Informe</span><small>8:40</small></a>
+      <a href="#b10" style="--s:45"><span>Cierre</span><small>9:15</small></a>
+    </div>
+    <div class="legend"><span><i style="background:var(--accent)"></i>Hablar (con pantalla de apoyo)</span><span><i style="background:var(--warm)"></i>Demo en vivo de la app</span></div>
+  </nav>
+
+  <!-- 1 -->
+  <article class="block" id="b1">
+    <div class="block-head"><span class="time">0:00 – 0:40</span><h2>Apertura: el gancho</h2><span class="corto">Va en la de 5 min</span></div>
+    <p class="who">Pantalla: la entrada de la app (<b>"Del dato al acto"</b>), sin haber ingresado.</p>
+    <div class="cols">
+      <div class="say"><h3>Qué decir</h3>
+        <blockquote>"ACTHO tiene 474 afiliados vigentes. En los últimos tres meses, solo 80 de ellos usaron algún servicio. Los otros 394 están pagando y no aparecen."</blockquote>
+        <blockquote>"Y en 33 días vencen 302 afiliaciones. La pregunta no es cuántos afiliados tiene ACTHO, es a cuáles va a perder y si se va a enterar a tiempo."</blockquote>
+      </div>
+      <div class="show"><h3>Qué mostrar</h3>
+        <ol><li>Solo la pantalla de entrada. Dejar que el título se lea.</li><li>No ingresar todavía: la primera imagen es la marca, no una tabla.</li></ol>
+        <div class="keys"><span class="key"><b>394</b>pagan y no participan</span><span class="key"><b>302</b>vencen al 31 dic</span></div>
+        <p class="tip">Revisar el día del pitch: "394", "80" y "33 días" cambian con la fecha. Están en la banda morada del Resumen.</p>
+      </div>
+    </div>
+  </article>
+
+  <!-- 2 -->
+  <article class="block" id="b2">
+    <div class="block-head"><span class="time">0:40 – 1:40</span><h2>El problema</h2><span class="corto">Va en la de 5 min (30 s)</span></div>
+    <p class="who">Pantalla: <code>direccion</code> → <b>Calidad de datos</b>.</p>
+    <div class="cols">
+      <div class="say"><h3>Qué decir</h3>
+        <blockquote>"La información de ACTHO vive en tres lugares que no se hablan: el CRM, los Excel de asistencia y las encuestas. Cada uno con su propia forma de escribir las cosas."</blockquote>
+        <blockquote>"Un ejemplo: la hoja que ACTHO usa para contar asistencias dice 1.285. Contando evento por evento, son 2.120. Hoy se está viendo el 60 % de la participación real."</blockquote>
+        <blockquote>"Encontramos 34 hojas de asistencia con 13 formatos distintos, tildes dañadas, empresas duplicadas, una fecha de afiliación en el año 2066, y lo más grave: el CRM no guarda cuándo ni por qué se va un afiliado."</blockquote>
+      </div>
+      <div class="show"><h3>Qué mostrar</h3>
+        <ol><li>Ingresar como <code>direccion</code> y abrir <b>Calidad de datos</b>.</li><li>Señalar la barra "Reglas aplicadas por fuente" y la regla 26 (hoja GENERAL).</li><li>No leer la tabla: basta con que se vea que son 35 problemas documentados.</li><li>Bajar al <b>Diccionario de datos</b>: escribir "ciudad" en el buscador y señalar "Descargar Excel".</li></ol>
+        <div class="keys"><span class="key"><b>1.285 → 2.120</b>asistencias reales</span><span class="key"><b>35</b>reglas de limpieza</span><span class="key"><b>13</b>formatos de asistencia</span></div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 3 -->
+  <article class="block" id="b3">
+    <div class="block-head"><span class="time">1:40 – 2:20</span><h2>La respuesta en una frase</h2><span class="corto">Va en la de 5 min</span></div>
+    <p class="who">Pantalla: el menú lateral de la app; en la entrada, la lista de usuarios por área.</p>
+    <div class="cols">
+      <div class="say"><h3>Qué decir</h3>
+        <blockquote>"ACTHO 360 une las tres fuentes con un código común por empresa y por persona, y le muestra a cada área solo lo que necesita para actuar: a la Junta, cómo va la meta; a cada ejecutiva, a quién llamar hoy y qué decirle."</blockquote>
+        <blockquote>"Y no hay que programar ni mantenerlo: ACTHO guarda los exportes en una carpeta y el tablero se actualiza solo."</blockquote>
+      </div>
+      <div class="show"><h3>Qué mostrar</h3>
+        <ol><li>Señalar el menú: Resumen, Renovación, Cartera, Eventos, Comunicaciones, Calidad, Gobierno, Informe.</li><li>Señalar abajo a la izquierda "Datos al … · se actualizan solos".</li></ol>
+      </div>
+    </div>
+  </article>
+
+  <!-- 4 -->
+  <article class="block is-demo" id="b4">
+    <div class="block-head"><span class="time">2:20 – 3:50</span><h2>Demo 1 · La Dirección ve la asociación</h2><span class="corto">Va en la de 5 min (1 min)</span></div>
+    <p class="who">Usuario: <code>direccion</code> → <b>Resumen</b>.</p>
+    <div class="cols">
+      <div class="say"><h3>Qué decir</h3>
+        <blockquote>"Esto es lo primero que ve la Dirección. Arriba, en una frase, cómo está la base hoy."</blockquote>
+        <blockquote>"Y este es el hallazgo más importante: de los afiliados activos, el 79 % asistió a algo este año. De los que cancelaron, solo el 17 %. Quien participa, se queda."</blockquote>
+        <blockquote>"Por eso la pregunta de la Dirección es qué cartera necesita atención. La de KAM B tiene 121 afiliados, 17 en riesgo alto, y solo el 7 % participó en los últimos tres meses."</blockquote>
+        <blockquote>"Y todo se filtra: si quiero ver solo los afiliados Crecer, hago clic aquí, y cambia todo el tablero."</blockquote>
+      </div>
+      <div class="show"><h3>Qué mostrar</h3>
+        <ol>
+          <li>Leer la banda morada (no los recuadros).</li>
+          <li>Bajar a <b>"Quien participa, se queda"</b>.</li>
+          <li>Señalar la fila de <b>KAM B</b> en "¿Qué cartera necesita atención?".</li>
+          <li>Clic en la barra <b>Crecer</b> (Afiliados por nivel): el tablero se filtra y el filtro queda morado arriba.</li>
+          <li>Clic en <b>Quitar filtros</b>.</li>
+        </ol>
+        <div class="keys"><span class="key"><b>79 % vs 17 %</b>activos vs cancelados</span><span class="key"><b>17</b>en riesgo alto en KAM B</span></div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 5 -->
+  <article class="block is-demo" id="b5">
+    <div class="block-head"><span class="time">3:50 – 5:40</span><h2>Demo 2 · La ejecutiva sabe a quién llamar</h2><span class="corto">Va en la de 5 min (1:30)</span></div>
+    <p class="who">Usuario: <code>kam.b</code> (en otra ventana, ya ingresada) → <b>Cartera y riesgo</b> → <b>Renovación</b>.</p>
+    <div class="cols">
+      <div class="say"><h3>Qué decir</h3>
+        <blockquote>"Ahora soy la ejecutiva de la cartera B. Solo veo mi cartera: el filtro de ejecutiva está bloqueado, y eso lo controla el servidor, no la pantalla."</blockquote>
+        <blockquote>"La lista ya está ordenada: primero los de riesgo alto que vencen antes. Abro el primero y tengo su historia con ACTHO, la próxima acción sugerida y el guion de la llamada, escrito con sus datos reales."</blockquote>
+        <blockquote>"Hago la llamada y la registro aquí mismo. Esto es nuevo para ACTHO: por primera vez queda la historia de cada renovación y el motivo de cada retiro."</blockquote>
+      </div>
+      <div class="show"><h3>Qué mostrar</h3>
+        <ol>
+          <li>Señalar el filtro <b>Ejecutiva: KAM B</b> bloqueado.</li>
+          <li>En <b>Cartera y riesgo</b>, abrir el primer afiliado: próxima acción (recuadro naranja) y <b>Guion de la llamada</b>.</li>
+          <li>Clic en <b>Registrar gestión</b> (recuadro "Renovación" de la ficha).</li>
+          <li>En Renovación: elegir <b>Contactado</b>, poner fecha de próximo contacto y una nota corta, y <b>Guardar gestión</b>.</li>
+          <li>Señalar que la barra y los contadores cambiaron.</li>
+        </ol>
+        <p class="tip">Tener la nota pensada antes: "Lo revisa con su jefe; volver a llamar el viernes".</p>
+      </div>
+    </div>
+  </article>
+
+  <!-- 6 -->
+  <article class="block" id="b6">
+    <div class="block-head"><span class="time">5:40 – 6:40</span><h2>La alerta de riesgo</h2><span class="corto no">Fuera de la de 5 min</span></div>
+    <p class="who">Usuario: <code>direccion</code> → <b>Resumen</b> → "Cómo se calcula el riesgo de no renovar" (abrirlo).</p>
+    <div class="cols">
+      <div class="say"><h3>Qué decir</h3>
+        <blockquote>"El semáforo no es una regla que inventamos. Es un modelo entrenado con las 42 empresas que dejaron de renovar en 2026, mirando lo que hicieron en los 60 días antes de decidir."</blockquote>
+        <blockquote>"Lo validamos con datos que el modelo no vio: el 20 % de afiliados que marca como más riesgosos concentró el 57 % de las pérdidas. Lo que más protege es asistir, que participen varias personas de la empresa y estar en las comunidades."</blockquote>
+        <blockquote>"Y lo vamos a poder comprobar: la pantalla de Renovación compara, en diciembre, quién se fue según el color que le dio el modelo."</blockquote>
+      </div>
+      <div class="show"><h3>Qué mostrar</h3>
+        <ol><li>Abrir el desplegable del modelo: AUC 0,81 y "57 %".</li><li>Señalar las barras: naranja sube el riesgo, morado lo baja.</li><li>Opcional: en <b>Renovación</b>, la tabla <b>"¿Acierta el semáforo?"</b>.</li></ol>
+        <div class="keys"><span class="key"><b>57 %</b>de pérdidas en el 20 % más riesgoso</span><span class="key"><b>0,81</b>AUC</span></div>
+        <p class="tip">No prometer que predice quién se va: ordena a quién llamar primero.</p>
+      </div>
+    </div>
+  </article>
+
+  <!-- 7 -->
+  <article class="block is-demo" id="b7">
+    <div class="block-head"><span class="time">6:40 – 7:40</span><h2>Demo 3 · Eventos y comunicaciones</h2><span class="corto no">Fuera de la de 5 min</span></div>
+    <p class="who">Usuario: <code>direccion</code> → <b>Eventos y satisfacción</b> → <b>Comunicaciones</b>.</p>
+    <div class="cols">
+      <div class="say"><h3>Qué decir</h3>
+        <blockquote>"Experiencias ve qué convoca: cada línea con sus asistencias, sus empresas y su satisfacción. La satisfacción es de 4,8 sobre 5; el problema no es la calidad de los eventos, es que no llegan a todos."</blockquote>
+        <blockquote>"Y para la agenda 2027, lo que más piden es legislación laboral e inteligencia artificial aplicada a talento humano."</blockquote>
+        <blockquote>"Comunicaciones deja de enviar lo mismo a todos: cada segmento es una lista lista para exportar, solo con contactos que autorizaron sus datos. Por ejemplo, 720 empresas no afiliadas ya vinieron a un evento: es la campaña de afiliación más fácil que tiene ACTHO."</blockquote>
+      </div>
+      <div class="show"><h3>Qué mostrar</h3>
+        <ol><li>En Eventos: clic en la tarjeta <b>Anticipar</b> (filtra todo) y otra vez para quitarlo.</li><li>Bajar a <b>Temas que piden</b>.</li><li>En Comunicaciones: clic en <b>Calificaron bajo</b> y luego en <b>Asistentes no afiliados</b>; señalar <b>Descargar CSV</b>.</li><li>Señalar <b>Oportunidades de crecimiento</b>.</li></ol>
+        <div class="keys"><span class="key"><b>4,8 / 5</b>satisfacción</span><span class="key"><b>720</b>no afiliados asistieron</span><span class="key"><b>105</b>ex afiliados siguen viniendo</span></div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 8 -->
+  <article class="block is-demo" id="b8">
+    <div class="block-head"><span class="time">7:40 – 8:40</span><h2>Demo 4 · Los datos se mantienen solos</h2><span class="corto">Va en la de 5 min (30 s)</span></div>
+    <p class="who">Usuario: <code>datos</code> (tercera ventana) → <b>Gobierno de datos</b>.</p>
+    <div class="cols">
+      <div class="say"><h3>Qué decir</h3>
+        <blockquote>"Esto es lo que hace que el tablero no muera en un mes. Cuando ACTHO guarda un exporte nuevo en la carpeta, la app lo detecta, limpia y une los datos y recalcula el riesgo en unos segundos. Si algo falla, sigue mostrando los datos anteriores y avisa."</blockquote>
+        <blockquote>"Cada área ve solo lo suyo y todo queda registrado: aquí aparece la gestión que acabamos de guardar como KAM B."</blockquote>
+      </div>
+      <div class="show"><h3>Qué mostrar</h3>
+        <ol><li>Clic en <b>Actualizar ahora</b> (tarda unos 10 segundos) mientras se habla.</li><li>Señalar la <b>matriz de acceso por área</b>.</li><li>En la auditoría, filtrar por <code>gestion_renovacion</code> y mostrar el registro de la demo 2.</li><li>Volver a la tabla de actualizaciones: aparece la que se acaba de hacer.</li></ol>
+        <p class="tip">Es más seguro "Actualizar ahora" que guardar un Excel en vivo (ese camino tarda unos 40 segundos).</p>
+      </div>
+    </div>
+  </article>
+
+  <!-- 9 -->
+  <article class="block is-demo" id="b9">
+    <div class="block-head"><span class="time">8:40 – 9:15</span><h2>El informe para la Junta</h2><span class="corto no">Fuera de la de 5 min</span></div>
+    <p class="who">Usuario: <code>junta</code> o <code>direccion</code> → <b>Informe Junta</b>.</p>
+    <div class="cols">
+      <div class="say"><h3>Qué decir</h3>
+        <blockquote>"Y la Junta no tiene que entrar al tablero si no quiere: con un clic descarga este informe, seis páginas, solo cifras agregadas y las decisiones que proponemos. Se escribe solo con los datos del día."</blockquote>
+      </div>
+      <div class="show"><h3>Qué mostrar</h3>
+        <ol><li>Recorrer rápido la portada ("Lo que la Junta debe saber") y la página 6 (propuestas).</li><li>Mencionar <b>Descargar PDF</b>; tener el PDF de <code>entregables/</code> abierto por si acaso.</li></ol>
+      </div>
+    </div>
+  </article>
+
+  <!-- 10 -->
+  <article class="block" id="b10">
+    <div class="block-head"><span class="time">9:15 – 10:00</span><h2>Cierre</h2><span class="corto">Va en la de 5 min</span></div>
+    <p class="who">Pantalla: volver al <b>Resumen</b> o a la entrada ("Del dato al acto").</p>
+    <div class="cols">
+      <div class="say"><h3>Qué decir</h3>
+        <blockquote>"ACTHO nos pidió seis cosas: un tablero que se use sin programar, un modelo de datos integrado, una vista por ejecutiva, una alerta de riesgo, un diagnóstico de calidad y recomendaciones de captura. Las seis están funcionando, y sumamos dos que no estaban en el pedido: el seguimiento de la renovación y el informe automático para la Junta."</blockquote>
+        <blockquote>"Pero lo importante no es el tablero. En 33 días vencen 302 afiliaciones. Con ACTHO 360, cada ejecutiva sabe desde mañana a quién llamar primero y qué decirle. Del dato al acto."</blockquote>
+      </div>
+      <div class="show"><h3>Qué mostrar</h3>
+        <ol><li>Quedarse en la pantalla de entrada mientras se dice la última frase.</li><li>Pausa y preguntas.</li></ol>
+      </div>
+    </div>
+  </article>
+
+  <!-- Entregables -->
+  <section class="part" id="entregables">
+    <h2>Dónde se ve cada entregable</h2>
+    <p class="lede">Para responder rápido si el jurado pregunta por un entregable puntual.</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Entregable del reto</th><th>Dónde mostrarlo</th><th>Bloque</th></tr></thead>
+      <tbody>
+        <tr><td>1. Tablero funcional con filtros</td><td>Toda la app; filtros arriba de cada vista (ejecutiva, nivel, tipo, sector, ciudad, tamaño; periodo en Eventos)</td><td>Demo 1</td></tr>
+        <tr><td>2. Modelo de datos integrado y actualizable</td><td>Gobierno de datos → Actualización; carpeta <code>modelo_datos/</code> (8 tablas, listas para Power BI)</td><td>Demo 4</td></tr>
+        <tr><td>3. Vista por ejecutiva</td><td>Usuario <code>kam.b</code>: Cartera, ficha y Renovación</td><td>Demo 2</td></tr>
+        <tr><td>4. Alerta de riesgo</td><td>Semáforo del Resumen y "Cómo se calcula el riesgo"</td><td>La alerta</td></tr>
+        <tr><td>5. Diccionario y diagnóstico de calidad</td><td>Calidad de datos: diagnóstico (35 reglas) y diccionario de las 166 columnas, con búsqueda y botón "Descargar Excel"; copia en <code>entregables/Diccionario_y_calidad_ACTHO360.xlsx</code></td><td>El problema</td></tr>
+        <tr><td>6. Recomendaciones de captura</td><td>Calidad de datos → Recomendaciones; página 6 del informe</td><td>El problema / Informe</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <!-- Preguntas -->
+  <section class="part" id="preguntas">
+    <h2>Preguntas probables del jurado</h2>
+    <div class="grid2">
+      <div class="card"><h4>¿Por qué no lo hicieron en Power BI?</h4><p>El reto dice "por ejemplo, Power BI". Elegimos una app porque permite tres cosas que Power BI no hace bien: que cada área vea solo lo suyo controlado en el servidor, que se actualice sola con los exportes y que las ejecutivas registren su gestión. Igual, el modelo de datos son 8 tablas listas para conectar a Power BI si ACTHO lo prefiere.</p></div>
+      <div class="card"><h4>¿Qué tan confiable es el modelo?</h4><p>Ordena bien: el 20 % más riesgoso concentró el 57 % de las pérdidas (AUC 0,81). Aprende de un solo año y de 42 pérdidas, así que sirve para priorizar a quién llamar, no para explicar por qué se van. En diciembre se comprueba en "¿Acierta el semáforo?".</p></div>
+      <div class="card"><h4>¿Cuál es la tasa de retención real?</h4><p>El CRM no guarda la fecha de cancelación, así que solo podemos decir que el 85 % de las afiliadas de enero sigue vigente. La renovación de diciembre todavía no está incluida; por eso construimos el seguimiento de renovación, que la va a medir de verdad.</p></div>
+      <div class="card"><h4>¿Por qué el NPS es tan alto si hay riesgo?</h4><p>Solo 41 respuestas traen la pregunta de recomendación, y quien responde es quien asiste. La satisfacción de quien va es alta; el problema son los que no van. Por eso la encuesta de 90 días es clave, y el tablero ya está listo para recibirla.</p></div>
+      <div class="card"><h4>¿Cómo protegen los datos personales?</h4><p>Los datos vienen anonimizados. Cada rol ve solo lo suyo, la Junta no ve empresas, Comunicaciones solo ve contactos que autorizaron sus datos y no ve el riesgo, y cada consulta y exportación queda en la auditoría.</p></div>
+      <div class="card"><h4>¿Qué necesita ACTHO para usarlo mañana?</h4><p>Un computador o servidor con la app, guardar los exportes en la carpeta de siempre y crear los usuarios reales. Nada más: no hay que correr scripts ni copiar datos a mano.</p></div>
+      <div class="card"><h4>¿Qué harían con más tiempo?</h4><p>Conectar directo a la API de Zoho, lanzar la encuesta de 90 días con código de empresa, mostrar la retención mes a mes y afinar la clasificación de temas (hoy el 24 % queda sin clasificar).</p></div>
+      <div class="card"><h4>¿Dónde está el filtro por periodo?</h4><p>En Eventos (desde y hasta), y altas y retiros se ven mes a mes en el Resumen. Los indicadores de afiliados son una foto de hoy, porque el CRM no guarda la historia de estados.</p></div>
+    </div>
+  </section>
+
+  <!-- Preparación -->
+  <section class="part" id="preparacion">
+    <h2>Antes de presentar</h2>
+    <div class="grid2">
+      <div class="card"><h4>El día anterior</h4>
+        <ul class="check">
+          <li>Abrir una vez el Excel del diccionario para mostrarlo si el jurado pregunta por el entregable 5.</li>
+          <li>Ensayar con cronómetro las dos versiones: 10 y 5 minutos.</li>
+          <li>Decidir quién habla y quién maneja la pantalla; con dos personas, el que habla no toca el mouse.</li>
+          <li>Generar de nuevo el PDF del informe con los datos del día.</li>
+        </ul></div>
+      <div class="card"><h4>30 minutos antes</h4>
+        <ul class="check">
+          <li>Encender la app: <code>cd app</code> y <code>npm run dev</code>. Ver que diga "Datos al" con la fecha de hoy.</li>
+          <li>Borrar <code>app/logs/auditoria.jsonl</code> para que la auditoría solo muestre lo de la demo.</li>
+          <li>Actualizar en este guion las cifras que dependen de la fecha (394, 80, 302, 33 días) leyendo la banda del Resumen.</li>
+          <li>Abrir tres ventanas, cada una con su usuario: Edge normal con <code>direccion</code>, Edge InPrivate con <code>kam.b</code> y otro navegador con <code>datos</code>. Una misma ventana solo guarda una sesión.</li>
+          <li>Zoom del navegador al 110–125 % para que se lea en el proyector.</li>
+        </ul></div>
+      <div class="card"><h4>Si algo falla</h4>
+        <ul class="check">
+          <li>Tener abierto el PDF de <code>entregables/</code>: cuenta la historia completa sin la app.</li>
+          <li>Si la app no responde, seguir con el PDF y decir "les muestro el informe que genera la app".</li>
+          <li>No improvisar guardar un Excel en vivo: usar "Actualizar ahora".</li>
+        </ul></div>
+      <div class="card"><h4>Después de la demo</h4>
+        <ul class="check">
+          <li>La gestión registrada en la demo queda guardada como dato real. Si no se quiere conservar, borrar <code>app/datos_app/renovacion/gestiones.jsonl</code>.</li>
+        </ul></div>
+    </div>
+  </section>
+</div>

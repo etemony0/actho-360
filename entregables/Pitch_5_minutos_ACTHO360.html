@@ -1,0 +1,244 @@
+<title>Pitch de 5 minutos ACTHO 360</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: una columna de lectura con una línea de tiempo proporcional arriba; cada bloque del pitch es una fila "decir | mostrar". */
+:root {
+  --bg: #f6f5fa; --surface: #ffffff; --ink: #1c1633; --muted: #5f5a73; --line: #e3dfee;
+  --accent: #5a1fc0; --accent-soft: #efe8fb; --warm: #e2560f; --warm-soft: #fdeee6; --ok: #11815f;
+  --say: #f3effc; --show: #eef6f6;
+  --display: "Sora", "Segoe UI", system-ui, sans-serif;
+  --body: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #14111d; --surface: #1d1929; --ink: #ece8f6; --muted: #a8a1bd; --line: #332d45;
+  --accent: #b291ff; --accent-soft: #2a2140; --warm: #ff8a4c; --warm-soft: #3a2418; --ok: #4fd1a5;
+  --say: #241d36; --show: #182629; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #14111d; --surface: #1d1929; --ink: #ece8f6; --muted: #a8a1bd; --line: #332d45;
+  --accent: #b291ff; --accent-soft: #2a2140; --warm: #ff8a4c; --warm-soft: #3a2418; --ok: #4fd1a5;
+  --say: #241d36; --show: #182629; color-scheme: dark; }
+
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 400 15px/1.6 var(--body); }
+.wrap { max-width: 1080px; margin: 0 auto; padding-block: 40px 80px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: flex; flex-direction: column; gap: 40px; }
+h1, h2, h3 { font-family: var(--display); margin: 0; text-wrap: balance; line-height: 1.2; }
+h1 { font-size: clamp(28px, 4.4vw, 42px); font-weight: 700; letter-spacing: -.01em; }
+h2 { font-size: 22px; font-weight: 700; }
+h3 { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+p { margin: 0; }
+ul, ol { margin: 0; padding-left: 20px; }
+li + li { margin-top: 6px; }
+code, kbd { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: .88em; background: var(--accent-soft); color: var(--accent); padding: 1px 6px; border-radius: 5px; }
+b { font-weight: 600; }
+.lede { color: var(--muted); max-width: 68ch; font-size: 16px; }
+header.top { display: flex; flex-direction: column; gap: 14px; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px; }
+.tag { font-size: 12px; font-weight: 600; padding: 4px 11px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
+.tag.warm { background: var(--warm-soft); color: var(--warm); }
+
+/* Línea de tiempo: el ancho de cada tramo es su duración real. */
+.timeline { display: flex; flex-direction: column; gap: 10px; }
+.bar { display: flex; gap: 3px; height: 46px; }
+.bar a { flex: var(--s) 1 0; min-width: 0; background: var(--accent); color: #fff; border-radius: 6px; padding: 5px 7px; text-decoration: none; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; }
+.bar a.demo { background: var(--warm); }
+.bar a span { font-size: 11px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar a small { font-size: 10px; opacity: .85; font-variant-numeric: tabular-nums; }
+.bar a:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: 12.5px; color: var(--muted); }
+.legend i { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+
+/* Bloques del pitch */
+.block { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 16px; scroll-margin-top: 16px; }
+.block-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 16px; }
+.time { font-family: var(--display); font-weight: 600; font-size: 14px; color: var(--accent); font-variant-numeric: tabular-nums; }
+.block.is-demo .time { color: var(--warm); }
+.who { font-size: 12.5px; color: var(--muted); }
+.who code { font-size: 12px; }
+.corto { font-size: 11.5px; font-weight: 600; padding: 2px 9px; border-radius: 999px; border: 1px solid var(--ok); color: var(--ok); margin-left: auto; }
+.corto.no { border-color: var(--line); color: var(--muted); }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 14px; }
+.say, .show { border-radius: 10px; padding: 16px 18px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.say { background: var(--say); }
+.show { background: var(--show); }
+.say blockquote { margin: 0; font-size: 15.5px; line-height: 1.65; }
+.say blockquote + blockquote { margin-top: 4px; }
+.show ol li::marker { color: var(--muted); font-weight: 600; }
+.keys { display: flex; flex-wrap: wrap; gap: 8px; }
+.key { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; font-size: 13px; }
+.key b { font-family: var(--display); color: var(--warm); margin-right: 4px; }
+.tip { font-size: 13px; color: var(--muted); border-left: 3px solid var(--line); padding-left: 10px; }
+
+/* Secciones de apoyo */
+section.part { display: flex; flex-direction: column; gap: 16px; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 14px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.card h4 { margin: 0; font-family: var(--display); font-size: 15px; font-weight: 600; }
+.card p { color: var(--muted); font-size: 14px; }
+.check { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.check li { display: grid; grid-template-columns: 22px 1fr; gap: 8px; margin: 0; }
+.check li::before { content: ""; width: 16px; height: 16px; border: 2px solid var(--accent); border-radius: 4px; margin-top: 3px; }
+.check li.pend::before { border-color: var(--warm); background: var(--warm-soft); }
+.table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: 12px; color: var(--muted); font-weight: 600; }
+tr:last-child td { border-bottom: 0; }
+.pend-txt { color: var(--warm); font-weight: 600; }
+@media (max-width: 640px) { .bar a span { display: none; } .bar { height: 30px; } .corto { margin-left: 0; } }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+</style>
+<div class="wrap">
+  <header class="top">
+    <div class="meta"><span class="tag">Reto Estudia · ACTHO</span><span class="tag">5 minutos</span><span class="tag warm">Unas 410 palabras: 3 min hablando y 2 min de demo</span></div>
+    <h1>Pitch de 5 minutos ACTHO 360</h1>
+    <p class="lede">Una sola idea de principio a fin: <b>ACTHO no tiene un problema de satisfacción, tiene un problema de participación, y ahora puede ver a tiempo a quién llamar.</b> Todo lo demás se dice solo si sobra tiempo. Las cifras son del 28 de noviembre de 2026; las marcadas con ⟳ cambian con la fecha y se leen en la banda morada del Resumen el día del pitch.</p>
+  </header>
+
+  <nav class="timeline" aria-label="Línea de tiempo del pitch">
+    <div class="bar">
+      <a href="#c1" style="--s:30"><span>Gancho</span><small>0:00</small></a>
+      <a href="#c2" style="--s:40"><span>Problema</span><small>0:30</small></a>
+      <a href="#c3" style="--s:30"><span>Respuesta</span><small>1:10</small></a>
+      <a href="#c4" class="demo" style="--s:60"><span>Demo Dirección</span><small>1:40</small></a>
+      <a href="#c5" class="demo" style="--s:70"><span>Demo Ejecutiva</span><small>2:40</small></a>
+      <a href="#c6" class="demo" style="--s:35"><span>Alerta y datos</span><small>3:50</small></a>
+      <a href="#c7" style="--s:35"><span>Cierre</span><small>4:25</small></a>
+    </div>
+    <div class="legend"><span><i style="background:var(--accent)"></i>Hablar</span><span><i style="background:var(--warm)"></i>Demo en vivo</span></div>
+  </nav>
+
+  <article class="block" id="c1">
+    <div class="block-head"><span class="time">0:00 – 0:30</span><h2>Gancho</h2></div>
+    <p class="who">Pantalla: la entrada de la app, "Del dato al acto". Todavía sin ingresar.</p>
+    <div class="cols">
+      <div class="say"><h3>Qué decir</h3>
+        <blockquote>"ACTHO tiene 474 afiliados. En los últimos tres meses, 394 no usaron ningún servicio ⟳: pagan y no aparecen."</blockquote>
+        <blockquote>"Y en 33 días ⟳ vencen 302 afiliaciones. La pregunta no es cuántos afiliados tiene ACTHO. Es a cuáles va a perder, y si se va a enterar a tiempo."</blockquote>
+      </div>
+      <div class="show"><h3>Qué mostrar</h3>
+        <ol><li>Solo la pantalla de entrada.</li><li>Pausa corta después de "a tiempo".</li></ol>
+        <div class="keys"><span class="key"><b>394</b>pagan y no participan</span><span class="key"><b>302</b>vencen al 31 dic</span></div>
+      </div>
+    </div>
+  </article>
+
+  <article class="block" id="c2">
+    <div class="block-head"><span class="time">0:30 – 1:10</span><h2>El problema</h2></div>
+    <p class="who">Pantalla: <code>direccion</code> → <b>Calidad de datos</b>.</p>
+    <div class="cols">
+      <div class="say"><h3>Qué decir</h3>
+        <blockquote>"Hoy esa respuesta no existe porque la información vive en tres lugares que no se hablan: el CRM, los Excel de asistencia y las encuestas."</blockquote>
+        <blockquote>"Un ejemplo: la hoja con la que ACTHO cuenta asistencias dice 1.285. Contando evento por evento, son 2.120. ACTHO está viendo apenas el 60 % de su participación. Encontramos 35 problemas de este tipo y cada uno quedó documentado."</blockquote>
+      </div>
+      <div class="show"><h3>Qué mostrar</h3>
+        <ol><li>Ingresar como <code>direccion</code> y abrir <b>Calidad de datos</b>.</li><li>Señalar la barra de reglas por fuente. No leer la tabla.</li></ol>
+        <div class="keys"><span class="key"><b>1.285 → 2.120</b>asistencias reales</span><span class="key"><b>35</b>problemas resueltos</span></div>
+      </div>
+    </div>
+  </article>
+
+  <article class="block" id="c3">
+    <div class="block-head"><span class="time">1:10 – 1:40</span><h2>La respuesta</h2></div>
+    <p class="who">Pantalla: el menú lateral.</p>
+    <div class="cols">
+      <div class="say"><h3>Qué decir</h3>
+        <blockquote>"ACTHO 360 une las tres fuentes con un código común por empresa y por persona. Cada área ve solo lo que necesita para actuar, y se actualiza sola: ACTHO guarda sus exportes en una carpeta y el tablero hace el resto."</blockquote>
+      </div>
+      <div class="show"><h3>Qué mostrar</h3>
+        <ol><li>Recorrer el menú con el cursor, sin hacer clic.</li><li>Señalar abajo a la izquierda: "Datos al … · se actualizan solos".</li></ol>
+      </div>
+    </div>
+  </article>
+
+  <article class="block is-demo" id="c4">
+    <div class="block-head"><span class="time">1:40 – 2:40</span><h2>Demo 1 · Lo que ve la Dirección</h2></div>
+    <p class="who">Usuario: <code>direccion</code> → <b>Resumen</b>.</p>
+    <div class="cols">
+      <div class="say"><h3>Qué decir</h3>
+        <blockquote>"Este es el hallazgo central: de los afiliados activos, el 79 % asistió a algo este año. De los que cancelaron, solo el 17 %. Quien participa, se queda."</blockquote>
+        <blockquote>"Por eso la Dirección ve de inmediato qué cartera necesita ayuda: la de KAM B tiene 17 afiliados en riesgo alto y solo el 7 % ⟳ participó en tres meses. Y todo se filtra con un clic."</blockquote>
+      </div>
+      <div class="show"><h3>Qué mostrar</h3>
+        <ol><li>Bajar a <b>"Quien participa, se queda"</b>.</li><li>Señalar la fila de <b>KAM B</b> en "¿Qué cartera necesita atención?".</li><li>Clic en la fila de KAM B: todo el tablero se filtra.</li></ol>
+        <div class="keys"><span class="key"><b>79 % vs 17 %</b>activos vs cancelados</span><span class="key"><b>17</b>en riesgo alto en KAM B</span></div>
+      </div>
+    </div>
+  </article>
+
+  <article class="block is-demo" id="c5">
+    <div class="block-head"><span class="time">2:40 – 3:50</span><h2>Demo 2 · La ejecutiva sabe a quién llamar</h2></div>
+    <p class="who">Usuario: <code>kam.b</code> (segunda ventana, ya ingresada) → <b>Cartera y riesgo</b> → <b>Renovación</b>.</p>
+    <div class="cols">
+      <div class="say"><h3>Qué decir</h3>
+        <blockquote>"Ahora soy la ejecutiva B. Solo veo mi cartera, ya ordenada: primero los de riesgo alto que vencen antes."</blockquote>
+        <blockquote>"Abro el primero: su historia con ACTHO, la próxima acción y el guion de la llamada, escrito con sus datos reales."</blockquote>
+        <blockquote>"Hago la llamada y la registro aquí. Por primera vez, ACTHO va a saber quién renovó, quién no y por qué."</blockquote>
+      </div>
+      <div class="show"><h3>Qué mostrar</h3>
+        <ol>
+          <li>Abrir el primer afiliado: recuadro naranja y <b>Guion de la llamada</b>.</li>
+          <li>Clic en <b>Registrar gestión</b>.</li>
+          <li>Elegir <b>Contactado</b>, poner una fecha y la nota "Lo revisa con su jefe", y <b>Guardar gestión</b>.</li>
+          <li>Señalar que la barra de avance cambió.</li>
+        </ol>
+        <p class="tip">Es el momento más importante de la demo: hacerlo sin prisa.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="block is-demo" id="c6">
+    <div class="block-head"><span class="time">3:50 – 4:25</span><h2>La alerta y los datos al día</h2></div>
+    <p class="who">Usuario: <code>direccion</code> → <b>Resumen</b> → "Cómo se calcula el riesgo".</p>
+    <div class="cols">
+      <div class="say"><h3>Qué decir</h3>
+        <blockquote>"El semáforo es un modelo entrenado con las 42 empresas que se fueron en 2026. Probado con datos que no había visto: el 20 % que marca como más riesgoso concentró el 57 % de las pérdidas."</blockquote>
+        <blockquote>"Y como el tablero se actualiza solo, ese semáforo se recalcula cada día."</blockquote>
+      </div>
+      <div class="show"><h3>Qué mostrar</h3>
+        <ol><li>Abrir el desplegable del modelo y señalar <b>57 %</b>.</li></ol>
+        <div class="keys"><span class="key"><b>57 %</b>de las pérdidas en el 20 % más riesgoso</span></div>
+        <p class="tip">Decir "ordena a quién llamar primero", nunca "predice quién se va".</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="block" id="c7">
+    <div class="block-head"><span class="time">4:25 – 5:00</span><h2>Cierre</h2></div>
+    <p class="who">Pantalla: volver a la entrada, "Del dato al acto".</p>
+    <div class="cols">
+      <div class="say"><h3>Qué decir</h3>
+        <blockquote>"ACTHO pidió seis entregables y los seis están funcionando: el tablero, el modelo de datos, la vista por ejecutiva, la alerta de riesgo, el diccionario con el diagnóstico de calidad y las recomendaciones de captura. Además sumamos el seguimiento de la renovación y el informe para la Junta."</blockquote>
+        <blockquote>"Pero lo importante no es el tablero. En 33 días ⟳ vencen 302 afiliaciones, y desde mañana cada ejecutiva sabe a quién llamar primero y qué decirle. Del dato al acto."</blockquote>
+      </div>
+      <div class="show"><h3>Qué mostrar</h3>
+        <ol><li>La pantalla de entrada mientras se dice la última frase.</li><li>Silencio de dos segundos y "¿Preguntas?".</li></ol>
+      </div>
+    </div>
+  </article>
+
+  <section class="part">
+    <h2>Si el tiempo no alcanza</h2>
+    <div class="grid2">
+      <div class="card"><h4>Vas tarde al minuto 2:40</h4><p>Saltar el bloque "La alerta y los datos al día". El modelo se explica en las preguntas.</p></div>
+      <div class="card"><h4>Vas tarde al minuto 4:00</h4><p>En el cierre, decir solo la última frase: "En 33 días vencen 302 afiliaciones… Del dato al acto."</p></div>
+      <div class="card"><h4>La demo falla</h4><p>Abrir el PDF del informe para la Junta (<code>entregables/</code>) y seguir el mismo orden: página 1 (hallazgos), página 3 (carteras), página 2 (renovación).</p></div>
+      <div class="card"><h4>Te sobra tiempo</h4><p>En la demo 1, abrir <b>Eventos y satisfacción</b>: satisfacción de 4,8 sobre 5 y "720 empresas no afiliadas ya vinieron a un evento".</p></div>
+    </div>
+  </section>
+
+  <section class="part">
+    <h2>Antes de empezar</h2>
+    <div class="card">
+      <ul class="check">
+        <li>App encendida desde tu terminal (<code>npm start</code>) y abierta en <code>http://localhost:3000</code>.</li>
+        <li>Dos ventanas ya ingresadas: <code>direccion</code> (normal) y <code>kam.b</code> (InPrivate).</li>
+        <li>Revisar las cifras ⟳ en la banda morada del Resumen y ajustarlas en el guion.</li>
+        <li>Zoom del navegador al 110–125 %.</li>
+        <li>PDF del informe abierto en segundo plano, por si falla la app.</li>
+        <li>Ensayar con cronómetro dos veces; la demo 2 es la que más se alarga.</li>
+      </ul>
+    </div>
+  </section>
+</div>

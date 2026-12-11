@@ -1,0 +1,22 @@
+{
+  "name": "actho-360",
+  "version": "1.0.0",
+  "description": "Tablero integral de afiliados ACTHO con acceso por área (gobierno de datos).",
+  "private": true,
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js",
+    "etl": "py ../etl/etl_actho.py",
+    "usuario": "node scripts/usuario.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@fontsource/poppins": "^5.2.7",
+    "d3": "7.9.0",
+    "express": "4.21.2"
+  }
+}

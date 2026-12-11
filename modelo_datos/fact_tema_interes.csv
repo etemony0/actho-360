@@ -1,0 +1,677 @@
+﻿id_respuesta,tema,origen,texto,id_empresa,id_persona,fuente
+PE-0002,Legislación laboral y reforma laboral,Selección en encuesta,Legislación laboral y reforma laboral,EMP-0204,P-00727,Post-evento (con NPS)
+PE-0002,"Nómina, compensación y beneficios",Selección en encuesta,"Nómina, compensación y beneficios",EMP-0204,P-00727,Post-evento (con NPS)
+PE-0002,Inteligencia artificial aplicada a talento humano,Selección en encuesta,Inteligencia artificial aplicada a talento humano,EMP-0204,P-00727,Post-evento (con NPS)
+PE-0002,Analítica de personas y datos en TH,Selección en encuesta,Analítica de personas y datos en TH,EMP-0204,P-00727,Post-evento (con NPS)
+PE-0003,Legislación laboral y reforma laboral,Selección en encuesta,Legislación laboral y reforma laboral,EMP-0204,P-02570,Post-evento (con NPS)
+PE-0003,"Nómina, compensación y beneficios",Selección en encuesta,"Nómina, compensación y beneficios",EMP-0204,P-02570,Post-evento (con NPS)
+PE-0004,"Nómina, compensación y beneficios",Selección en encuesta,"Nómina, compensación y beneficios",EMP-0156,P-02545,Post-evento (con NPS)
+PE-0004,Liderazgo y desarrollo de líderes,Selección en encuesta,Liderazgo y desarrollo de líderes,EMP-0156,P-02545,Post-evento (con NPS)
+PE-0005,Liderazgo y desarrollo de líderes,Selección en encuesta,Liderazgo y desarrollo de líderes,EMP-0827,P-01649,Post-evento (con NPS)
+PE-0005,Cultura organizacional y gestión del cambio,Selección en encuesta,Cultura organizacional y gestión del cambio,EMP-0827,P-01649,Post-evento (con NPS)
+PE-0005,Bienestar y salud mental en el trabajo,Selección en encuesta,Bienestar y salud mental en el trabajo,EMP-0827,P-01649,Post-evento (con NPS)
+PE-0005,Otro: Compensación,Selección en encuesta,"Otro, ¿cuál? - Compensación",EMP-0827,P-01649,Post-evento (con NPS)
+PE-0006,Cultura organizacional y gestión del cambio,Selección en encuesta,Cultura organizacional y gestión del cambio,EMP-0217,P-02558,Post-evento (con NPS)
+PE-0006,Analítica de personas y datos en TH,Selección en encuesta,Analítica de personas y datos en TH,EMP-0217,P-02558,Post-evento (con NPS)
+PE-0007,Inteligencia artificial aplicada a talento humano,Selección en encuesta,Inteligencia artificial aplicada a talento humano,EMP-0218,P-02553,Post-evento (con NPS)
+PE-0008,Liderazgo y desarrollo de líderes,Selección en encuesta,Liderazgo y desarrollo de líderes,EMP-0218,P-02537,Post-evento (con NPS)
+PE-0009,Inteligencia artificial aplicada a talento humano,Selección en encuesta,Inteligencia artificial aplicada a talento humano,EMP-0217,P-01780,Post-evento (con NPS)
+PE-0009,Liderazgo y desarrollo de líderes,Selección en encuesta,Liderazgo y desarrollo de líderes,EMP-0217,P-01780,Post-evento (con NPS)
+PE-0009,Cultura organizacional y gestión del cambio,Selección en encuesta,Cultura organizacional y gestión del cambio,EMP-0217,P-01780,Post-evento (con NPS)
+PE-0011,Bienestar y salud mental en el trabajo,Selección en encuesta,Bienestar y salud mental en el trabajo,EMP-1038,P-02886,Post-evento (con NPS)
+PE-0011,Gestión del desempeño,Selección en encuesta,Gestión del desempeño,EMP-1038,P-02886,Post-evento (con NPS)
+PE-0015,Analítica de personas y datos en TH,Selección en encuesta,Analítica de personas y datos en TH,EMP-0407,P-02507,Post-evento (con NPS)
+PE-0016,Analítica de personas y datos en TH,Selección en encuesta,Analítica de personas y datos en TH,EMP-0090,P-02888,Post-evento (con NPS)
+PE-0019,Legislación laboral y reforma laboral,Selección en encuesta,Legislación laboral y reforma laboral,EMP-0452,P-00444,Post-evento (con NPS)
+PE-0019,"Nómina, compensación y beneficios",Selección en encuesta,"Nómina, compensación y beneficios",EMP-0452,P-00444,Post-evento (con NPS)
+PE-0019,Inteligencia artificial aplicada a talento humano,Selección en encuesta,Inteligencia artificial aplicada a talento humano,EMP-0452,P-00444,Post-evento (con NPS)
+PE-0019,Analítica de personas y datos en TH,Selección en encuesta,Analítica de personas y datos en TH,EMP-0452,P-00444,Post-evento (con NPS)
+PE-0022,Liderazgo y desarrollo de líderes,Selección en encuesta,Liderazgo y desarrollo de líderes,EMP-0407,P-02520,Post-evento (con NPS)
+PE-0022,Bienestar y salud mental en el trabajo,Selección en encuesta,Bienestar y salud mental en el trabajo,EMP-0407,P-02520,Post-evento (con NPS)
+PE-0023,Analítica de personas y datos en TH,Selección en encuesta,Analítica de personas y datos en TH,EMP-0619,P-02890,Post-evento (con NPS)
+PE-0025,Inteligencia artificial aplicada a talento humano,Selección en encuesta,Inteligencia artificial aplicada a talento humano,EMP-0022,P-02536,Post-evento (con NPS)
+PE-0025,Liderazgo y desarrollo de líderes,Selección en encuesta,Liderazgo y desarrollo de líderes,EMP-0022,P-02536,Post-evento (con NPS)
+PE-0025,"Aprendizaje, formación y desarrollo",Selección en encuesta,"Aprendizaje, formación y desarrollo",EMP-0022,P-02536,Post-evento (con NPS)
+PE-0025,Analítica de personas y datos en TH,Selección en encuesta,Analítica de personas y datos en TH,EMP-0022,P-02536,Post-evento (con NPS)
+PE-0026,Inteligencia artificial aplicada a talento humano,Selección en encuesta,Inteligencia artificial aplicada a talento humano,EMP-0360,P-02538,Post-evento (con NPS)
+PE-0026,Liderazgo y desarrollo de líderes,Selección en encuesta,Liderazgo y desarrollo de líderes,EMP-0360,P-02538,Post-evento (con NPS)
+PE-0026,Cultura organizacional y gestión del cambio,Selección en encuesta,Cultura organizacional y gestión del cambio,EMP-0360,P-02538,Post-evento (con NPS)
+PE-0026,Bienestar y salud mental en el trabajo,Selección en encuesta,Bienestar y salud mental en el trabajo,EMP-0360,P-02538,Post-evento (con NPS)
+PE-0026,Seguridad y salud en el trabajo (SST),Selección en encuesta,Seguridad y salud en el trabajo (SST),EMP-0360,P-02538,Post-evento (con NPS)
+PE-0026,"Aprendizaje, formación y desarrollo",Selección en encuesta,"Aprendizaje, formación y desarrollo",EMP-0360,P-02538,Post-evento (con NPS)
+PE-0026,Gestión del desempeño,Selección en encuesta,Gestión del desempeño,EMP-0360,P-02538,Post-evento (con NPS)
+PE-0027,Seguridad y salud en el trabajo (SST),Selección en encuesta,Seguridad y salud en el trabajo (SST),EMP-1851,P-02891,Post-evento (con NPS)
+PE-0027,Analítica de personas y datos en TH,Selección en encuesta,Analítica de personas y datos en TH,EMP-1851,P-02891,Post-evento (con NPS)
+PE-0029,Relaciones laborales y sindicales,Selección en encuesta,Relaciones laborales y sindicales,EMP-0277,P-02565,Post-evento (con NPS)
+PE-0030,"Nómina, compensación y beneficios",Selección en encuesta,"Nómina, compensación y beneficios",EMP-0118,P-02569,Post-evento (con NPS)
+PE-0030,Analítica de personas y datos en TH,Selección en encuesta,Analítica de personas y datos en TH,EMP-0118,P-02569,Post-evento (con NPS)
+PE-0031,Legislación laboral y reforma laboral,Selección en encuesta,Legislación laboral y reforma laboral,EMP-0204,P-02570,Post-evento (con NPS)
+PE-0031,"Nómina, compensación y beneficios",Selección en encuesta,"Nómina, compensación y beneficios",EMP-0204,P-02570,Post-evento (con NPS)
+PE-0032,Otro: Todos creo que son muy inportantes,Selección en encuesta,"Otro, ¿cuál? - Todos creo que son muy inportantes",EMP-0204,P-02566,Post-evento (con NPS)
+PE-0033,Legislación laboral y reforma laboral,Selección en encuesta,Legislación laboral y reforma laboral,EMP-0181,P-02568,Post-evento (con NPS)
+PE-0033,Inteligencia artificial aplicada a talento humano,Selección en encuesta,Inteligencia artificial aplicada a talento humano,EMP-0181,P-02568,Post-evento (con NPS)
+PE-0033,Analítica de personas y datos en TH,Selección en encuesta,Analítica de personas y datos en TH,EMP-0181,P-02568,Post-evento (con NPS)
+PE-0034,Legislación laboral y reforma laboral,Selección en encuesta,Legislación laboral y reforma laboral,EMP-0204,P-00727,Post-evento (con NPS)
+PE-0034,"Nómina, compensación y beneficios",Selección en encuesta,"Nómina, compensación y beneficios",EMP-0204,P-00727,Post-evento (con NPS)
+PE-0034,Inteligencia artificial aplicada a talento humano,Selección en encuesta,Inteligencia artificial aplicada a talento humano,EMP-0204,P-00727,Post-evento (con NPS)
+PE-0034,Liderazgo y desarrollo de líderes,Selección en encuesta,Liderazgo y desarrollo de líderes,EMP-0204,P-00727,Post-evento (con NPS)
+PE-0034,Analítica de personas y datos en TH,Selección en encuesta,Analítica de personas y datos en TH,EMP-0204,P-00727,Post-evento (con NPS)
+PE-0035,Legislación laboral y reforma laboral,Selección en encuesta,Legislación laboral y reforma laboral,EMP-0204,P-02573,Post-evento (con NPS)
+PE-0035,"Nómina, compensación y beneficios",Selección en encuesta,"Nómina, compensación y beneficios",EMP-0204,P-02573,Post-evento (con NPS)
+PE-0035,Analítica de personas y datos en TH,Selección en encuesta,Analítica de personas y datos en TH,EMP-0204,P-02573,Post-evento (con NPS)
+PE-0035,Relaciones laborales y sindicales,Selección en encuesta,Relaciones laborales y sindicales,EMP-0204,P-02573,Post-evento (con NPS)
+PE-0036,Legislación laboral y reforma laboral,Selección en encuesta,Legislación laboral y reforma laboral,EMP-0204,P-02567,Post-evento (con NPS)
+PE-0036,Otro: Retención en la fuente,Selección en encuesta,"Otro, ¿cuál? - Retención en la fuente",EMP-0204,P-02567,Post-evento (con NPS)
+PE-0037,"Nómina, compensación y beneficios",Selección en encuesta,"Nómina, compensación y beneficios",EMP-0524,P-02892,Post-evento (con NPS)
+PE-0038,Gestión del desempeño,Selección en encuesta,Gestión del desempeño,EMP-0168,P-02893,Post-evento (con NPS)
+PE-0038,Analítica de personas y datos en TH,Selección en encuesta,Analítica de personas y datos en TH,EMP-0168,P-02893,Post-evento (con NPS)
+PE-0039,Seguridad y salud en el trabajo (SST),Selección en encuesta,Seguridad y salud en el trabajo (SST),EMP-0204,P-02572,Post-evento (con NPS)
+PE-0040,"Nómina, compensación y beneficios",Selección en encuesta,"Nómina, compensación y beneficios",EMP-0299,P-02563,Post-evento (con NPS)
+PE-0040,Inteligencia artificial aplicada a talento humano,Selección en encuesta,Inteligencia artificial aplicada a talento humano,EMP-0299,P-02563,Post-evento (con NPS)
+PE-0041,Legislación laboral y reforma laboral,Selección en encuesta,Legislación laboral y reforma laboral,EMP-0181,P-02560,Post-evento (con NPS)
+PE-0041,"Nómina, compensación y beneficios",Selección en encuesta,"Nómina, compensación y beneficios",EMP-0181,P-02560,Post-evento (con NPS)
+PE-0042,Cultura organizacional y gestión del cambio,Selección en encuesta,Cultura organizacional y gestión del cambio,EMP-1038,P-02894,Post-evento (con NPS)
+PE-0042,"Aprendizaje, formación y desarrollo",Selección en encuesta,"Aprendizaje, formación y desarrollo",EMP-1038,P-02894,Post-evento (con NPS)
+PE-0042,Analítica de personas y datos en TH,Selección en encuesta,Analítica de personas y datos en TH,EMP-1038,P-02894,Post-evento (con NPS)
+PE-0043,"Nómina, compensación y beneficios",Selección en encuesta,"Nómina, compensación y beneficios",EMP-0378,P-00557,Post-evento (con NPS)
+PE-0043,Cultura organizacional y gestión del cambio,Selección en encuesta,Cultura organizacional y gestión del cambio,EMP-0378,P-00557,Post-evento (con NPS)
+PE-0044,Legislación laboral y reforma laboral,Selección en encuesta,Legislación laboral y reforma laboral,EMP-1852,P-02895,Post-evento (con NPS)
+PE-0044,"Nómina, compensación y beneficios",Selección en encuesta,"Nómina, compensación y beneficios",EMP-1852,P-02895,Post-evento (con NPS)
+PE-0044,Bienestar y salud mental en el trabajo,Selección en encuesta,Bienestar y salud mental en el trabajo,EMP-1852,P-02895,Post-evento (con NPS)
+PE-0045,Inteligencia artificial aplicada a talento humano,Selección en encuesta,Inteligencia artificial aplicada a talento humano,EMP-0803,P-00966,Post-evento (con NPS)
+PE-0045,Liderazgo y desarrollo de líderes,Selección en encuesta,Liderazgo y desarrollo de líderes,EMP-0803,P-00966,Post-evento (con NPS)
+PE-0045,Cultura organizacional y gestión del cambio,Selección en encuesta,Cultura organizacional y gestión del cambio,EMP-0803,P-00966,Post-evento (con NPS)
+PE-0045,Bienestar y salud mental en el trabajo,Selección en encuesta,Bienestar y salud mental en el trabajo,EMP-0803,P-00966,Post-evento (con NPS)
+PE-0045,"Aprendizaje, formación y desarrollo",Selección en encuesta,"Aprendizaje, formación y desarrollo",EMP-0803,P-00966,Post-evento (con NPS)
+PE-0046,Liderazgo y desarrollo de líderes,Selección en encuesta,Liderazgo y desarrollo de líderes,EMP-0688,P-01205,Post-evento (con NPS)
+PE-0046,Cultura organizacional y gestión del cambio,Selección en encuesta,Cultura organizacional y gestión del cambio,EMP-0688,P-01205,Post-evento (con NPS)
+PE-0049,Legislación laboral y reforma laboral,Selección en encuesta,Legislación laboral y reforma laboral,EMP-0816,P-02897,Post-evento (con NPS)
+PE-0049,Inteligencia artificial aplicada a talento humano,Selección en encuesta,Inteligencia artificial aplicada a talento humano,EMP-0816,P-02897,Post-evento (con NPS)
+PE-0049,Liderazgo y desarrollo de líderes,Selección en encuesta,Liderazgo y desarrollo de líderes,EMP-0816,P-02897,Post-evento (con NPS)
+PE-0049,Cultura organizacional y gestión del cambio,Selección en encuesta,Cultura organizacional y gestión del cambio,EMP-0816,P-02897,Post-evento (con NPS)
+PE-0050,Legislación laboral y reforma laboral,Selección en encuesta,Legislación laboral y reforma laboral,EMP-0345,P-02898,Post-evento (con NPS)
+PE-0050,"Nómina, compensación y beneficios",Selección en encuesta,"Nómina, compensación y beneficios",EMP-0345,P-02898,Post-evento (con NPS)
+PE-0050,Inteligencia artificial aplicada a talento humano,Selección en encuesta,Inteligencia artificial aplicada a talento humano,EMP-0345,P-02898,Post-evento (con NPS)
+PE-0051,Legislación laboral y reforma laboral,Selección en encuesta,Legislación laboral y reforma laboral,EMP-0908,P-02899,Post-evento (con NPS)
+PE-0051,Inteligencia artificial aplicada a talento humano,Selección en encuesta,Inteligencia artificial aplicada a talento humano,EMP-0908,P-02899,Post-evento (con NPS)
+PE-0051,"Atracción, selección y marca empleadora",Selección en encuesta,"Atracción, selección y marca empleadora",EMP-0908,P-02899,Post-evento (con NPS)
+EP-0001,"Nómina, compensación y beneficios",Texto libre (palabras clave),Cómo conectar nuevas evaluaciones de desempeño a esquemas de compensación,EMP-0269,P-02574,Eventos presenciales
+EP-0001,Gestión del desempeño,Texto libre (palabras clave),Cómo conectar nuevas evaluaciones de desempeño a esquemas de compensación,EMP-0269,P-02574,Eventos presenciales
+EP-0002,Gestión del desempeño,Texto libre (palabras clave),"Seguir ahondando en los temas de desarrollo y desempeño, metodologías. Etc.",EMP-0221,P-02575,Eventos presenciales
+EP-0003,"Aprendizaje, formación y desarrollo",Texto libre (palabras clave),"Formación para los colaboradores de operación , innovación en los procesos de formación",EMP-0221,P-02576,Eventos presenciales
+EP-0004,Otro / sin clasificar,Texto libre (palabras clave),Temas asociados con debida tercerizacion.,SIN-EMPRESA,,Eventos presenciales
+EP-0006,Otro / sin clasificar,Texto libre (palabras clave),Inteligencia espiritual aplicada al entorno organizacional,EMP-1776,P-02578,Eventos presenciales
+EP-0007,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Atracción de talento a través de IA,EMP-0091,P-02579,Eventos presenciales
+EP-0007,"Atracción, selección y marca empleadora",Texto libre (palabras clave),Atracción de talento a través de IA,EMP-0091,P-02579,Eventos presenciales
+EP-0008,Otro / sin clasificar,Texto libre (palabras clave),Tendencias en talento humano. Mejores prácticas en tiempos retadores.,EMP-0096,P-01639,Eventos presenciales
+EP-0009,Experiencia del colaborador y retención,Texto libre (palabras clave),"Gestión del desempeño, desarrollo del talento, experiencia del colaborador",EMP-0041,P-02580,Eventos presenciales
+EP-0009,Gestión del desempeño,Texto libre (palabras clave),"Gestión del desempeño, desarrollo del talento, experiencia del colaborador",EMP-0041,P-02580,Eventos presenciales
+EP-0011,Legislación laboral y reforma laboral,Texto libre (palabras clave),Cambios legales en el panorama laboral,SIN-EMPRESA,,Eventos presenciales
+EP-0011,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Cambios legales en el panorama laboral,SIN-EMPRESA,,Eventos presenciales
+EP-0012,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),-Identificación y gestión en altos potenciales -desarrollo de habilidades de liderazgo,EMP-0091,P-02581,Eventos presenciales
+EP-0012,"Aprendizaje, formación y desarrollo",Texto libre (palabras clave),-Identificación y gestión en altos potenciales -desarrollo de habilidades de liderazgo,EMP-0091,P-02581,Eventos presenciales
+EP-0013,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Como Cómo aplicar IA en th con gusto los podemos apoyar Muchas gracias,EMP-0495,P-00029,Eventos presenciales
+EP-0014,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Cultura y modelos de aprendizaje y gestión del conocimiento,EMP-0206,P-02582,Eventos presenciales
+EP-0014,"Aprendizaje, formación y desarrollo",Texto libre (palabras clave),Cultura y modelos de aprendizaje y gestión del conocimiento,EMP-0206,P-02582,Eventos presenciales
+EP-0015,Otro / sin clasificar,Texto libre (palabras clave),Innovación en la recepción de talento,EMP-1777,P-02583,Eventos presenciales
+EP-0016,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),"Desarrollo de Top Talents, evolución de pagos por resultados, estrategias de cambio para lograr el proceso de desempeño de manera genuina",EMP-0489,P-02129,Eventos presenciales
+EP-0016,Gestión del desempeño,Texto libre (palabras clave),"Desarrollo de Top Talents, evolución de pagos por resultados, estrategias de cambio para lograr el proceso de desempeño de manera genuina",EMP-0489,P-02129,Eventos presenciales
+EP-0017,"Nómina, compensación y beneficios",Texto libre (palabras clave),Compensación por resultados,EMP-0489,P-02584,Eventos presenciales
+EP-0022,Otro / sin clasificar,Texto libre (palabras clave),Temas y actividades que contribuyan a formar comunidad,EMP-0613,P-02588,Eventos presenciales
+EP-0023,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Gestionar las preferencias del Cambio,EMP-0455,P-02589,Eventos presenciales
+EP-0024,"Aprendizaje, formación y desarrollo",Texto libre (palabras clave),Tendencia en desarrollo y Capacitación para tener procesos más ágiles,EMP-0155,P-02590,Eventos presenciales
+EP-0025,Bienestar y salud mental en el trabajo,Texto libre (palabras clave),Ejemplos de programas de Desarrollo Organizacional y Bienestar,EMP-1779,P-02591,Eventos presenciales
+EP-0028,"Atracción, selección y marca empleadora",Texto libre (palabras clave),Tendencias en desmepeño y atracción.,EMP-0105,P-00523,Eventos presenciales
+EP-0029,Gestión del desempeño,Texto libre (palabras clave),Estrategias para el desarrollo de equipos de alto desempeño.,EMP-0535,P-02594,Eventos presenciales
+EP-0031,Otro / sin clasificar,Texto libre (palabras clave),Tendencias y buenas prácticas para el Cuidado del empleado,EMP-0026,P-01826,Eventos presenciales
+EP-0035,Otro / sin clasificar,Texto libre (palabras clave),"Gratitud por las experiencias compartidas, muy enriquecedoras para nuestra labor como área de gestión humana",SIN-EMPRESA,,Eventos presenciales
+EP-0043,"Aprendizaje, formación y desarrollo",Texto libre (palabras clave),"Comprensión de los negocios a profundidad, para saber las habilidades, los conocimientos, las destrezas, a desarrollar. El valor de la atención, el enfoque, la priorización, para el logro de resultados en las organizaciones",EMP-0217,P-01180,Eventos presenciales
+EP-0044,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Apoyo de la IA en los procesos del talento humano,SIN-EMPRESA,,Eventos presenciales
+EP-0045,Otro / sin clasificar,Texto libre (palabras clave),"Me encantó la dinámica, exponer las estrategias y prácticas de la CCM y luego conocer otras experiencias. Un encuentro bastante valioso. Gracias.",EMP-0322,P-01676,Eventos presenciales
+EP-0047,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),El tema perfecto. Pero creo que hizo falta la PROFUNDIZACIÓN en el liderazgo. Creo que fue algo superficial pero no se profundizó con contenido que sume valor.,SIN-EMPRESA,,Eventos presenciales
+EP-0049,Otro / sin clasificar,Texto libre (palabras clave),"Para mí no dijeron nada diferente a lo que ya sabemos. Mi expectativa era más alta, más profunda",EMP-1072,P-02601,Eventos presenciales
+EP-0050,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),"IA aplicada no mas conferencias sobre IA sino el como hacerlo, nuestros gerentes de Th necesitan es empezar salir con algo de la conferencia práctico con el pc listo para llegar a sus empresas a aplicarlo",EMP-0495,P-00029,Eventos presenciales
+EP-0051,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Cómo usar la IA,EMP-0311,P-02602,Eventos presenciales
+EP-0052,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),"Temas de inteligencia artificial prácticos, cómo talleres, con herramientas de IA.",EMP-0275,P-02603,Eventos presenciales
+EP-0053,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Cómo se está abordando la gestión del talento humanos con las nuevas tecnologías,EMP-0129,P-02604,Eventos presenciales
+EP-0058,Experiencia del colaborador y retención,Texto libre (palabras clave),Manejo de la rotación en la nueva generación,EMP-0279,P-02608,Eventos presenciales
+EP-0062,"Aprendizaje, formación y desarrollo",Texto libre (palabras clave),Usos prácticos y aterrizados Habilidades específicas Hacks,SIN-EMPRESA,,Eventos presenciales
+EP-0064,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Tecnologías en las áreas de RRHH,EMP-1782,P-02610,Eventos presenciales
+EP-0065,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Tecnología aplicada al área de GH,EMP-0511,P-02611,Eventos presenciales
+EP-0066,Otro / sin clasificar,Texto libre (palabras clave),Trabajo Híbrido y/o Remoto People Analitycs DEI Employer Branding,EMP-0120,P-02612,Eventos presenciales
+EP-0067,Otro / sin clasificar,Texto libre (palabras clave),Todo excelente,EMP-0311,P-02602,Eventos presenciales
+EP-0068,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Bienestar y cuidado del talento utilizando la IA,EMP-0565,P-02613,Eventos presenciales
+EP-0068,Bienestar y salud mental en el trabajo,Texto libre (palabras clave),Bienestar y cuidado del talento utilizando la IA,EMP-0565,P-02613,Eventos presenciales
+EP-0069,Otro / sin clasificar,Texto libre (palabras clave),Espero la cumbre laboral.,EMP-0369,P-00983,Eventos presenciales
+EP-0070,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Gestión del cambio para la IA,SIN-EMPRESA,,Eventos presenciales
+EP-0070,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Gestión del cambio para la IA,SIN-EMPRESA,,Eventos presenciales
+EP-0071,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),Psico Educación para la Promoción de la Salud Mental. Una tendencia mundial que toma fuerza en Latinoamérica y Colombia por la gran necesidad frente a las situaciones de Salud Mental en las organizaciones. En Colombia la organización que lidero es experta en este aspecto desde la Ciencia,EMP-0400,P-00993,Eventos presenciales
+EP-0071,Bienestar y salud mental en el trabajo,Texto libre (palabras clave),Psico Educación para la Promoción de la Salud Mental. Una tendencia mundial que toma fuerza en Latinoamérica y Colombia por la gran necesidad frente a las situaciones de Salud Mental en las organizaciones. En Colombia la organización que lidero es experta en este aspecto desde la Ciencia,EMP-0400,P-00993,Eventos presenciales
+EP-0072,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),"Más ejemplos de aplicabilidad, más cercanía entre tecnología y personas",EMP-0152,P-02614,Eventos presenciales
+EP-0075,Otro / sin clasificar,Texto libre (palabras clave),Profundización en una de las herramientas presentadas para GH,SIN-EMPRESA,,Eventos presenciales
+EP-0076,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),2 casos de exito de aplicación IA en RH,EMP-0085,P-02616,Eventos presenciales
+EP-0081,Legislación laboral y reforma laboral,Texto libre (palabras clave),"Actualización en normatividad laboral. Excelente espacio, mil gracias",EMP-0604,P-00548,Eventos presenciales
+EP-0082,"Aprendizaje, formación y desarrollo",Texto libre (palabras clave),"Gracias muy interesante el foro, quisiera consultar si tienen como retroalimentarnos con la información presentada y con un relacionamiento con las empresas invitadas",EMP-0085,P-02618,Eventos presenciales
+EP-0083,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Liderazgo Inteligencia Emocional Más sobre IA,EMP-0604,P-02619,Eventos presenciales
+EP-0083,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),Liderazgo Inteligencia Emocional Más sobre IA,EMP-0604,P-02619,Eventos presenciales
+EP-0084,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Más temas de IA y sobre capacitación,EMP-0311,P-02620,Eventos presenciales
+EP-0084,"Aprendizaje, formación y desarrollo",Texto libre (palabras clave),Más temas de IA y sobre capacitación,EMP-0311,P-02620,Eventos presenciales
+EP-0085,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),"Liderazgo, comportamiento humano, gestión del cambio",EMP-0613,P-02621,Eventos presenciales
+EP-0085,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),"Liderazgo, comportamiento humano, gestión del cambio",EMP-0613,P-02621,Eventos presenciales
+EP-0086,Legislación laboral y reforma laboral,Texto libre (palabras clave),Reforma laboral,SIN-EMPRESA,,Eventos presenciales
+EP-0090,Experiencia del colaborador y retención,Texto libre (palabras clave),Más espacio de networking Rotación: actividades para lograr fidelización,EMP-0180,P-02476,Eventos presenciales
+EP-0091,Legislación laboral y reforma laboral,Texto libre (palabras clave),temas juridicos,EMP-0063,P-02625,Eventos presenciales
+EP-0095,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),Jornada sobre liderazgo,EMP-0563,P-02628,Eventos presenciales
+EP-0096,"Nómina, compensación y beneficios",Texto libre (palabras clave),Compensación,EMP-0876,P-02144,Eventos presenciales
+EP-0098,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),Quisiera un taller de liderazgo prospectivo. Con la Universidad La Gran Colombia podríamos impulsarlo.,EMP-0563,P-02629,Eventos presenciales
+EP-0102,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),Bienestar y Liderazgo para los equipos,EMP-1593,P-01728,Eventos presenciales
+EP-0102,Bienestar y salud mental en el trabajo,Texto libre (palabras clave),Bienestar y Liderazgo para los equipos,EMP-1593,P-01728,Eventos presenciales
+EP-0106,Otro / sin clasificar,Texto libre (palabras clave),"Finanzas para HR, podríamos realizar algo en conjunto entre Russell Bedfors y ACRIP",EMP-1066,P-00130,Eventos presenciales
+EP-0107,Otro / sin clasificar,Texto libre (palabras clave),Me encantó el ejercicio práctico y de uso inmediato felicitaciones,EMP-1785,P-02632,Eventos presenciales
+EP-0110,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),"Temas de cultura, experiencia del empleado y marca empleadora.",EMP-0484,P-01290,Eventos presenciales
+EP-0110,"Atracción, selección y marca empleadora",Texto libre (palabras clave),"Temas de cultura, experiencia del empleado y marca empleadora.",EMP-0484,P-01290,Eventos presenciales
+EP-0111,Diversidad e inclusión,Texto libre (palabras clave),Gestión del conocimiento Diversidad e inclusión en la actualidad,EMP-0026,P-02595,Eventos presenciales
+EP-0114,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Seguir mejorando la apropiación y refuerzo de mentalidad digital.,EMP-0223,P-02636,Eventos presenciales
+EP-0115,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),"Me encantó! Todas la organizaciones deberían montarse en el barco del cambio, pensando en empresas sostenibles y colaboradores felices.",EMP-0245,P-02637,Eventos presenciales
+EP-0116,Otro / sin clasificar,Texto libre (palabras clave),Mejoramiento de clima laboral,SIN-EMPRESA,,Eventos presenciales
+EP-0117,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),"Liderazgo efectivo: ¿cómo cambiar el mal liderazgo? Herramientas digitales aplicadas a la gestión, optimización y efectividad del tiempo.",EMP-0245,P-02638,Eventos presenciales
+EP-0117,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),"Liderazgo efectivo: ¿cómo cambiar el mal liderazgo? Herramientas digitales aplicadas a la gestión, optimización y efectividad del tiempo.",EMP-0245,P-02638,Eventos presenciales
+EP-0120,Otro / sin clasificar,Texto libre (palabras clave),Gestión del conocimiento,SIN-EMPRESA,,Eventos presenciales
+EP-0122,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Temas de IA,SIN-EMPRESA,P-02641,Eventos presenciales
+EP-0123,Analítica de personas y datos en TH,Texto libre (palabras clave),Medición del impacto de las iniciativas sociales,EMP-0091,P-02642,Eventos presenciales
+EP-0124,Bienestar y salud mental en el trabajo,Texto libre (palabras clave),Integración de servicios para el bienestar de los trabajadores,EMP-0623,P-00297,Eventos presenciales
+EP-0125,Otro / sin clasificar,Texto libre (palabras clave),Ejercicios prácticos de impacto social,EMP-0091,P-02643,Eventos presenciales
+EP-0126,Otro / sin clasificar,Texto libre (palabras clave),Temas muy interesantes de como se construye país,EMP-1593,P-01728,Eventos presenciales
+EP-0127,Otro / sin clasificar,Texto libre (palabras clave),"Más enfoque en temas de reconocimiento, iniciativas, referentes, presupuesto, etc",EMP-0489,P-02644,Eventos presenciales
+EP-0129,Analítica de personas y datos en TH,Texto libre (palabras clave),People Analytics sería un buen tema gracias,SIN-EMPRESA,,Eventos presenciales
+EP-0131,Bienestar y salud mental en el trabajo,Texto libre (palabras clave),Bienestar para todas las generaciones,EMP-0277,P-02646,Eventos presenciales
+EP-0132,"Nómina, compensación y beneficios",Texto libre (palabras clave),"Temas de bienestar organizacional, beneficios y liderazgo",SIN-EMPRESA,,Eventos presenciales
+EP-0132,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),"Temas de bienestar organizacional, beneficios y liderazgo",SIN-EMPRESA,,Eventos presenciales
+EP-0132,Bienestar y salud mental en el trabajo,Texto libre (palabras clave),"Temas de bienestar organizacional, beneficios y liderazgo",SIN-EMPRESA,,Eventos presenciales
+EP-0133,"Nómina, compensación y beneficios",Texto libre (palabras clave),Salario emocional,EMP-0911,P-02647,Eventos presenciales
+EP-0135,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Cómo incluir la inteligencia artificial en temas de reclutamiento al momento de escoger personal para una organización,EMP-1786,P-02649,Eventos presenciales
+EP-0135,"Atracción, selección y marca empleadora",Texto libre (palabras clave),Cómo incluir la inteligencia artificial en temas de reclutamiento al momento de escoger personal para una organización,EMP-1786,P-02649,Eventos presenciales
+EP-0136,Otro / sin clasificar,Texto libre (palabras clave),Enfocadas en las personas más en ser que en el hacer,EMP-0437,P-02650,Eventos presenciales
+EP-0137,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Como usar la IA a favor del talento,EMP-0962,P-02651,Eventos presenciales
+EP-0138,"Nómina, compensación y beneficios",Texto libre (palabras clave),Maneras de movilizar beneficios,EMP-0091,P-02652,Eventos presenciales
+EP-0139,Otro / sin clasificar,Texto libre (palabras clave),Más tiempo y mejor exposición,EMP-0096,P-01562,Eventos presenciales
+EP-0140,Bienestar y salud mental en el trabajo,Texto libre (palabras clave),Mejores prácticas para conciliación vida y trabajo de los colaboradores,SIN-EMPRESA,,Eventos presenciales
+EP-0141,"Nómina, compensación y beneficios",Texto libre (palabras clave),Liderazgo Beneficios emocionales,SIN-EMPRESA,,Eventos presenciales
+EP-0141,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),Liderazgo Beneficios emocionales,SIN-EMPRESA,,Eventos presenciales
+EP-0142,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Cambios y formas de llevar un mejor plan de bienestar en las organizaciones,EMP-0096,P-01564,Eventos presenciales
+EP-0142,Bienestar y salud mental en el trabajo,Texto libre (palabras clave),Cambios y formas de llevar un mejor plan de bienestar en las organizaciones,EMP-0096,P-01564,Eventos presenciales
+EP-0144,Otro / sin clasificar,Texto libre (palabras clave),Más dinámicas,SIN-EMPRESA,,Eventos presenciales
+EP-0145,Otro / sin clasificar,Texto libre (palabras clave),Temas en tendencia sobre retención del personal,EMP-0647,P-02653,Eventos presenciales
+EP-0146,Otro / sin clasificar,Texto libre (palabras clave),Me encantan todoooss,SIN-EMPRESA,,Eventos presenciales
+EP-0147,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Inteligencia artificial,EMP-1787,P-02654,Eventos presenciales
+EP-0150,Otro / sin clasificar,Texto libre (palabras clave),Mejora del sonido. Mayor interacción en el networking,EMP-0274,P-02656,Eventos presenciales
+EP-0151,Bienestar y salud mental en el trabajo,Texto libre (palabras clave),Cómo hacer planes de bienestar efectivos y atractivos,EMP-0559,P-01324,Eventos presenciales
+EP-0152,"Aprendizaje, formación y desarrollo",Texto libre (palabras clave),Estrategia de aprendizaje para las nuevas generaciones y como incentivar el autoaprendizaje en las organizaciones.,EMP-0489,P-02657,Eventos presenciales
+EP-0153,Otro / sin clasificar,Texto libre (palabras clave),Mallas curriculares,EMP-0096,P-02658,Eventos presenciales
+EP-0154,Otro / sin clasificar,Texto libre (palabras clave),Dar más visibilidad a los eventos.,EMP-0478,P-02659,Eventos presenciales
+EP-0156,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Cómo gestionar la trasnsformacion cultural,EMP-0115,P-00907,Eventos presenciales
+EP-0156,"Aprendizaje, formación y desarrollo",Texto libre (palabras clave),Cómo gestionar la trasnsformacion cultural,EMP-0115,P-00907,Eventos presenciales
+EP-0157,Experiencia del colaborador y retención,Texto libre (palabras clave),Experiencia del Colaborador,EMP-1789,P-02660,Eventos presenciales
+EP-0158,Otro / sin clasificar,Texto libre (palabras clave),Inteligencia emocional Plataformas que nos ayuden a integrar los procesos en desarrollo humano,EMP-0115,P-02661,Eventos presenciales
+EP-0159,Otro / sin clasificar,Texto libre (palabras clave),Un panel/conversatorio,SIN-EMPRESA,,Eventos presenciales
+EP-0160,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),Hubiera querido q se hubiera resaltado las estrategias de liderazgo dentro de comfenalco.,EMP-0085,P-02662,Eventos presenciales
+EP-0162,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),Testimonios de los líderes,EMP-0058,P-02664,Eventos presenciales
+EP-0164,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),Mayor enfoque en la aplicación de las prácticas de Liderazgo de equipos orientado a las diferentes áreas de la organización. Y no solo a Gestión Humana.,EMP-0085,P-02666,Eventos presenciales
+EP-0172,Otro / sin clasificar,Texto libre (palabras clave),"Desarrollo de personas, plan carrera",EMP-0360,P-02671,Eventos presenciales
+EP-0173,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Adaptación al cambio y desaprender,EMP-0085,P-02672,Eventos presenciales
+EP-0177,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Inteligencia artificial,EMP-0090,P-02674,Eventos presenciales
+EP-0178,Otro / sin clasificar,Texto libre (palabras clave),"Como motivar a los colaboradores, estrategias y planes",EMP-0511,P-02675,Eventos presenciales
+EP-0182,Otro / sin clasificar,Texto libre (palabras clave),Me encantó y deseo compartir más espacios de este estilo,EMP-0150,P-01644,Eventos presenciales
+EP-0184,Otro / sin clasificar,Texto libre (palabras clave),Orientación sobre canalizar las situaciones personales y enfrentarlas a nivel laboral.,EMP-0026,P-02678,Eventos presenciales
+EP-0186,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),"IA, gestión del cambio, cultura, indicadores, gestión del conocimiento",EMP-0331,P-00061,Eventos presenciales
+EP-0186,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),"IA, gestión del cambio, cultura, indicadores, gestión del conocimiento",EMP-0331,P-00061,Eventos presenciales
+EP-0186,Analítica de personas y datos en TH,Texto libre (palabras clave),"IA, gestión del cambio, cultura, indicadores, gestión del conocimiento",EMP-0331,P-00061,Eventos presenciales
+EP-0190,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),"Estas historias de vida nos inspiras para ser mejor cada día, de conocer nuevas historias que nos permiten aprender de cada uno de ellos. Fue una transformación grande para mi experiencia",EMP-1791,P-02681,Eventos presenciales
+EP-0190,"Aprendizaje, formación y desarrollo",Texto libre (palabras clave),"Estas historias de vida nos inspiras para ser mejor cada día, de conocer nuevas historias que nos permiten aprender de cada uno de ellos. Fue una transformación grande para mi experiencia",EMP-1791,P-02681,Eventos presenciales
+EP-0191,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),"Continuar con el mismo formato contando historias, quisiera ver más tips detallados y ejemplos claros de cómo resuelven los desafíos de liderazgo que enfrentan en los equipos de alto desempeño.",EMP-0152,P-02682,Eventos presenciales
+EP-0191,Gestión del desempeño,Texto libre (palabras clave),"Continuar con el mismo formato contando historias, quisiera ver más tips detallados y ejemplos claros de cómo resuelven los desafíos de liderazgo que enfrentan en los equipos de alto desempeño.",EMP-0152,P-02682,Eventos presenciales
+EP-0195,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Uso de inteligencia artificial,EMP-0556,P-02686,Eventos presenciales
+EP-0202,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Automatizaciones por medio de las aplicaciones de Microsoft,EMP-0318,P-02691,Eventos presenciales
+EP-0203,Otro / sin clasificar,Texto libre (palabras clave),Incapacidades sin transcripción con exigencia de historias clínicas o epicrisis,EMP-0611,P-02692,Eventos presenciales
+EP-0206,Bienestar y salud mental en el trabajo,Texto libre (palabras clave),Tendencias Globales en bienestar para colaboradores,SIN-EMPRESA,,Eventos presenciales
+EP-0208,"Nómina, compensación y beneficios",Texto libre (palabras clave),"Programas de Bienestar y beneficios para familias y colaboradores, temas de riesgo psicosocial (lactancia en la empresa)",SIN-EMPRESA,,Eventos presenciales
+EP-0208,Bienestar y salud mental en el trabajo,Texto libre (palabras clave),"Programas de Bienestar y beneficios para familias y colaboradores, temas de riesgo psicosocial (lactancia en la empresa)",SIN-EMPRESA,,Eventos presenciales
+EP-0209,Legislación laboral y reforma laboral,Texto libre (palabras clave),Reforma laboral,EMP-1792,P-02695,Eventos presenciales
+EP-0212,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Mas temas relacionados en temas de automatización en procesos de gestión humana.,EMP-0090,P-02697,Eventos presenciales
+EP-0213,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Interesantes todos los temas de procesos y transformaciones digital,SIN-EMPRESA,,Eventos presenciales
+EP-0213,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Interesantes todos los temas de procesos y transformaciones digital,SIN-EMPRESA,,Eventos presenciales
+EP-0213,"Aprendizaje, formación y desarrollo",Texto libre (palabras clave),Interesantes todos los temas de procesos y transformaciones digital,SIN-EMPRESA,,Eventos presenciales
+EP-0216,Otro / sin clasificar,Texto libre (palabras clave),Link para conexión de otros de forma virtual,EMP-0091,P-01415,Eventos presenciales
+EP-0219,Otro / sin clasificar,Texto libre (palabras clave),Retos y tendencias de gestión humana,EMP-0450,P-02190,Eventos presenciales
+EP-0222,"Atracción, selección y marca empleadora",Texto libre (palabras clave),Tendencias para selección de personal,SIN-EMPRESA,,Eventos presenciales
+EP-0224,Otro / sin clasificar,Texto libre (palabras clave),Muchas gracias,EMP-0768,P-00976,Eventos presenciales
+EP-0225,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),"Temas sobre DEI, Cultura Organizacional y People analytics",EMP-0484,P-01290,Eventos presenciales
+EP-0225,Analítica de personas y datos en TH,Texto libre (palabras clave),"Temas sobre DEI, Cultura Organizacional y People analytics",EMP-0484,P-01290,Eventos presenciales
+EP-0226,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),Liderazgo joven,EMP-0637,P-01799,Eventos presenciales
+EP-0227,Otro / sin clasificar,Texto libre (palabras clave),Desarrollo de equipos Crecimiento en un mundo global,EMP-0773,P-02702,Eventos presenciales
+EP-0228,Otro / sin clasificar,Texto libre (palabras clave),"Magnífico el espacio. Estuvo todo genial, mil y mil gracias. Un fuerte abrazo.",EMP-0581,P-02703,Eventos presenciales
+EP-0229,"Nómina, compensación y beneficios",Texto libre (palabras clave),Compensación variable Inteligencia artificial aplicada a temas de talento humano y compensación,EMP-0619,P-00318,Eventos presenciales
+EP-0229,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Compensación variable Inteligencia artificial aplicada a temas de talento humano y compensación,EMP-0619,P-00318,Eventos presenciales
+EP-0234,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),"Temas de liderazgo, conversaciones incómodas, diversidad",EMP-1794,P-02705,Eventos presenciales
+EP-0234,Diversidad e inclusión,Texto libre (palabras clave),"Temas de liderazgo, conversaciones incómodas, diversidad",EMP-1794,P-02705,Eventos presenciales
+EP-0236,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Cultura,EMP-0026,P-01674,Eventos presenciales
+EP-0238,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),Liderazgo y temas laborales,EMP-0087,P-00506,Eventos presenciales
+EP-0239,"Aprendizaje, formación y desarrollo",Texto libre (palabras clave),"Muy buen espacio, con información muy valiosa. Además se ve que los profesionales manejan muy bien el tema y supieron dar claridad a cada una de las dudas presentadas en el espacio",EMP-0484,P-01656,Eventos presenciales
+EP-0245,Legislación laboral y reforma laboral,Texto libre (palabras clave),Cuando es procedente el.despido con fuero circunstancial,EMP-0090,P-01660,Eventos presenciales
+EP-0252,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Son demás de mucha calidad para las organizaciones y para el foco de hoy en día la cultura y la actualidad de los nuevos retos en este entorno,EMP-1590,P-02709,Eventos presenciales
+EP-0260,Legislación laboral y reforma laboral,Texto libre (palabras clave),Decreto 234 de 2026,EMP-0441,P-02111,Eventos presenciales
+EP-0263,Otro / sin clasificar,Texto libre (palabras clave),Casos prácticos,SIN-EMPRESA,,Eventos presenciales
+EP-0267,"Atracción, selección y marca empleadora",Texto libre (palabras clave),Marca empleadora,EMP-0204,P-01708,Eventos presenciales
+EP-0268,Otro / sin clasificar,Texto libre (palabras clave),"Desafías de cada compañía, cada sector económico",EMP-1591,P-01704,Eventos presenciales
+EP-0269,Otro / sin clasificar,Texto libre (palabras clave),Temas alienados al talento al desarrollo,EMP-0194,P-01171,Eventos presenciales
+EP-0273,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Bienestar y cultura,EMP-0206,P-01713,Eventos presenciales
+EP-0273,Bienestar y salud mental en el trabajo,Texto libre (palabras clave),Bienestar y cultura,EMP-0206,P-01713,Eventos presenciales
+EP-0274,Legislación laboral y reforma laboral,Texto libre (palabras clave),Temas jurídico-laborales,EMP-0194,P-02712,Eventos presenciales
+EP-0275,"Atracción, selección y marca empleadora",Texto libre (palabras clave),Procesos de selección,EMP-0026,P-02713,Eventos presenciales
+EP-0276,Otro / sin clasificar,Texto libre (palabras clave),Oportunidad de empleo,EMP-0091,P-02714,Eventos presenciales
+EP-0277,Diversidad e inclusión,Texto libre (palabras clave),"Temas relacionados con la promoción de la diversidad, la equidad, la inclusión y la pertenecía.",EMP-0206,P-01689,Eventos presenciales
+EP-0278,Bienestar y salud mental en el trabajo,Texto libre (palabras clave),Planes de bienestar enfocados a gustos y preferencias gracias,EMP-0277,P-02715,Eventos presenciales
+EP-0279,Relaciones laborales y sindicales,Texto libre (palabras clave),Relaciones con sindicatos,EMP-0277,P-02716,Eventos presenciales
+EP-0280,Otro / sin clasificar,Texto libre (palabras clave),Seguir por esta linea de compartir buenas practicas,EMP-0523,P-01724,Eventos presenciales
+EP-0282,"Aprendizaje, formación y desarrollo",Texto libre (palabras clave),Plan de carrera y sucesion,EMP-0306,P-00027,Eventos presenciales
+EP-0283,Legislación laboral y reforma laboral,Texto libre (palabras clave),Temas felicidad del empleado y derecho laboral.,EMP-0026,P-01718,Eventos presenciales
+EP-0283,Bienestar y salud mental en el trabajo,Texto libre (palabras clave),Temas felicidad del empleado y derecho laboral.,EMP-0026,P-01718,Eventos presenciales
+EP-0284,Otro / sin clasificar,Texto libre (palabras clave),Experiencias detalladas y buenas prácticas en gestión humana,EMP-0204,P-01176,Eventos presenciales
+EP-0285,Relaciones laborales y sindicales,Texto libre (palabras clave),Relaciones con sindicatosp,EMP-0277,P-02716,Eventos presenciales
+EP-0291,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Reforzar los cambios que se sigan dando a través del tiempo en el área laboral,EMP-0153,P-02721,Eventos presenciales
+EP-0295,Otro / sin clasificar,Texto libre (palabras clave),El auditorio es un poco estrecho Se debe empezar de manera puntual Del resto todo ok,SIN-EMPRESA,,Eventos presenciales
+EP-0297,Otro / sin clasificar,Texto libre (palabras clave),Movilización de la innovación dentro de la organización,EMP-0066,P-02231,Eventos presenciales
+EP-0298,Diversidad e inclusión,Texto libre (palabras clave),"Continuar con el proceso de inclusión laboral para personas con discapacidad, no hubo espacio a preguntar y hay muchos vacíos aún del tema",EMP-0295,P-01747,Eventos presenciales
+EP-0301,Otro / sin clasificar,Texto libre (palabras clave),Finanzas,EMP-1598,P-01757,Eventos presenciales
+EP-0305,Legislación laboral y reforma laboral,Texto libre (palabras clave),Temas de IA y seguir profundizando el impacto de La reforma Laboral,EMP-0556,P-01752,Eventos presenciales
+EP-0305,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Temas de IA y seguir profundizando el impacto de La reforma Laboral,EMP-0556,P-01752,Eventos presenciales
+EP-0308,Otro / sin clasificar,Texto libre (palabras clave),"SENA, procesos disciplinarios",EMP-1607,P-02724,Eventos presenciales
+EP-0309,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),"Lideres y sus habilidades, de l expectativa a la realidad",EMP-1796,P-02725,Eventos presenciales
+EP-0309,"Aprendizaje, formación y desarrollo",Texto libre (palabras clave),"Lideres y sus habilidades, de l expectativa a la realidad",EMP-1796,P-02725,Eventos presenciales
+EP-0314,Otro / sin clasificar,Texto libre (palabras clave),Espacio dentro de la agenda para networking,SIN-EMPRESA,,Eventos presenciales
+EP-0315,"Atracción, selección y marca empleadora",Texto libre (palabras clave),"Estrategias de Atraccion y selección, para cargos TI",EMP-0521,P-02726,Eventos presenciales
+EP-0316,Otro / sin clasificar,Texto libre (palabras clave),Expectativas y realidades de los perfiles,EMP-0465,P-02727,Eventos presenciales
+EP-0317,Otro / sin clasificar,Texto libre (palabras clave),HR + Finanzas,SIN-EMPRESA,,Eventos presenciales
+EP-0318,Analítica de personas y datos en TH,Texto libre (palabras clave),People Analytics.,EMP-0876,P-02728,Eventos presenciales
+EP-0320,Legislación laboral y reforma laboral,Texto libre (palabras clave),Contratación por generaciones Vinculación de personas con discapacidad Normativos de reforme laboral,EMP-0124,P-01967,Eventos presenciales
+EP-0321,Legislación laboral y reforma laboral,Texto libre (palabras clave),Aplicación de los cambios normativos laborales en RRHH,EMP-0338,P-02729,Eventos presenciales
+EP-0321,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Aplicación de los cambios normativos laborales en RRHH,EMP-0338,P-02729,Eventos presenciales
+EP-0330,Otro / sin clasificar,Texto libre (palabras clave),Más enfocado en TI,EMP-0226,P-02463,Eventos presenciales
+EP-0335,Otro / sin clasificar,Texto libre (palabras clave),Enfatizar un poco más en como esta visión de vida laboral afecta los diferentes rubros o sectores económicos y el comportamiento en cada uno.,EMP-0281,P-02452,Eventos presenciales
+EP-0336,Legislación laboral y reforma laboral,Texto libre (palabras clave),"Temas de reforma laboral, especialmente temas de contratación de aprendices SENA y prácticantes aun la norma es muy ambigua",SIN-EMPRESA,,Eventos presenciales
+EP-0337,Otro / sin clasificar,Texto libre (palabras clave),El talento humano de la industria Oil & Gas y su competitividad global,EMP-1797,P-02731,Eventos presenciales
+EP-0341,"Nómina, compensación y beneficios",Texto libre (palabras clave),"Profundizar en este tema Tendencias de prácticas de beneficios Tendencias en modalidades de trabajo Tendencias en mediciones organizacionales (clima, nos, cultura)",EMP-0378,P-00781,Eventos presenciales
+EP-0341,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),"Profundizar en este tema Tendencias de prácticas de beneficios Tendencias en modalidades de trabajo Tendencias en mediciones organizacionales (clima, nos, cultura)",EMP-0378,P-00781,Eventos presenciales
+EP-0341,Analítica de personas y datos en TH,Texto libre (palabras clave),"Profundizar en este tema Tendencias de prácticas de beneficios Tendencias en modalidades de trabajo Tendencias en mediciones organizacionales (clima, nos, cultura)",EMP-0378,P-00781,Eventos presenciales
+EP-0342,Experiencia del colaborador y retención,Texto libre (palabras clave),Como bajar el índice de rotación de comercialss,EMP-0832,P-01620,Eventos presenciales
+EP-0343,Otro / sin clasificar,Texto libre (palabras clave),Algo similar mil gracias,EMP-0676,P-02456,Eventos presenciales
+EP-0344,"Nómina, compensación y beneficios",Texto libre (palabras clave),Más de compensación,SIN-EMPRESA,,Eventos presenciales
+EP-0346,Legislación laboral y reforma laboral,Texto libre (palabras clave),Tendencias de mercado en cuanto a movilidad y beneficios en este tipo de contrataciones.,EMP-0206,P-02733,Eventos presenciales
+EP-0346,"Nómina, compensación y beneficios",Texto libre (palabras clave),Tendencias de mercado en cuanto a movilidad y beneficios en este tipo de contrataciones.,EMP-0206,P-02733,Eventos presenciales
+EP-0347,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),Como liderar equipos remotos,SIN-EMPRESA,P-02734,Eventos presenciales
+EP-0349,Otro / sin clasificar,Texto libre (palabras clave),Me hubiese gustado que tuviéramos más info de todos los países Que nos fuéramos con un one page Con unas láminas con más info sobre Latam Que nos quedara de la sesión un workbook algo con que llegar a la oficina a seguir chequeándo los vacíos las oportunidades Entender más sobre Latam,EMP-0495,P-00029,Eventos presenciales
+EP-0351,Otro / sin clasificar,Texto libre (palabras clave),Toma de decisiones basadas en data,SIN-EMPRESA,,Eventos presenciales
+EP-0353,Otro / sin clasificar,Texto libre (palabras clave),Amante de la berraquera de las mujeres!!,EMP-1025,P-02437,Eventos presenciales
+EP-0354,Otro / sin clasificar,Texto libre (palabras clave),Marca personal corporativa,EMP-0299,P-02737,Eventos presenciales
+EP-0356,Otro / sin clasificar,Texto libre (palabras clave),"Estudios gerenciales, que opinan las cabezas de las brechas.",EMP-0031,P-02471,Eventos presenciales
+EP-0357,Otro / sin clasificar,Texto libre (palabras clave),Desarrollo de equipos,EMP-1025,P-02738,Eventos presenciales
+EP-0358,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),Liderazgo de las mujerea en vista de genero contrario,EMP-0206,P-02739,Eventos presenciales
+EP-0358,Diversidad e inclusión,Texto libre (palabras clave),Liderazgo de las mujerea en vista de genero contrario,EMP-0206,P-02739,Eventos presenciales
+EP-0359,Otro / sin clasificar,Texto libre (palabras clave),Me encantaría aprender sobre Radical Candor,EMP-0091,P-02483,Eventos presenciales
+EP-0361,Bienestar y salud mental en el trabajo,Texto libre (palabras clave),Manejo de la presión laboral,EMP-0277,P-00046,Eventos presenciales
+EP-0366,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),Profundización en liderazgo femenino. Herramientas de feedback,EMP-0180,P-02476,Eventos presenciales
+EP-0368,"Nómina, compensación y beneficios",Texto libre (palabras clave),Compensación Estratégica y Beneficios,EMP-0306,P-00027,Eventos presenciales
+EP-0369,"Aprendizaje, formación y desarrollo",Texto libre (palabras clave),organizaciones basadas en habilidades.,EMP-0206,P-02479,Eventos presenciales
+EP-0370,Otro / sin clasificar,Texto libre (palabras clave),Radical Candor... como abordarlo desde las organizaciones,EMP-0360,P-01895,Eventos presenciales
+EP-0372,Otro / sin clasificar,Texto libre (palabras clave),Radical candor,EMP-0360,P-02473,Eventos presenciales
+EP-0373,Otro / sin clasificar,Texto libre (palabras clave),Conversaciones dificiles,EMP-0091,P-02740,Eventos presenciales
+EP-0375,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),Seguir hablando de liderazgo.,EMP-0124,P-01924,Eventos presenciales
+EP-0377,Otro / sin clasificar,Texto libre (palabras clave),Eatregias para el 2027,EMP-1591,P-01704,Eventos presenciales
+EP-0380,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),IA y liderazgo,EMP-0206,P-02743,Eventos presenciales
+EP-0380,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),IA y liderazgo,EMP-0206,P-02743,Eventos presenciales
+EP-0382,Otro / sin clasificar,Texto libre (palabras clave),Más temas que sigan conectando,SIN-EMPRESA,P-02744,Eventos presenciales
+EP-0384,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),"Todo lo relacionado con temas de liderazgo, fantástico !",EMP-1768,P-02494,Eventos presenciales
+EP-0386,Bienestar y salud mental en el trabajo,Texto libre (palabras clave),"Guía de desarrollo de Power Skills (Inner Development Goals, traída a Colombia para el contexto Empresarial). Marcos de trabajo para la promoción de la Salud Mental.",EMP-0400,P-00993,Eventos presenciales
+EP-0389,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),"Mediciones de cultura, posicionamiento cultural, empresas aumentadas al 2030 y sus retos desde la visual de talento humano .",EMP-0521,P-02516,Eventos presenciales
+EP-0389,Analítica de personas y datos en TH,Texto libre (palabras clave),"Mediciones de cultura, posicionamiento cultural, empresas aumentadas al 2030 y sus retos desde la visual de talento humano .",EMP-0521,P-02516,Eventos presenciales
+EP-0391,Otro / sin clasificar,Texto libre (palabras clave),Silver economy y longevidad,SIN-EMPRESA,,Eventos presenciales
+EP-0392,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),"IA en empresas de manofactura, incorporación para pymes",EMP-0470,P-02747,Eventos presenciales
+EP-0393,Otro / sin clasificar,Texto libre (palabras clave),Estuvo genial y muy orgánica. Sugiero casos con lo que no funcionó como lecciones aprendidas,EMP-0218,P-02517,Eventos presenciales
+EP-0394,"Nómina, compensación y beneficios",Texto libre (palabras clave),Compensación y Fudelizacion de Talento,EMP-0827,P-01649,Eventos presenciales
+EP-0395,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Como incorporar la IA en los equipos de Talento para automatizar los procesos,EMP-0853,P-01567,Eventos presenciales
+EP-0397,"Aprendizaje, formación y desarrollo",Texto libre (palabras clave),Planes de sucesión,EMP-0407,P-00996,Eventos presenciales
+EP-0398,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),"Temas de comunicaciones, desarrollo de métricas y herramientas de medición para el área de comunicación. Acompañamiento de la divulgación de proyectos o actividades de cambio y cultura",SIN-EMPRESA,,Eventos presenciales
+EP-0398,Analítica de personas y datos en TH,Texto libre (palabras clave),"Temas de comunicaciones, desarrollo de métricas y herramientas de medición para el área de comunicación. Acompañamiento de la divulgación de proyectos o actividades de cambio y cultura",SIN-EMPRESA,,Eventos presenciales
+EP-0400,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Cómo mantener el pensamiento crítico con la moda de la IA,EMP-1431,P-02748,Eventos presenciales
+EP-0402,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Continuar con el tema cultural que impacta el desarrollo de la IA,EMP-1799,P-02749,Eventos presenciales
+EP-0402,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Continuar con el tema cultural que impacta el desarrollo de la IA,EMP-1799,P-02749,Eventos presenciales
+EV-0001,Analítica de personas y datos en TH,Texto libre (palabras clave),Las mejores mediciones del eNPS,SIN-EMPRESA,,Eventos virtuales
+EV-0002,Analítica de personas y datos en TH,Texto libre (palabras clave),Indicadores de Talento Humano,EMP-0322,P-01927,Eventos virtuales
+EV-0003,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),El burnout en el segmento: líderes,EMP-1800,P-02751,Eventos virtuales
+EV-0004,Bienestar y salud mental en el trabajo,Texto libre (palabras clave),Salud mental en las organizaciones y bienestar integral en las organizaciones,EMP-0204,P-01708,Eventos virtuales
+EV-0005,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),"Temas relacionados con IA , seguir fortaleciendo este tema y las charlas relacionadas con salud mental",EMP-0243,P-02752,Eventos virtuales
+EV-0005,Bienestar y salud mental en el trabajo,Texto libre (palabras clave),"Temas relacionados con IA , seguir fortaleciendo este tema y las charlas relacionadas con salud mental",EMP-0243,P-02752,Eventos virtuales
+EV-0007,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),Diferencias y resultados de trabajar con líderes y jefes,EMP-1801,P-02753,Eventos virtuales
+EV-0008,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),El tema está interesante para que los líderes tenga idea de cómo manejar a sus empleados,SIN-EMPRESA,,Eventos virtuales
+EV-0009,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),"Liderazgo, IA, poder bi, plataformas para hacer presentaciones",EMP-0443,P-00404,Eventos virtuales
+EV-0009,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),"Liderazgo, IA, poder bi, plataformas para hacer presentaciones",EMP-0443,P-00404,Eventos virtuales
+EV-0010,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),"Presencia ejecutiva, Comunicación con Liderazgo",SIN-EMPRESA,,Eventos virtuales
+EV-0010,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),"Presencia ejecutiva, Comunicación con Liderazgo",SIN-EMPRESA,,Eventos virtuales
+EV-0012,Otro / sin clasificar,Texto libre (palabras clave),Más resultados,EMP-1802,P-02754,Eventos virtuales
+EV-0013,Bienestar y salud mental en el trabajo,Texto libre (palabras clave),"Un evento muy interesante, si se pudiese continuar profundizando en el tema sería fenomenal ya que esta emoción es de vital importancia en primer lugar para el clima laboral, el bienestar de las personas y de gran aporte en los resultados.",EMP-0206,P-02755,Eventos virtuales
+EV-0014,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Me gustaría ver cultura organizacional,EMP-1803,P-02756,Eventos virtuales
+EV-0015,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Cultura laboral,EMP-0487,P-02757,Eventos virtuales
+EV-0016,Bienestar y salud mental en el trabajo,Texto libre (palabras clave),Salud mental y cómo afecta el mercadeo interno de una compañía a esa felicidad,EMP-0204,P-02758,Eventos virtuales
+EV-0017,Bienestar y salud mental en el trabajo,Texto libre (palabras clave),Tendencias de bienestar 2025,EMP-1803,P-02759,Eventos virtuales
+EV-0018,Relaciones laborales y sindicales,Texto libre (palabras clave),Procesos disciplinarios con personas sindicalizadas,SIN-EMPRESA,,Eventos virtuales
+EV-0019,Otro / sin clasificar,Texto libre (palabras clave),Pautas para el desarrollo de los procesos disciplinarios sobre abuso del derecho.,EMP-1041,P-02760,Eventos virtuales
+EV-0020,Relaciones laborales y sindicales,Texto libre (palabras clave),"Seguir con la presentación y análisis de estos temas sindicales, gracias",EMP-0066,P-00059,Eventos virtuales
+EV-0021,Legislación laboral y reforma laboral,Texto libre (palabras clave),"Pagos en especie, Gestión de talento en situación de discapacidad, nuevas formas de contratación laboral.",EMP-1072,P-00348,Eventos virtuales
+EV-0022,Relaciones laborales y sindicales,Texto libre (palabras clave),Laboral individual Disciplinarios Sindicatos Jurisprudencia actual,EMP-0096,P-02761,Eventos virtuales
+EV-0023,Legislación laboral y reforma laboral,Texto libre (palabras clave),Fuero de pre pensión,EMP-1036,P-02762,Eventos virtuales
+EV-0023,Pensiones y seguridad social,Texto libre (palabras clave),Fuero de pre pensión,EMP-1036,P-02762,Eventos virtuales
+EV-0024,Otro / sin clasificar,Texto libre (palabras clave),Actualidad laboral,EMP-0708,P-02763,Eventos virtuales
+EV-0025,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Implicacionea de la IA en la geatión humana,EMP-0629,P-02764,Eventos virtuales
+EV-0026,Otro / sin clasificar,Texto libre (palabras clave),Sobre el manejo de procesos disciplinarios,EMP-0495,P-02765,Eventos virtuales
+EV-0027,Otro / sin clasificar,Texto libre (palabras clave),Por favor compartir los fallos recientes donde se ha alegado el abuso,EMP-0510,P-02766,Eventos virtuales
+EV-0029,Legislación laboral y reforma laboral,Texto libre (palabras clave),Nos gustaría que se programara una nueva charla para profundizar más este tema desde las acciones legales y la estrategia.,EMP-1041,P-02767,Eventos virtuales
+EV-0030,Legislación laboral y reforma laboral,Texto libre (palabras clave),Fuero de prepensionados,SIN-EMPRESA,,Eventos virtuales
+EV-0030,Pensiones y seguridad social,Texto libre (palabras clave),Fuero de prepensionados,SIN-EMPRESA,,Eventos virtuales
+EV-0031,Legislación laboral y reforma laboral,Texto libre (palabras clave),"Pagos en especie, Gestión de talento en situación de discapacidad, nuevas formas de contratación laboral.",EMP-1072,P-00348,Eventos virtuales
+EV-0032,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),"Inteligencia artificial, resolución de conflictos, que tan viable es el hombre office en la actualidad",EMP-0083,P-02768,Eventos virtuales
+EV-0033,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),Comunicación por líderes en tiempos de crisis. Ser un líder objetivo en equipos con diferentes,EMP-0559,P-01036,Eventos virtuales
+EV-0033,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Comunicación por líderes en tiempos de crisis. Ser un líder objetivo en equipos con diferentes,EMP-0559,P-01036,Eventos virtuales
+EV-0034,Otro / sin clasificar,Texto libre (palabras clave),Manejo emocional,EMP-0020,P-02769,Eventos virtuales
+EV-0036,Bienestar y salud mental en el trabajo,Texto libre (palabras clave),Salud mental,SIN-EMPRESA,,Eventos virtuales
+EV-0037,Otro / sin clasificar,Texto libre (palabras clave),Ampliar en storytelling aplícada a empresa con casos practicos,SIN-EMPRESA,,Eventos virtuales
+EV-0038,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Charlas para personas tímidas y que han fracasado continuamente en sus intentos de comunicar a una audiencia no técnica,EMP-0485,P-02771,Eventos virtuales
+EV-0039,Otro / sin clasificar,Texto libre (palabras clave),Jefes difíciles,EMP-0178,P-00923,Eventos virtuales
+EV-0040,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Todo lo relacionado a comunicar,EMP-0178,P-02772,Eventos virtuales
+EV-0041,Legislación laboral y reforma laboral,Texto libre (palabras clave),Normatividad legal Coaching Mentoring,SIN-EMPRESA,,Eventos virtuales
+EV-0042,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),Comunicación liderazgo trabajonen equipo inteligencia emocional,EMP-0311,P-02620,Eventos virtuales
+EV-0042,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Comunicación liderazgo trabajonen equipo inteligencia emocional,EMP-0311,P-02620,Eventos virtuales
+EV-0043,Otro / sin clasificar,Texto libre (palabras clave),Conectar con personal operativo masivo,EMP-0096,P-02773,Eventos virtuales
+EV-0044,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),"Continuar desarrollando contenidos de liderazgo, sucesión, altos potenciales.",SIN-EMPRESA,,Eventos virtuales
+EV-0044,"Aprendizaje, formación y desarrollo",Texto libre (palabras clave),"Continuar desarrollando contenidos de liderazgo, sucesión, altos potenciales.",SIN-EMPRESA,,Eventos virtuales
+EV-0045,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),Liderazgo Transformacional Empatía de líderes hacia colaboradores,SIN-EMPRESA,,Eventos virtuales
+EV-0045,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Liderazgo Transformacional Empatía de líderes hacia colaboradores,SIN-EMPRESA,,Eventos virtuales
+EV-0045,"Aprendizaje, formación y desarrollo",Texto libre (palabras clave),Liderazgo Transformacional Empatía de líderes hacia colaboradores,SIN-EMPRESA,,Eventos virtuales
+EV-0046,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Herramientas IA que facilitan la experiencia de los colaboradores e indicadores de gestión,EMP-1240,P-02774,Eventos virtuales
+EV-0046,Analítica de personas y datos en TH,Texto libre (palabras clave),Herramientas IA que facilitan la experiencia de los colaboradores e indicadores de gestión,EMP-1240,P-02774,Eventos virtuales
+EV-0047,Otro / sin clasificar,Texto libre (palabras clave),Más profundidad,EMP-0206,P-02743,Eventos virtuales
+EV-0048,Otro / sin clasificar,Texto libre (palabras clave),Profundizar en el diseño de herramientas expuestas en esta sesion,EMP-0156,P-02775,Eventos virtuales
+EV-0049,Bienestar y salud mental en el trabajo,Texto libre (palabras clave),Salud Mental en la organizacion,EMP-1804,P-02776,Eventos virtuales
+EV-0050,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),La implementación de tecnologías e innovaciones en el sector,EMP-0586,P-02610,Eventos virtuales
+EV-0052,"Atracción, selección y marca empleadora",Texto libre (palabras clave),Selección de personas,SIN-EMPRESA,,Eventos virtuales
+EV-0053,"Nómina, compensación y beneficios",Texto libre (palabras clave),Compensación y beneficios a los comerciales y vendedores.,EMP-1805,P-02777,Eventos virtuales
+EV-0054,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),Seguir con temas de liderazgo y cultura,EMP-0217,P-01180,Eventos virtuales
+EV-0054,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Seguir con temas de liderazgo y cultura,EMP-0217,P-01180,Eventos virtuales
+EV-0055,Experiencia del colaborador y retención,Texto libre (palabras clave),Temas muy relacionados con experiencia del colaborador,EMP-0523,P-01698,Eventos virtuales
+EV-0056,Otro / sin clasificar,Texto libre (palabras clave),Maravilloso!,EMP-0567,P-02778,Eventos virtuales
+EV-0057,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Continuar con estrategias para diseñar de cultura,EMP-1806,P-02779,Eventos virtuales
+EV-0058,Otro / sin clasificar,Texto libre (palabras clave),Experiencia del empleado,EMP-0204,P-00095,Eventos virtuales
+EV-0059,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),"Gracias. Muy interesante. Me gustaría que abordemos temas de IA en Talento Humano, su impacto. Tambien acciones estratégicas para ser un real aliado estratégico de los negocios.",EMP-0613,P-02780,Eventos virtuales
+EV-0060,"Atracción, selección y marca empleadora",Texto libre (palabras clave),Perfiles de cargo y las tendencias y home office,EMP-0567,P-02781,Eventos virtuales
+EV-0061,"Aprendizaje, formación y desarrollo",Texto libre (palabras clave),Habilidades blandas y manejo de emociones,EMP-1807,P-02782,Eventos virtuales
+EV-0062,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Gestionar las preferencias de cultura,EMP-0567,P-02783,Eventos virtuales
+EV-0063,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Estrategias de experiencias Cultura organizacional Valores organizacionales,EMP-0567,P-02784,Eventos virtuales
+EV-0064,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),Tipos de liderazgo,EMP-0567,P-02785,Eventos virtuales
+EV-0065,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Experiencia del colaborador y digitalizacion,SIN-EMPRESA,,Eventos virtuales
+EV-0065,Experiencia del colaborador y retención,Texto libre (palabras clave),Experiencia del colaborador y digitalizacion,SIN-EMPRESA,,Eventos virtuales
+EV-0066,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Evaluación desempeño laboral Cultura organizacional,EMP-1808,P-02786,Eventos virtuales
+EV-0066,Gestión del desempeño,Texto libre (palabras clave),Evaluación desempeño laboral Cultura organizacional,EMP-1808,P-02786,Eventos virtuales
+EV-0067,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),"Cómo se están articulando los procesos de tecnología y la aplicación de IA, en los proceso claves de HR. Como analizar financieramente estos impactos.",SIN-EMPRESA,,Eventos virtuales
+EV-0068,Otro / sin clasificar,Texto libre (palabras clave),Más sobre experiencia al colaborador,EMP-0523,P-02787,Eventos virtuales
+EV-0069,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Temas sobre cultura organizacional.,EMP-0834,P-02788,Eventos virtuales
+EV-0070,Otro / sin clasificar,Texto libre (palabras clave),- Manejo de herramientas ágiles e innovación - Estrategias de Desarrollo,EMP-1809,P-02789,Eventos virtuales
+EV-0071,Otro / sin clasificar,Texto libre (palabras clave),Herramientas de escucha,EMP-0206,P-02790,Eventos virtuales
+EV-0072,Otro / sin clasificar,Texto libre (palabras clave),Donde vimos los picos negativos del colaborador ¿cómo podemos hacer para mejorar esta tendencia baja?,SIN-EMPRESA,,Eventos virtuales
+EV-0073,Otro / sin clasificar,Texto libre (palabras clave),PNL empresarial,EMP-1810,P-02791,Eventos virtuales
+EV-0075,Legislación laboral y reforma laboral,Texto libre (palabras clave),Reforma laboral.,EMP-0567,P-02792,Eventos virtuales
+EV-0076,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Inteligencia artificial,EMP-1811,P-02793,Eventos virtuales
+EV-0077,Otro / sin clasificar,Texto libre (palabras clave),Cómo manejar la alta carga laboral y el balance personal cuándo no tienes más recursos,SIN-EMPRESA,,Eventos virtuales
+EV-0078,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),Continuar contenidos de liderazgo.,EMP-0206,P-02487,Eventos virtuales
+EV-0079,Otro / sin clasificar,Texto libre (palabras clave),Mayor profundidad,EMP-0206,P-02743,Eventos virtuales
+EV-0080,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Tecnología en TH,EMP-0206,P-00936,Eventos virtuales
+EV-0081,Otro / sin clasificar,Texto libre (palabras clave),"Me gustaría en uno de los webinars aportar, acerca de la importancia del feedback constructivo, conectado con el propósito. Sé que es un tema que puede ser de interés en los equipos.",EMP-1593,P-01728,Eventos virtuales
+EV-0082,Legislación laboral y reforma laboral,Texto libre (palabras clave),Reforma pensional,EMP-0380,P-00785,Eventos virtuales
+EV-0082,Pensiones y seguridad social,Texto libre (palabras clave),Reforma pensional,EMP-0380,P-00785,Eventos virtuales
+EV-0083,Otro / sin clasificar,Texto libre (palabras clave),Posiciones más actuales de la Corte Suprema de Justicia frente a diversos temas laborales,EMP-1066,P-00130,Eventos virtuales
+EV-0084,Legislación laboral y reforma laboral,Texto libre (palabras clave),Actualizaciones de las nuevas normas de acuerdo a los cambios y que amplíen los tiempos sobre estas charlas en especial sobre las reformas pensional. Y laboral.,EMP-1812,P-02794,Eventos virtuales
+EV-0084,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Actualizaciones de las nuevas normas de acuerdo a los cambios y que amplíen los tiempos sobre estas charlas en especial sobre las reformas pensional. Y laboral.,EMP-1812,P-02794,Eventos virtuales
+EV-0084,Pensiones y seguridad social,Texto libre (palabras clave),Actualizaciones de las nuevas normas de acuerdo a los cambios y que amplíen los tiempos sobre estas charlas en especial sobre las reformas pensional. Y laboral.,EMP-1812,P-02794,Eventos virtuales
+EV-0085,Otro / sin clasificar,Texto libre (palabras clave),Estás actualidades son maravillosas!,EMP-0481,P-02795,Eventos virtuales
+EV-0086,Legislación laboral y reforma laboral,Texto libre (palabras clave),"Si se expide la reforma, sería importante realizarlo sobre el tema.",EMP-0206,P-02796,Eventos virtuales
+EV-0087,Legislación laboral y reforma laboral,Texto libre (palabras clave),"Ahondar en los cambios introducido en la reforma laboral, sobre procedimiento disciplinario.",SIN-EMPRESA,,Eventos virtuales
+EV-0087,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),"Ahondar en los cambios introducido en la reforma laboral, sobre procedimiento disciplinario.",SIN-EMPRESA,,Eventos virtuales
+EV-0088,Otro / sin clasificar,Texto libre (palabras clave),Temas relevantes y de actualidad,EMP-0206,P-02797,Eventos virtuales
+EV-0089,Legislación laboral y reforma laboral,Texto libre (palabras clave),Fueros,EMP-1813,P-02798,Eventos virtuales
+EV-0090,Legislación laboral y reforma laboral,Texto libre (palabras clave),Tratar la reforma por temas con el fin de encontrar caminos y formas de abordarla con los menores impactos posibles,EMP-1662,P-02163,Eventos virtuales
+EV-0091,Legislación laboral y reforma laboral,Texto libre (palabras clave),Excelente sería bueno una presentación con el uno a uno de la reforma laboral,EMP-1814,P-02799,Eventos virtuales
+EV-0092,Relaciones laborales y sindicales,Texto libre (palabras clave),Sobre relaciones laborales.,EMP-0912,P-01823,Eventos virtuales
+EV-0093,Otro / sin clasificar,Texto libre (palabras clave),Profundizar en este tema,EMP-1815,P-02800,Eventos virtuales
+EV-0094,Legislación laboral y reforma laboral,Texto libre (palabras clave),Detalle aplicación puntos de la reforma por grupos de interés.,EMP-1816,P-02801,Eventos virtuales
+EV-0095,Legislación laboral y reforma laboral,Texto libre (palabras clave),Reforma laboral y pensional,EMP-0613,P-02338,Eventos virtuales
+EV-0095,Pensiones y seguridad social,Texto libre (palabras clave),Reforma laboral y pensional,EMP-0613,P-02338,Eventos virtuales
+EV-0096,Legislación laboral y reforma laboral,Texto libre (palabras clave),"Liquidación de extras en festivos, qué cambiaría esto con la reforma.",EMP-0461,P-02802,Eventos virtuales
+EV-0097,Otro / sin clasificar,Texto libre (palabras clave),Casos matemáticos comparables Mostrar presentación de apoyo,EMP-1817,P-02803,Eventos virtuales
+EV-0098,Legislación laboral y reforma laboral,Texto libre (palabras clave),El impacto en las empresas de la reforma,EMP-1818,P-02804,Eventos virtuales
+EV-0100,Legislación laboral y reforma laboral,Texto libre (palabras clave),Dar continuidad a la aplicación de la reforma laboral.,EMP-1820,P-02806,Eventos virtuales
+EV-0103,Legislación laboral y reforma laboral,Texto libre (palabras clave),Reforma laboral y jornada que la dicte el experto el Dr Chapman.,SIN-EMPRESA,,Eventos virtuales
+EV-0104,Otro / sin clasificar,Texto libre (palabras clave),"directamente como se aplican las normas! para que no haya controversias en cuanto a opiniones de orden político y demás aspectos que si bien son importantes, es pertinente una específicamente para saber cómo se deben aplicar las nuevas normas , concretamente!",EMP-0063,P-02625,Eventos virtuales
+EV-0105,Legislación laboral y reforma laboral,Texto libre (palabras clave),Constante ampliación de esta nueva ley,EMP-1823,P-02809,Eventos virtuales
+EV-0106,Legislación laboral y reforma laboral,Texto libre (palabras clave),Reforma pensional y reglamentación de ambas reformas,EMP-0331,P-01668,Eventos virtuales
+EV-0106,Pensiones y seguridad social,Texto libre (palabras clave),Reforma pensional y reglamentación de ambas reformas,EMP-0331,P-01668,Eventos virtuales
+EV-0107,Otro / sin clasificar,Texto libre (palabras clave),"Un espacio más para ampliar las dudas que aún se tienen, muy valioso el espacio",EMP-0650,P-02810,Eventos virtuales
+EV-0108,Otro / sin clasificar,Texto libre (palabras clave),Un poco más de contenido,EMP-1814,P-02811,Eventos virtuales
+EV-0109,Legislación laboral y reforma laboral,Texto libre (palabras clave),"Profundizar en la reforma, sabemos que será paulatino su comprensión.",SIN-EMPRESA,,Eventos virtuales
+EV-0110,Legislación laboral y reforma laboral,Texto libre (palabras clave),Más implicaciones de la reforma laboral,EMP-0299,P-02812,Eventos virtuales
+EV-0111,Otro / sin clasificar,Texto libre (palabras clave),Más espacios como este,EMP-1824,P-02813,Eventos virtuales
+EV-0112,Legislación laboral y reforma laboral,Texto libre (palabras clave),Más sobre la reforma,EMP-1825,P-02814,Eventos virtuales
+EV-0113,Legislación laboral y reforma laboral,Texto libre (palabras clave),"Profundizar más en la misma reforma por bloques, también ir convocando reunión en la medida que se vaya reglamentando todo lo que hace falta",EMP-0044,P-01983,Eventos virtuales
+EV-0115,Legislación laboral y reforma laboral,Texto libre (palabras clave),Reforma pensional,EMP-0093,P-01123,Eventos virtuales
+EV-0115,Pensiones y seguridad social,Texto libre (palabras clave),Reforma pensional,EMP-0093,P-01123,Eventos virtuales
+EV-0117,Legislación laboral y reforma laboral,Texto libre (palabras clave),Pos relacionados con las reformas actuales que impactan al Talento Humano,EMP-0559,P-01928,Eventos virtuales
+EV-0118,Otro / sin clasificar,Texto libre (palabras clave),Laborales,SIN-EMPRESA,,Eventos virtuales
+EV-0119,Otro / sin clasificar,Texto libre (palabras clave),Profundizar en los temas del SENA y jornada de trabajo,EMP-0281,P-00282,Eventos virtuales
+EV-0120,Legislación laboral y reforma laboral,Texto libre (palabras clave),Reforma pensional. Manejo de los aprendices,EMP-1827,P-02817,Eventos virtuales
+EV-0120,Pensiones y seguridad social,Texto libre (palabras clave),Reforma pensional. Manejo de los aprendices,EMP-1827,P-02817,Eventos virtuales
+EV-0121,Legislación laboral y reforma laboral,Texto libre (palabras clave),Seguir ahondando en los cambios que propone la Reforma Laboral y su aplicación; así como lo que se viene con las otras.,EMP-0107,P-02818,Eventos virtuales
+EV-0121,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Seguir ahondando en los cambios que propone la Reforma Laboral y su aplicación; así como lo que se viene con las otras.,EMP-0107,P-02818,Eventos virtuales
+EV-0122,Legislación laboral y reforma laboral,Texto libre (palabras clave),Seguir hablando en cuanto los cambios de la reforma,EMP-1828,P-02819,Eventos virtuales
+EV-0122,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Seguir hablando en cuanto los cambios de la reforma,EMP-1828,P-02819,Eventos virtuales
+EV-0123,Legislación laboral y reforma laboral,Texto libre (palabras clave),Realizar la capacitación sobre la ley 2466 por temas Muchas gracias,EMP-1829,P-02820,Eventos virtuales
+EV-0123,"Aprendizaje, formación y desarrollo",Texto libre (palabras clave),Realizar la capacitación sobre la ley 2466 por temas Muchas gracias,EMP-1829,P-02820,Eventos virtuales
+EV-0124,Legislación laboral y reforma laboral,Texto libre (palabras clave),Fueros de estabilidad laboral,EMP-1076,P-02821,Eventos virtuales
+EV-0125,"Aprendizaje, formación y desarrollo",Texto libre (palabras clave),Excelente espacio de discusión y aprendizaje,EMP-1824,P-02822,Eventos virtuales
+EV-0126,Legislación laboral y reforma laboral,Texto libre (palabras clave),Legislación laboral,EMP-0613,P-02823,Eventos virtuales
+EV-0127,Legislación laboral y reforma laboral,Texto libre (palabras clave),Reforma pensional,EMP-1400,P-00724,Eventos virtuales
+EV-0127,Pensiones y seguridad social,Texto libre (palabras clave),Reforma pensional,EMP-1400,P-00724,Eventos virtuales
+EV-0129,Legislación laboral y reforma laboral,Texto libre (palabras clave),Insistir en la reforma laboral hay muchos temas que quedaron pendientes,EMP-1830,P-02825,Eventos virtuales
+EV-0130,Otro / sin clasificar,Texto libre (palabras clave),"De interés, y actualización del momento.",SIN-EMPRESA,,Eventos virtuales
+EV-0131,Legislación laboral y reforma laboral,Texto libre (palabras clave),Creo que este tema de la Reforma es tan relevante que debemos continuar con el,EMP-0005,P-01331,Eventos virtuales
+EV-0132,Otro / sin clasificar,Texto libre (palabras clave),Mayor profundidad y aclaración con varios puntos de la norma que pueden tener vacios,SIN-EMPRESA,,Eventos virtuales
+EV-0133,Legislación laboral y reforma laboral,Texto libre (palabras clave),Retos progresivos de la reforma laboral,EMP-1831,P-02826,Eventos virtuales
+EV-0134,Legislación laboral y reforma laboral,Texto libre (palabras clave),Continuar con este tema de la reforma cuando se tengan cosas cerradas y que sean sesiones de uno o dos temas concretos con ejemplos,SIN-EMPRESA,,Eventos virtuales
+EV-0135,Legislación laboral y reforma laboral,Texto libre (palabras clave),"1) Definición de reglas de contratación (término fijo, contrato obra o labor y temporales) 2) Contrato de aprendizaje 3) Dominical y Festivo: clarificar el concepto de habitual y ocacional contrato la nueva reforma.",EMP-0368,P-02827,Eventos virtuales
+EV-0135,"Aprendizaje, formación y desarrollo",Texto libre (palabras clave),"1) Definición de reglas de contratación (término fijo, contrato obra o labor y temporales) 2) Contrato de aprendizaje 3) Dominical y Festivo: clarificar el concepto de habitual y ocacional contrato la nueva reforma.",EMP-0368,P-02827,Eventos virtuales
+EV-0137,Otro / sin clasificar,Texto libre (palabras clave),Desarrollo Talento,EMP-0461,P-02829,Eventos virtuales
+EV-0138,Legislación laboral y reforma laboral,Texto libre (palabras clave),Seguir con lo de la implementación y experiencias de la reforma laboral,SIN-EMPRESA,,Eventos virtuales
+EV-0139,Legislación laboral y reforma laboral,Texto libre (palabras clave),"Reforma laboral, aclarar dudas que aún no han sido claras y se espera normatividad",EMP-1833,P-02830,Eventos virtuales
+EV-0140,Legislación laboral y reforma laboral,Texto libre (palabras clave),Relativos a todos los cambios a nivel legal laboral.,EMP-1834,P-02831,Eventos virtuales
+EV-0140,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Relativos a todos los cambios a nivel legal laboral.,EMP-1834,P-02831,Eventos virtuales
+EV-0141,"Aprendizaje, formación y desarrollo",Texto libre (palabras clave),Ampliar la información,EMP-1407,P-00733,Eventos virtuales
+EV-0143,Otro / sin clasificar,Texto libre (palabras clave),"Mayor concentración y objetividad en los temas y no disfrazar detrás de ""democracia"" o ""introducción"" o ""contexto"" posiciones personales respecto del gobierno. A favor o en contra de este gobierno y de los pasados tenemos que hablar de lo que concierne y las posiciones políticas dejarlas e discutir en otros espacios. Por lo demás gracias.",EMP-1701,P-02419,Eventos virtuales
+EV-0144,Legislación laboral y reforma laboral,Texto libre (palabras clave),Seguir abordando la reforma laboral. Muy interesante,EMP-1835,P-02833,Eventos virtuales
+EV-0145,Legislación laboral y reforma laboral,Texto libre (palabras clave),La aplicación práctica de esta reforma en cada uno de los aspectos nuevos,EMP-0613,P-02834,Eventos virtuales
+EV-0146,Otro / sin clasificar,Texto libre (palabras clave),Codigo procesal del trabajo,EMP-1800,P-02835,Eventos virtuales
+EV-0147,Otro / sin clasificar,Texto libre (palabras clave),Reglamento Inter,EMP-1832,P-02836,Eventos virtuales
+EV-0148,Otro / sin clasificar,Texto libre (palabras clave),Estabilidad laboral,EMP-1836,P-02837,Eventos virtuales
+EV-0150,Legislación laboral y reforma laboral,Texto libre (palabras clave),Reforma pensional y gestión humana legislación laboral,EMP-1837,P-02838,Eventos virtuales
+EV-0150,Pensiones y seguridad social,Texto libre (palabras clave),Reforma pensional y gestión humana legislación laboral,EMP-1837,P-02838,Eventos virtuales
+EV-0151,Otro / sin clasificar,Texto libre (palabras clave),Me interesa tomar la segunda sesion,EMP-1067,P-02839,Eventos virtuales
+EV-0153,Otro / sin clasificar,Texto libre (palabras clave),Cómo crear chatbot de recursos humanos,EMP-0561,P-02840,Eventos virtuales
+EV-0154,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Más IA este tema me encanta,EMP-0005,P-01403,Eventos virtuales
+EV-0155,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),"Hago parte del área comercial de mi empresa, pero súper interesante el tema de la adopción de la IA",EMP-1838,P-02841,Eventos virtuales
+EV-0156,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),"Me interesa participar del curso, sin embargo pienso que la panelista iba muy rápido y quizás muchas de las personas no han interactuando con programación aunque sea básica, lo que puede aumentar la resistencia al uso de IA.",EMP-0465,P-02842,Eventos virtuales
+EV-0157,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Gestion del cambio para acompañar adopción de IA en las organizaciones,EMP-0567,P-02843,Eventos virtuales
+EV-0157,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Gestion del cambio para acompañar adopción de IA en las organizaciones,EMP-0567,P-02843,Eventos virtuales
+EV-0158,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Adopción de inteligencia artificial el TH,EMP-1839,P-02844,Eventos virtuales
+EV-0160,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Más clases de IA,EMP-0993,P-02846,Eventos virtuales
+EV-0161,Otro / sin clasificar,Texto libre (palabras clave),Chatbots,EMP-0404,P-02847,Eventos virtuales
+EV-0162,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Seguir con clases de IA,EMP-0157,P-02848,Eventos virtuales
+EV-0164,Otro / sin clasificar,Texto libre (palabras clave),Me gustaría tener un temario mucho más básico. Soy nueva en este tema y quedé perdida en l explicación.,EMP-1840,P-02850,Eventos virtuales
+EV-0165,Otro / sin clasificar,Texto libre (palabras clave),Más eventos prácticos como este y me sumo a nuevos cursos,EMP-0286,P-02851,Eventos virtuales
+EV-0166,"Atracción, selección y marca empleadora",Texto libre (palabras clave),Pruebas de selección que identifiquen estado mental,EMP-0279,P-02608,Eventos virtuales
+EV-0167,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Sesión 2 IA para HR,SIN-EMPRESA,,Eventos virtuales
+EV-0168,Otro / sin clasificar,Texto libre (palabras clave),Me gustaría participar en el espacio ofrecido por [PERSONA],EMP-1841,P-02852,Eventos virtuales
+EV-0169,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Seguir con IA aplicada a RRHH,EMP-0559,P-01928,Eventos virtuales
+EV-0170,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),IA aplicada a las comunicaciones internas,EMP-0587,P-02853,Eventos virtuales
+EV-0170,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),IA aplicada a las comunicaciones internas,EMP-0587,P-02853,Eventos virtuales
+EV-0171,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Hacer lo que dijo [PERSONA] de hacer más clases de IA,EMP-0338,P-02854,Eventos virtuales
+EV-0172,"Aprendizaje, formación y desarrollo",Texto libre (palabras clave),Continuar con la capacitación,EMP-1842,P-02855,Eventos virtuales
+EV-0173,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),IA aplicada a reclutamiento y experiencia de empleado,EMP-1843,P-02856,Eventos virtuales
+EV-0173,"Atracción, selección y marca empleadora",Texto libre (palabras clave),IA aplicada a reclutamiento y experiencia de empleado,EMP-1843,P-02856,Eventos virtuales
+EV-0174,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Temas de IA,EMP-0157,P-02857,Eventos virtuales
+EV-0175,"Aprendizaje, formación y desarrollo",Texto libre (palabras clave),Es muy buena la información pero para mi fue bastante rápido el proceso y quedé perdido casi la principio. Si quisiera avanzar mas pero creo que si se puede ir poco a poco sería mejor,EMP-0157,P-02858,Eventos virtuales
+EV-0176,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Cómo desarrollar competencia y capacidad en los trabajadores con la IA,EMP-0286,P-00547,Eventos virtuales
+EV-0177,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Profundizar más en el uso de la IA,EMP-1844,P-02859,Eventos virtuales
+EV-0178,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Metaverso y como la industria puede aprovechar esta tecnología para formación y desarrollo,EMP-0408,P-02860,Eventos virtuales
+EV-0178,"Aprendizaje, formación y desarrollo",Texto libre (palabras clave),Metaverso y como la industria puede aprovechar esta tecnología para formación y desarrollo,EMP-0408,P-02860,Eventos virtuales
+EV-0179,Otro / sin clasificar,Texto libre (palabras clave),Estrategias para la retención de personal,EMP-1435,P-02861,Eventos virtuales
+EV-0180,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),Adaptabilidad en el Mundo actual para gestionar liderazgo y cultura adecuada.,EMP-1457,P-01124,Eventos virtuales
+EV-0180,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Adaptabilidad en el Mundo actual para gestionar liderazgo y cultura adecuada.,EMP-1457,P-01124,Eventos virtuales
+EV-0181,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),"Retos de IA para construir agentes, con casos prácticos y ejecución en tiempo real (puede ser un ejercicio sencillo, como hacer la lista de mercado o hacer el plan de comidas de la semana)",SIN-EMPRESA,,Eventos virtuales
+EV-0183,Otro / sin clasificar,Texto libre (palabras clave),Potencializacion humana,SIN-EMPRESA,,Eventos virtuales
+EV-0184,Gestión del desempeño,Texto libre (palabras clave),Gestión del desempeño,EMP-0290,P-02862,Eventos virtuales
+EV-0185,Otro / sin clasificar,Texto libre (palabras clave),Seguir reforzando estas estrategias,EMP-0779,P-00194,Eventos virtuales
+EV-0186,"Nómina, compensación y beneficios",Texto libre (palabras clave),Salarios emocionales por sectores,SIN-EMPRESA,,Eventos virtuales
+EV-0187,Legislación laboral y reforma laboral,Texto libre (palabras clave),Mayor ampliación de los cambios laborales,EMP-1279,P-00486,Eventos virtuales
+EV-0187,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Mayor ampliación de los cambios laborales,EMP-1279,P-00486,Eventos virtuales
+EV-0188,Legislación laboral y reforma laboral,Texto libre (palabras clave),Evolución del ajuste del salario mínimo 2026 y jornada,EMP-0109,P-02418,Eventos virtuales
+EV-0188,"Nómina, compensación y beneficios",Texto libre (palabras clave),Evolución del ajuste del salario mínimo 2026 y jornada,EMP-0109,P-02418,Eventos virtuales
+EV-0189,"Nómina, compensación y beneficios",Texto libre (palabras clave),Competitividad salarial,EMP-1238,P-00389,Eventos virtuales
+EV-0190,"Nómina, compensación y beneficios",Texto libre (palabras clave),Bandas salariales ideales en una compañía o como se construye,EMP-0090,P-00026,Eventos virtuales
+EV-0191,Otro / sin clasificar,Texto libre (palabras clave),Siempre temas de actualidad laboral como este,SIN-EMPRESA,,Eventos virtuales
+EV-0192,Legislación laboral y reforma laboral,Texto libre (palabras clave),Análisis histórico del crecimiento del salario mínimo en la economía del pais.,SIN-EMPRESA,,Eventos virtuales
+EV-0192,"Nómina, compensación y beneficios",Texto libre (palabras clave),Análisis histórico del crecimiento del salario mínimo en la economía del pais.,SIN-EMPRESA,,Eventos virtuales
+EV-0194,Legislación laboral y reforma laboral,Texto libre (palabras clave),Reforma pensional y laboral,EMP-1845,P-02864,Eventos virtuales
+EV-0194,Pensiones y seguridad social,Texto libre (palabras clave),Reforma pensional y laboral,EMP-1845,P-02864,Eventos virtuales
+EV-0195,Gestión del desempeño,Texto libre (palabras clave),"Modelos de desempeño, esquema de remuneración, people analytics",EMP-0487,P-00040,Eventos virtuales
+EV-0195,Analítica de personas y datos en TH,Texto libre (palabras clave),"Modelos de desempeño, esquema de remuneración, people analytics",EMP-0487,P-00040,Eventos virtuales
+EV-0196,Legislación laboral y reforma laboral,Texto libre (palabras clave),Mas Estrategias para afrontar el incremento y l reforma,EMP-0352,P-01828,Eventos virtuales
+EV-0199,Otro / sin clasificar,Texto libre (palabras clave),Temas en tendencia que estén en el momento,EMP-1150,P-00695,Eventos virtuales
+EV-0200,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),Como apoyar a lideres y colaboradores para sostener conversaciones dificiles Retos de lideres y colaboradores en el escenario colombiano y como gestionarlos,EMP-0551,P-01030,Eventos virtuales
+EV-0201,Otro / sin clasificar,Texto libre (palabras clave),Temas como.este que afectan el día a fía de rhs,EMP-1402,P-00726,Eventos virtuales
+EV-0203,Otro / sin clasificar,Texto libre (palabras clave),"Innovación, el rol de las personas en la productividad",EMP-1304,P-00597,Eventos virtuales
+EV-0204,Legislación laboral y reforma laboral,Texto libre (palabras clave),"Con todo este tema de las reformas laborales, sería de gran utilidad una formación con mirada financiera del costo del talento, con todos los rubros.. salario ordinario, emocional, formación etc!!",SIN-EMPRESA,,Eventos virtuales
+EV-0204,"Nómina, compensación y beneficios",Texto libre (palabras clave),"Con todo este tema de las reformas laborales, sería de gran utilidad una formación con mirada financiera del costo del talento, con todos los rubros.. salario ordinario, emocional, formación etc!!",SIN-EMPRESA,,Eventos virtuales
+EV-0204,"Aprendizaje, formación y desarrollo",Texto libre (palabras clave),"Con todo este tema de las reformas laborales, sería de gran utilidad una formación con mirada financiera del costo del talento, con todos los rubros.. salario ordinario, emocional, formación etc!!",SIN-EMPRESA,,Eventos virtuales
+EV-0205,"Nómina, compensación y beneficios",Texto libre (palabras clave),"Bandas salariales, liderazgo,",EMP-1364,P-00680,Eventos virtuales
+EV-0205,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),"Bandas salariales, liderazgo,",EMP-1364,P-00680,Eventos virtuales
+EV-0206,Otro / sin clasificar,Texto libre (palabras clave),"Como decidir en momentos criticos y de i certidumbre, Manteniendo arriba a los colaboradores.",EMP-1297,P-00590,Eventos virtuales
+EV-0207,Otro / sin clasificar,Texto libre (palabras clave),Realizar otro encuentro como este para escuchar otras experiencias de directivos gh,EMP-0613,P-00671,Eventos virtuales
+EV-0208,Analítica de personas y datos en TH,Texto libre (palabras clave),Temas de indicadores y diseño organizacional,EMP-0613,P-00407,Eventos virtuales
+EV-0209,Otro / sin clasificar,Texto libre (palabras clave),Impuestos y laboral,EMP-1410,P-00735,Eventos virtuales
+EV-0210,Otro / sin clasificar,Texto libre (palabras clave),Ejemplos productividad Pymes,EMP-0210,P-00485,Eventos virtuales
+EV-0211,Legislación laboral y reforma laboral,Texto libre (palabras clave),Reforma laboral,SIN-EMPRESA,,Eventos virtuales
+EV-0214,"Nómina, compensación y beneficios",Texto libre (palabras clave),Compensación y beneficios,EMP-0382,P-01731,Eventos virtuales
+EV-0215,Otro / sin clasificar,Texto libre (palabras clave),Desarrollar un poco mas las prácticas a futuro de la salud 100% pública,SIN-EMPRESA,,Eventos virtuales
+EV-0216,Legislación laboral y reforma laboral,Texto libre (palabras clave),"Socializar, la nueva ley pensional",EMP-0613,P-01353,Eventos virtuales
+EV-0216,Pensiones y seguridad social,Texto libre (palabras clave),"Socializar, la nueva ley pensional",EMP-0613,P-01353,Eventos virtuales
+EV-0217,Otro / sin clasificar,Texto libre (palabras clave),N\A,EMP-1512,P-01397,Eventos virtuales
+EV-0218,Legislación laboral y reforma laboral,Texto libre (palabras clave),"Sobre derecho Administrativo, derecho de familia y derecho laboral",SIN-EMPRESA,,Eventos virtuales
+EV-0219,Otro / sin clasificar,Texto libre (palabras clave),Levantamiento de velo corporativo,EMP-1512,P-01386,Eventos virtuales
+EV-0220,Legislación laboral y reforma laboral,Texto libre (palabras clave),inclusión de temarios orientados a la actualización del marco jurídico reciente en materia de derecho laboral,EMP-1512,P-01392,Eventos virtuales
+EV-0220,Diversidad e inclusión,Texto libre (palabras clave),inclusión de temarios orientados a la actualización del marco jurídico reciente en materia de derecho laboral,EMP-1512,P-01392,Eventos virtuales
+EV-0221,Otro / sin clasificar,Texto libre (palabras clave),Manejo ante La justicia,SIN-EMPRESA,,Eventos virtuales
+EV-0223,Otro / sin clasificar,Texto libre (palabras clave),Ampliar el tema con representantes del área de Talento humano para que se pueda generar interacción también desde lo que se presenta o llega a T.H,EMP-1847,P-02866,Eventos virtuales
+EV-0225,Otro / sin clasificar,Texto libre (palabras clave),Que canales y líneas de atención se tienen para bordar y dar seguimiento a los temas,EMP-1543,P-01477,Eventos virtuales
+EV-0226,Otro / sin clasificar,Texto libre (palabras clave),Evolución del rol de GH,EMP-1526,P-01459,Eventos virtuales
+EV-0227,Otro / sin clasificar,Texto libre (palabras clave),Faltó tiempo para esta conversación importante,SIN-EMPRESA,,Eventos virtuales
+EV-0228,Legislación laboral y reforma laboral,Texto libre (palabras clave),Todo el tema de talento humano y jurídico,EMP-1553,P-02867,Eventos virtuales
+EV-0229,Legislación laboral y reforma laboral,Texto libre (palabras clave),Pagos de recargos nocturnos y horas extras,EMP-1534,P-01468,Eventos virtuales
+EV-0230,Otro / sin clasificar,Texto libre (palabras clave),Canales Protocolos,EMP-1543,P-02868,Eventos virtuales
+EV-0231,Otro / sin clasificar,Texto libre (palabras clave),Ninguno en particular,EMP-0578,P-02869,Eventos virtuales
+EV-0232,Legislación laboral y reforma laboral,Texto libre (palabras clave),Todo sobre la normatividad vigente,EMP-1562,P-01507,Eventos virtuales
+EV-0233,Otro / sin clasificar,Texto libre (palabras clave),Pago de tiempo extra y todo lo que repercute.,EMP-1522,P-02870,Eventos virtuales
+EV-0235,Acoso laboral y sexual,Texto libre (palabras clave),Taller práctico de manejo de casos de acoso sexual,EMP-1206,P-00337,Eventos virtuales
+EV-0236,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),Liderazgo de equipos multidisplinarios Papel de la Gestión Humana en los diferentes procesos productivos de las empresas,EMP-1559,P-01504,Eventos virtuales
+EV-0237,Otro / sin clasificar,Texto libre (palabras clave),Actualizacion 2026,EMP-1430,P-01599,Eventos virtuales
+EV-0238,Otro / sin clasificar,Texto libre (palabras clave),"Negociación, multinivel",EMP-0173,P-01417,Eventos virtuales
+EV-0239,Otro / sin clasificar,Texto libre (palabras clave),Ampliación de este tema Porque el tiempo fue muy corto,EMP-1399,P-01540,Eventos virtuales
+EV-0241,Otro / sin clasificar,Texto libre (palabras clave),"Sería quizás apropiado hablar del comité de convivencia, de la resolución 3461 de 2025 ¿En qué va eso?",EMP-0078,P-01409,Eventos virtuales
+EV-0242,"Nómina, compensación y beneficios",Texto libre (palabras clave),Compensación y Beneficios. Salario Emocional,EMP-1552,P-02197,Eventos virtuales
+EV-0243,Acoso laboral y sexual,Texto libre (palabras clave),Acoso laboral más al detalle,EMP-1523,P-02871,Eventos virtuales
+EV-0244,Acoso laboral y sexual,Texto libre (palabras clave),Acoso laboral,EMP-0269,P-02872,Eventos virtuales
+EV-0246,Bienestar y salud mental en el trabajo,Texto libre (palabras clave),Riesgo psicosocial,EMP-0679,P-01416,Eventos virtuales
+EV-0247,Legislación laboral y reforma laboral,Texto libre (palabras clave),"Acoso laboral, sexual nuevamente Reforma laboral Aprendices",EMP-1565,P-01511,Eventos virtuales
+EV-0247,Acoso laboral y sexual,Texto libre (palabras clave),"Acoso laboral, sexual nuevamente Reforma laboral Aprendices",EMP-1565,P-01511,Eventos virtuales
+EV-0248,Otro / sin clasificar,Texto libre (palabras clave),Seguir en la 2a parte del tema,EMP-0066,P-00059,Eventos virtuales
+EV-0249,Otro / sin clasificar,Texto libre (palabras clave),Este tema amerita más espacios,EMP-0833,P-00832,Eventos virtuales
+EV-0250,Bienestar y salud mental en el trabajo,Texto libre (palabras clave),Otro espacio como este falto tiempo; estuvo impresionante gracias,EMP-0613,P-01498,Eventos virtuales
+EV-0251,Otro / sin clasificar,Texto libre (palabras clave),Excelen espacio sería excelente si se amplía en otras zonas con sur occidente Cali demasiado valioso.,EMP-1571,P-01609,Eventos virtuales
+EV-0252,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Informen canales de comunicación donde se pueda denunciar,EMP-1541,P-01570,Eventos virtuales
+EV-0253,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),Que se generen espacios de conversación también con líderes de desarrollo humano llevándolo a temas más experimentales.,EMP-0793,P-01376,Eventos virtuales
+EV-0254,"Nómina, compensación y beneficios",Texto libre (palabras clave),Arquitectura del talento. Compensación,EMP-0484,P-01290,Eventos virtuales
+EV-0255,Otro / sin clasificar,Texto libre (palabras clave),Temas de actualidad en materia laboral,EMP-0578,P-01753,Eventos virtuales
+EV-0256,Acoso laboral y sexual,Texto libre (palabras clave),Qué criterios son importantes al momento de realizar la investigación de acoso sexual Ampliar un poco más la conferencia de hoy,SIN-EMPRESA,,Eventos virtuales
+EV-0257,Acoso laboral y sexual,Texto libre (palabras clave),"Validación de casos reales de acoso sexual, y como debe actuar la compañía en los casos específicos",EMP-1572,P-01520,Eventos virtuales
+EV-0258,Otro / sin clasificar,Texto libre (palabras clave),Conversatorios,EMP-1576,P-01528,Eventos virtuales
+EV-0259,Acoso laboral y sexual,Texto libre (palabras clave),Profundización en el manejo del acoso sexual,EMP-1554,P-01495,Eventos virtuales
+EV-0260,"Aprendizaje, formación y desarrollo",Texto libre (palabras clave),Excelente capacitación,SIN-EMPRESA,,Eventos virtuales
+EV-0261,Otro / sin clasificar,Texto libre (palabras clave),- Procesos disciplinarios,EMP-1537,P-01471,Eventos virtuales
+EV-0262,Otro / sin clasificar,Texto libre (palabras clave),Trascender o ir mas a fondo en cada problemática que se presentan en las empresas,EMP-0096,P-01564,Eventos virtuales
+EV-0264,Legislación laboral y reforma laboral,Texto libre (palabras clave),Manejo del incremento del SMLV integral,EMP-1329,P-00628,Eventos virtuales
+EV-0266,Otro / sin clasificar,Texto libre (palabras clave),Todos de gestión humana,EMP-1518,P-01451,Eventos virtuales
+EV-0267,Acoso laboral y sexual,Texto libre (palabras clave),"Acoso laboral, comité de convivencia",EMP-0109,P-02874,Eventos virtuales
+EV-0268,Legislación laboral y reforma laboral,Texto libre (palabras clave),Reforma de pensiones en Colombia,EMP-1282,P-02875,Eventos virtuales
+EV-0268,Pensiones y seguridad social,Texto libre (palabras clave),Reforma de pensiones en Colombia,EMP-1282,P-02875,Eventos virtuales
+EV-0269,Otro / sin clasificar,Texto libre (palabras clave),Sobre el incumplimiento de normas en la parte lega,EMP-1570,P-01518,Eventos virtuales
+EV-0270,Acoso laboral y sexual,Texto libre (palabras clave),La gestión en la intervención y el cómo abordar los casos de reporte de acoso sexual en el ámbito laboral.,EMP-1553,P-01489,Eventos virtuales
+EV-0271,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Estudios de casos y manejo cultural del acoso sexual y laboral,EMP-1240,P-01525,Eventos virtuales
+EV-0271,Acoso laboral y sexual,Texto libre (palabras clave),Estudios de casos y manejo cultural del acoso sexual y laboral,EMP-1240,P-01525,Eventos virtuales
+EV-0272,Bienestar y salud mental en el trabajo,Texto libre (palabras clave),Temas sobre bienestar en las organizaciones,EMP-1526,P-02876,Eventos virtuales
+EV-0273,Legislación laboral y reforma laboral,Texto libre (palabras clave),Legal laboral,SIN-EMPRESA,,Eventos virtuales
+EV-0274,Legislación laboral y reforma laboral,Texto libre (palabras clave),Decreto 0223 de 2026,EMP-0322,P-01377,Eventos virtuales
+EV-0275,Diversidad e inclusión,Texto libre (palabras clave),"Tips para la inspección laboral, sobre normas laborales y temas de inclusión",SIN-EMPRESA,,Eventos virtuales
+EV-0277,Otro / sin clasificar,Texto libre (palabras clave),N A,EMP-0097,P-01336,Eventos virtuales
+EV-0278,Legislación laboral y reforma laboral,Texto libre (palabras clave),Reforma pensional,EMP-0862,P-01837,Eventos virtuales
+EV-0278,Pensiones y seguridad social,Texto libre (palabras clave),Reforma pensional,EMP-0862,P-01837,Eventos virtuales
+EV-0279,Otro / sin clasificar,Texto libre (palabras clave),Sugiero ir resumiendo y enfatizando conclusiones dado que se mencionan opiniones varias pero al final se pierde la conclusión Muchas gracias,EMP-0703,P-00328,Eventos virtuales
+EV-0280,Otro / sin clasificar,Texto libre (palabras clave),Aplicación reducción jornada laboral,EMP-1848,P-02877,Eventos virtuales
+EV-0282,Legislación laboral y reforma laboral,Texto libre (palabras clave),Actualización reglamento legislación laboral,EMP-1837,P-02878,Eventos virtuales
+EV-0283,Legislación laboral y reforma laboral,Texto libre (palabras clave),La aplicación de la lista de chequeo del Decreto 581 Gracias,SIN-EMPRESA,,Eventos virtuales
+EV-0284,Legislación laboral y reforma laboral,Texto libre (palabras clave),Tema relacionado con la contratación de personas con discapacidad para el cumplimiento de lo estipulado en la reforma laboral de junio del año 2025.,EMP-0105,P-01836,Eventos virtuales
+EV-0287,Legislación laboral y reforma laboral,Texto libre (palabras clave),Seguir con actualizaciones legal laboral,EMP-0066,P-00059,Eventos virtuales
+EV-0288,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Liderazgo en la era de la IA,EMP-1552,P-01487,Eventos virtuales
+EV-0288,Liderazgo y desarrollo de líderes,Texto libre (palabras clave),Liderazgo en la era de la IA,EMP-1552,P-01487,Eventos virtuales
+EV-0289,Legislación laboral y reforma laboral,Texto libre (palabras clave),Reforma laboral Estabilidad Laboral Reforzada Protección a la maternidad Escasez de Talento,EMP-0703,P-00328,Eventos virtuales
+EV-0290,Otro / sin clasificar,Texto libre (palabras clave),Manejo de emociones,SIN-EMPRESA,,Eventos virtuales
+EV-0291,Legislación laboral y reforma laboral,Texto libre (palabras clave),Aspectos legales,EMP-0120,P-01846,Eventos virtuales
+EV-0292,"Aprendizaje, formación y desarrollo",Texto libre (palabras clave),Desarrollo de competencias blandas,EMP-1680,P-02215,Eventos virtuales
+EV-0293,Bienestar y salud mental en el trabajo,Texto libre (palabras clave),"Salud mental obligación para las empresas Inclusión, manejo de personas que realizan proceso transgénero",EMP-0120,P-02879,Eventos virtuales
+EV-0293,Diversidad e inclusión,Texto libre (palabras clave),"Salud mental obligación para las empresas Inclusión, manejo de personas que realizan proceso transgénero",EMP-0120,P-02879,Eventos virtuales
+EV-0294,Bienestar y salud mental en el trabajo,Texto libre (palabras clave),Gestión de capital humano y actividades de bienestar post-sismo,EMP-1672,P-02196,Eventos virtuales
+EV-0296,Otro / sin clasificar,Texto libre (palabras clave),Salud metal en situaciones de crisis,EMP-0557,P-01032,Eventos virtuales
+EV-0297,Legislación laboral y reforma laboral,Texto libre (palabras clave),Actualidad normativa,EMP-0397,P-02243,Eventos virtuales
+EV-0300,Otro / sin clasificar,Texto libre (palabras clave),"Seguir actualizando estos temas que surgen del evento telúrico, el camino será largo, mil gracias@",EMP-0066,P-00059,Eventos virtuales
+EV-0301,Legislación laboral y reforma laboral,Texto libre (palabras clave),Actualización de los procesos de reforma que se envíe en revisión. Probabilidades de su aplicación,EMP-1054,P-00057,Eventos virtuales
+EV-0302,Legislación laboral y reforma laboral,Texto libre (palabras clave),Actualización legal,EMP-1689,P-02880,Eventos virtuales
+EV-0303,Otro / sin clasificar,Texto libre (palabras clave),Mecanismo de acompañamiento,EMP-0853,P-01567,Eventos virtuales
+EV-0304,Inteligencia artificial aplicada a talento humano,Texto libre (palabras clave),Inteligencia artificial aplicada a recursos humanos,EMP-1699,P-02263,Eventos virtuales
+EV-0307,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),Actualización en temas de cultura y desarrollo,EMP-1694,P-02254,Eventos virtuales
+EV-0308,Legislación laboral y reforma laboral,Texto libre (palabras clave),Reforma pensional,SIN-EMPRESA,,Eventos virtuales
+EV-0308,Pensiones y seguridad social,Texto libre (palabras clave),Reforma pensional,SIN-EMPRESA,,Eventos virtuales
+EV-0310,Legislación laboral y reforma laboral,Texto libre (palabras clave),Permisos para laborar horas extras,SIN-EMPRESA,,Eventos virtuales
+EV-0311,Legislación laboral y reforma laboral,Texto libre (palabras clave),"Cambios normativos en SST, DEI",EMP-0131,P-01893,Eventos virtuales
+EV-0311,Cultura organizacional y gestión del cambio,Texto libre (palabras clave),"Cambios normativos en SST, DEI",EMP-0131,P-01893,Eventos virtuales
+EV-0311,Seguridad y salud en el trabajo (SST),Texto libre (palabras clave),"Cambios normativos en SST, DEI",EMP-0131,P-01893,Eventos virtuales
+EV-0312,Diversidad e inclusión,Texto libre (palabras clave),Temas de actualidad laboral y economía plateada y equidad,EMP-0153,P-02398,Eventos virtuales
+EV-0313,Otro / sin clasificar,Texto libre (palabras clave),"Todo lo concerniente en materia laboral y en un espacio más amplio de tiempo, con regulación en el vocabulario de los ponentes. Gracias",EMP-1701,P-02419,Eventos virtuales
+EV-0314,Legislación laboral y reforma laboral,Texto libre (palabras clave),Reforma pensional,EMP-0901,P-02286,Eventos virtuales
+EV-0314,Pensiones y seguridad social,Texto libre (palabras clave),Reforma pensional,EMP-0901,P-02286,Eventos virtuales
+EV-0315,Legislación laboral y reforma laboral,Texto libre (palabras clave),"Temas de jornadas laborales, derecho colectivo y temas de fueros",EMP-1850,P-02883,Eventos virtuales
+EV-0316,Legislación laboral y reforma laboral,Texto libre (palabras clave),Turnos de trabajo. Forma segura de despedir trabajadores con fuero de salud.,SIN-EMPRESA,,Eventos virtuales
+EV-0317,"Atracción, selección y marca empleadora",Texto libre (palabras clave),Deshumanización en los procesos de selección.,EMP-0181,P-02291,Eventos virtuales
+EV-0318,Legislación laboral y reforma laboral,Texto libre (palabras clave),Impacto con las nuevas normativas laboralrs que se vayan aprobando.,EMP-0613,P-02884,Eventos virtuales

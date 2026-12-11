@@ -1,0 +1,36 @@
+﻿id,fuente,problema,regla_aplicada,registros_afectados,detalle
+1,CRM Zoho,"Tildes dañadas (Bogotﾃ｡, Estﾃ｡ndar...)",Re-decodificación cp932 → UTF-8 en todas las celdas,580,celdas corregidas
+2,CRM Zoho,Registros de prueba,Se excluyen los registros con Etiqueta 'Prueba/Pruebas',2,"EMP-0001, EMP-0591"
+3,CRM Zoho,Ejecutiva vacía o con valor '0',Se asigna 'Sin asignar (cuenta ACTHO)',1,
+4,CRM Zoho,Ejecutivas con un solo registro,Se conservan; revisar si son cuentas reasignadas,3,"KAM G, KAM H, KAM I"
+5,CRM Zoho,Tipo y categoría intercambiados (nombres de la oferta antigua),"Se toma el tipo del nombre antiguo (Corporativa→Empresa, Personal→Persona Natural, Consultor/Vendor→Consultoras) y el nivel de su sufijo (Estándar/Premium)",119,3 de ellos con membresía vigente
+6,CRM Zoho,Categorías duplicadas (Estándar / Estandar / Estándar Colaborador),Se unifican en 'Estándar',52,
+7,CRM Zoho,Ciudades escritas de varias formas (Bogota/Bogotá/BOGOTÁ D.C.),Normalización a nombre canónico,536,
+8,CRM Zoho,Ciudad vacía,Se completa con la ciudad de facturación,98,quedan 207 sin ciudad
+9,CRM Zoho,Rangos de empleados con espacios distintos ('1 - 50' vs '1-50'),Se quitan los espacios,138,
+10,CRM Zoho,Variantes de escritura en 'sector',Se unifican por texto sin tildes/mayúsculas,35,
+11,CRM Zoho,Variantes de escritura en 'subsector',Se unifican por texto sin tildes/mayúsculas,6,
+12,CRM Zoho,Variantes de escritura en 'region',Se unifican por texto sin tildes/mayúsculas,9,
+13,CRM Zoho,Registros sin tipo de compañía,Se marcan como 'Sin dato',456,
+14,CRM Zoho,'fecha_afiliacion' en el futuro (error de digitación),Se deja vacía,1,2066-12-20
+15,CRM Zoho,Registros sin estado de membresía,Se infiere con la fecha de expiración; no se cuentan como afiliados activos,73,{'Sin dato': 73}
+16,CRM Zoho,Membresía vigente con expiración vencida hace más de 60 días,Se conserva el estado del CRM; se marca para revisión (columna alerta_estado),20,
+17,CRM Zoho,Columnas de comunidades vacías,Se conservan con 0 (no hay información),2,"com_talento_aumentado, com_conexion_juridico_legal"
+18,CRM Zoho,Empresa con varios registros en el CRM (equivalente a NIT repetido),Se conserva un registro principal por empresa: el vigente o el de expiración más reciente; el historial queda en crm_registros.csv,21,20 empresas afectadas
+19,Asistencia,"Fechas en formatos mezclados (d/m, m/d, rangos en texto)",Se usa la fecha homologada por ACTHO; los rangos se separan en fecha_inicio y fecha_fin,2,eventos de varios días
+20,Asistencia,Hoja de evento vacía,El evento queda sin asistentes,0,FEBRERO 13 (evento 6)
+21,Asistencia,Cada hoja de evento tiene su propio formato,"Se detecta la fila de encabezado y cada columna por nombre, no por posición",13,13 formatos de encabezado distintos en 33 hojas
+22,Asistencia,Columna sin título con códigos 1 y 2,Se conserva como 'codigo_sin_titulo' (significado por confirmar con ACTHO),2053,
+23,Asistencia,Código de empresa con formato inválido,Se revisan manualmente,0,
+24,Asistencia,Asistentes sin empresa,Se asignan a 'SIN-EMPRESA',15,
+25,Asistencia,Persona inscrita dos veces en el mismo evento,Se deja una sola asistencia,83,
+26,Asistencia,Fórmulas de la hoja GENERAL no cubren todos los inscritos,Se cuentan las asistencias directamente en cada hoja de evento; GENERAL no se usa,835,"GENERAL reporta 1285 asistencias; contando en las hojas, las mismas 568 empresas suman 2120"
+27,Encuestas,Encuestas sin identificador de empresa,Se conservan con 'SIN-EMPRESA'; cuentan para satisfacción por evento pero no por afiliado,142,"{'Eventos presenciales': 83, 'Eventos virtuales': 59}"
+28,Encuestas,Empresa asignada por nombre o dominio del correo (cruce no exacto),Se conserva el método en 'metodo_asignacion_empresa' para filtrar si se quiere solo cruce exacto,291,
+29,Encuestas,Formularios 2025 reutilizados en 2026 con el mismo nombre,Se separa por año de la respuesta (columna 'anio'),421,respuestas de 2025
+30,Encuestas,Las encuestas no dicen a qué evento corresponden,Se infiere el evento 2026 por fecha (hasta 7 días después) y modalidad; si hay empate se usa la ciudad,343,14 respuestas de 2026 sin evento identificable; 4 ambiguas
+31,Encuesta 90 días,Aún no se mide la satisfacción con ACTHO,Se crea la tabla fact_nps_actho con su estructura; se llenará al correr el script con respuestas,0,la encuesta no pide NIT/código de empresa: se recomienda agregarlo
+32,Unión,No hay un identificador común entre bases,Llave única id_empresa (EMP-xxxx) e id_persona (P-xxxxx) en todas las tablas,1847,68% de las asistencias con empresa cruzan con el CRM; el resto son no afiliados
+33,CRM Zoho,El CRM no registra la fecha de cancelación,El retiro se fecha con la fecha de expiración; sin ella el retiro queda sin mes,357,"523 retiros, 357 sin ninguna fecha. Recomendación: registrar fecha y motivo de cancelación"
+34,CRM Zoho,Registros sin fecha de afiliación,La alta queda sin mes,350,
+35,Modelo de riesgo,Semáforo de riesgo basado en reglas fijas,Se reemplaza por un modelo predictivo entrenado con las pérdidas de 2026 y validado con 5 particiones,516,AUC 0.81; el 20 % con más riesgo concentra el 57% de las pérdidas

@@ -1,0 +1,2901 @@
+﻿id_persona,asistencias,primera_asistencia,ultima_asistencia,id_empresa,nivel_cargo,encuestas_respondidas
+P-00001,4,2026-01-05,2026-06-03,EMP-0019,Jefatura / Coordinación,0
+P-00002,2,2026-01-05,2026-01-13,EMP-0186,Alta dirección (C-level / VP),0
+P-00003,1,2026-01-05,2026-01-05,EMP-0562,Jefatura / Coordinación,0
+P-00004,3,2026-01-05,2026-04-16,EMP-0474,Profesional / Analista / Consultor,0
+P-00005,1,2026-01-05,2026-01-05,EMP-0259,Dirección / Gerencia,0
+P-00006,3,2026-01-05,2026-04-16,EMP-0530,Profesional / Analista / Consultor,0
+P-00007,1,2026-01-05,2026-01-05,EMP-0165,Dirección / Gerencia,0
+P-00008,2,2026-01-05,2026-07-28,EMP-0162,Jefatura / Coordinación,0
+P-00009,3,2026-01-05,2026-07-28,EMP-0383,Alta dirección (C-level / VP),0
+P-00010,5,2026-01-05,2026-08-27,EMP-0392,Profesional / Analista / Consultor,0
+P-00011,1,2026-01-05,2026-01-05,EMP-0463,Otro,0
+P-00012,1,2026-01-05,2026-01-05,EMP-0912,Otro,0
+P-00013,2,2026-01-05,2026-04-16,EMP-0286,Jefatura / Coordinación,0
+P-00014,1,2026-01-05,2026-01-05,EMP-0360,Otro,0
+P-00015,1,2026-01-05,2026-01-05,EMP-0022,Jefatura / Coordinación,0
+P-00016,3,2026-01-05,2026-07-28,EMP-0566,Dirección / Gerencia,0
+P-00017,1,2026-01-05,2026-01-05,EMP-0452,Dirección / Gerencia,0
+P-00018,1,2026-01-05,2026-01-05,EMP-0537,Profesional / Analista / Consultor,0
+P-00019,1,2026-01-05,2026-01-05,EMP-0317,Dirección / Gerencia,0
+P-00020,2,2026-01-05,2026-09-16,EMP-0476,Profesional / Analista / Consultor,0
+P-00021,1,2026-01-05,2026-01-05,EMP-0060,Jefatura / Coordinación,0
+P-00022,4,2026-01-05,2026-07-28,EMP-0782,Dirección / Gerencia,1
+P-00023,4,2026-01-05,2026-08-27,EMP-0155,Jefatura / Coordinación,0
+P-00024,2,2026-01-05,2026-02-10,EMP-0169,Profesional / Analista / Consultor,0
+P-00025,1,2026-01-05,2026-01-05,EMP-0525,Otro,0
+P-00026,1,2026-01-05,2026-01-05,EMP-0090,Profesional / Analista / Consultor,1
+P-00027,5,2026-01-05,2026-09-23,EMP-0306,Dirección / Gerencia,2
+P-00028,1,2026-01-05,2026-01-05,EMP-0501,Profesional / Analista / Consultor,0
+P-00029,9,2026-01-05,2026-09-23,EMP-0495,Jefatura / Coordinación,3
+P-00030,1,2026-01-05,2026-01-05,EMP-0058,Alta dirección (C-level / VP),0
+P-00031,1,2026-01-05,2026-01-05,EMP-0210,Otro,0
+P-00032,1,2026-01-05,2026-01-05,EMP-0176,Jefatura / Coordinación,0
+P-00033,1,2026-01-05,2026-01-05,EMP-0109,Jefatura / Coordinación,0
+P-00034,2,2026-01-05,2026-01-13,EMP-0006,Profesional / Analista / Consultor,0
+P-00035,1,2026-01-05,2026-01-05,EMP-0352,Dirección / Gerencia,0
+P-00036,2,2026-01-05,2026-07-28,EMP-0789,Dirección / Gerencia,0
+P-00037,1,2026-01-05,2026-01-05,EMP-0112,Jefatura / Coordinación,0
+P-00038,1,2026-01-05,2026-01-05,EMP-0388,Jefatura / Coordinación,0
+P-00039,3,2026-01-05,2026-08-27,EMP-0446,Jefatura / Coordinación,0
+P-00040,2,2026-01-05,2026-01-13,EMP-0487,Dirección / Gerencia,1
+P-00041,2,2026-01-05,2026-07-28,EMP-0619,Dirección / Gerencia,0
+P-00042,3,2026-01-05,2026-05-29,EMP-0072,Dirección / Gerencia,0
+P-00043,1,2026-01-05,2026-01-05,EMP-0497,Dirección / Gerencia,0
+P-00044,1,2026-01-05,2026-01-05,EMP-0152,Jefatura / Coordinación,0
+P-00045,1,2026-01-05,2026-01-05,EMP-0158,Jefatura / Coordinación,0
+P-00046,4,2026-01-05,2026-09-23,EMP-0277,Dirección / Gerencia,1
+P-00047,1,2026-01-05,2026-01-05,EMP-0510,Profesional / Analista / Consultor,0
+P-00048,2,2026-01-05,2026-06-10,EMP-0148,Jefatura / Coordinación,0
+P-00049,2,2026-01-05,2026-01-13,EMP-0521,Profesional / Analista / Consultor,0
+P-00050,1,2026-01-05,2026-01-05,EMP-0445,Jefatura / Coordinación,0
+P-00051,1,2026-01-05,2026-01-05,EMP-0355,Dirección / Gerencia,0
+P-00052,1,2026-01-05,2026-01-05,EMP-0408,Dirección / Gerencia,0
+P-00053,1,2026-01-05,2026-01-05,EMP-0278,Jefatura / Coordinación,0
+P-00054,1,2026-01-05,2026-01-05,EMP-0115,Dirección / Gerencia,0
+P-00055,1,2026-01-05,2026-01-05,EMP-0147,Jefatura / Coordinación,0
+P-00056,2,2026-01-05,2026-04-16,EMP-0471,Alta dirección (C-level / VP),0
+P-00057,4,2026-01-05,2026-07-28,EMP-0357,Alta dirección (C-level / VP),1
+P-00058,1,2026-01-05,2026-01-05,EMP-0500,Otro,0
+P-00059,7,2026-01-05,2026-08-19,EMP-0066,Dirección / Gerencia,5
+P-00060,1,2026-01-05,2026-01-05,EMP-0173,Jefatura / Coordinación,0
+P-00061,4,2026-01-05,2026-07-16,EMP-0331,Dirección / Gerencia,1
+P-00062,2,2026-01-05,2026-03-17,EMP-0513,Dirección / Gerencia,0
+P-00063,2,2026-01-05,2026-07-28,EMP-0402,Dirección / Gerencia,0
+P-00064,2,2026-01-05,2026-03-17,EMP-0397,Dirección / Gerencia,0
+P-00065,2,2026-01-05,2026-01-13,EMP-0250,Jefatura / Coordinación,0
+P-00066,1,2026-01-05,2026-01-05,EMP-0052,Jefatura / Coordinación,0
+P-00067,1,2026-01-05,2026-01-05,EMP-0088,Jefatura / Coordinación,0
+P-00068,2,2026-01-05,2026-08-19,EMP-0153,Jefatura / Coordinación,0
+P-00069,2,2026-01-05,2026-02-04,EMP-0168,Jefatura / Coordinación,0
+P-00070,2,2026-01-05,2026-01-13,EMP-0305,Profesional / Analista / Consultor,0
+P-00071,1,2026-01-05,2026-01-05,EMP-0274,Alta dirección (C-level / VP),0
+P-00072,3,2026-01-05,2026-09-16,EMP-0426,Dirección / Gerencia,0
+P-00073,1,2026-01-05,2026-01-05,EMP-0323,Profesional / Analista / Consultor,0
+P-00074,7,2026-01-05,2026-08-27,EMP-0464,Dirección / Gerencia,0
+P-00075,2,2026-01-05,2026-01-13,EMP-0114,Dirección / Gerencia,0
+P-00076,1,2026-01-05,2026-01-05,EMP-1055,Dirección / Gerencia,0
+P-00077,1,2026-01-05,2026-01-05,EMP-0041,Dirección / Gerencia,0
+P-00078,1,2026-01-05,2026-01-05,EMP-0322,Jefatura / Coordinación,0
+P-00079,2,2026-01-05,2026-01-13,EMP-0515,Alta dirección (C-level / VP),0
+P-00080,2,2026-01-05,2026-01-13,EMP-0404,Jefatura / Coordinación,0
+P-00081,1,2026-01-05,2026-01-05,EMP-0285,Profesional / Analista / Consultor,0
+P-00082,3,2026-01-05,2026-07-28,EMP-0233,Dirección / Gerencia,0
+P-00083,1,2026-01-05,2026-01-05,EMP-0040,Profesional / Analista / Consultor,0
+P-00084,3,2026-01-05,2026-06-10,EMP-0318,Dirección / Gerencia,0
+P-00085,4,2026-01-05,2026-07-28,EMP-0574,Dirección / Gerencia,0
+P-00086,3,2026-01-05,2026-07-16,EMP-0550,Dirección / Gerencia,0
+P-00087,1,2026-01-05,2026-01-05,EMP-0489,Jefatura / Coordinación,0
+P-00088,4,2026-01-05,2026-08-18,EMP-0021,Dirección / Gerencia,0
+P-00089,1,2026-01-05,2026-01-05,EMP-0122,Profesional / Analista / Consultor,0
+P-00090,1,2026-01-05,2026-01-05,EMP-0324,Otro,0
+P-00091,4,2026-01-05,2026-05-29,EMP-0132,Jefatura / Coordinación,0
+P-00092,4,2026-01-05,2026-03-17,EMP-0031,Otro,0
+P-00093,1,2026-01-05,2026-01-05,EMP-0956,Alta dirección (C-level / VP),0
+P-00094,2,2026-01-05,2026-03-17,EMP-0019,Jefatura / Coordinación,0
+P-00095,3,2026-01-05,2026-08-19,EMP-0204,Jefatura / Coordinación,1
+P-00096,2,2026-01-05,2026-01-13,EMP-0524,Dirección / Gerencia,0
+P-00097,2,2026-01-05,2026-06-10,EMP-0818,Alta dirección (C-level / VP),0
+P-00098,1,2026-01-05,2026-01-05,EMP-0338,Dirección / Gerencia,0
+P-00099,1,2026-01-05,2026-01-05,EMP-0042,Jefatura / Coordinación,0
+P-00100,1,2026-01-05,2026-01-05,EMP-0181,Dirección / Gerencia,0
+P-00101,1,2026-01-05,2026-01-05,EMP-0296,Estudiante / Practicante,0
+P-00102,1,2026-01-05,2026-01-05,EMP-0834,Profesional / Analista / Consultor,0
+P-00103,1,2026-01-05,2026-01-05,EMP-0002,Jefatura / Coordinación,0
+P-00104,1,2026-01-05,2026-01-05,EMP-0087,Dirección / Gerencia,0
+P-00105,2,2026-01-05,2026-01-13,EMP-0545,Alta dirección (C-level / VP),0
+P-00106,1,2026-01-05,2026-01-05,EMP-0251,Dirección / Gerencia,0
+P-00107,1,2026-01-05,2026-01-05,EMP-1056,Jefatura / Coordinación,0
+P-00108,1,2026-01-05,2026-01-05,EMP-1057,Dirección / Gerencia,0
+P-00109,1,2026-01-05,2026-01-05,EMP-1058,Dirección / Gerencia,0
+P-00110,1,2026-01-05,2026-01-05,EMP-1059,Jefatura / Coordinación,0
+P-00111,1,2026-01-05,2026-01-05,EMP-1060,Jefatura / Coordinación,0
+P-00112,1,2026-01-05,2026-01-05,EMP-1061,Jefatura / Coordinación,0
+P-00113,1,2026-01-05,2026-01-05,EMP-0109,Jefatura / Coordinación,0
+P-00114,1,2026-01-05,2026-01-05,EMP-1062,Otro,0
+P-00115,2,2026-01-05,2026-01-13,EMP-1063,Profesional / Analista / Consultor,0
+P-00116,1,2026-01-05,2026-01-05,EMP-0530,Profesional / Analista / Consultor,0
+P-00117,4,2026-01-05,2026-08-27,EMP-1064,Dirección / Gerencia,0
+P-00118,2,2026-01-05,2026-07-28,EMP-0296,Profesional / Analista / Consultor,0
+P-00119,1,2026-01-05,2026-01-05,EMP-0915,Dirección / Gerencia,0
+P-00120,2,2026-01-05,2026-07-28,EMP-0204,Dirección / Gerencia,0
+P-00121,2,2026-01-05,2026-06-12,EMP-0165,Dirección / Gerencia,0
+P-00122,1,2026-01-05,2026-01-05,EMP-0912,Profesional / Analista / Consultor,0
+P-00123,1,2026-01-05,2026-01-05,EMP-0383,Jefatura / Coordinación,0
+P-00124,2,2026-01-05,2026-07-16,EMP-0476,Jefatura / Coordinación,0
+P-00125,1,2026-01-05,2026-01-05,EMP-0259,Dirección / Gerencia,0
+P-00126,3,2026-01-05,2026-06-10,EMP-0331,Dirección / Gerencia,0
+P-00127,3,2026-01-05,2026-07-28,EMP-0233,Jefatura / Coordinación,0
+P-00128,1,2026-01-05,2026-01-05,EMP-0060,Jefatura / Coordinación,0
+P-00129,1,2026-01-05,2026-01-05,EMP-1065,Dirección / Gerencia,0
+P-00130,6,2026-01-05,2026-09-25,EMP-0474,Alta dirección (C-level / VP),2
+P-00131,1,2026-01-05,2026-01-05,EMP-0397,Alta dirección (C-level / VP),0
+P-00132,2,2026-01-05,2026-01-13,EMP-1067,Dirección / Gerencia,0
+P-00133,1,2026-01-05,2026-01-05,EMP-0360,Profesional / Analista / Consultor,0
+P-00134,3,2026-01-05,2026-04-16,EMP-0322,Profesional / Analista / Consultor,0
+P-00135,6,2026-01-05,2026-08-27,EMP-0322,Alta dirección (C-level / VP),0
+P-00136,2,2026-01-05,2026-01-13,EMP-1068,Jefatura / Coordinación,0
+P-00137,1,2026-01-05,2026-01-05,EMP-1069,Jefatura / Coordinación,0
+P-00138,1,2026-01-05,2026-01-05,EMP-1070,Profesional / Analista / Consultor,0
+P-00139,1,2026-01-05,2026-01-05,EMP-0962,Dirección / Gerencia,0
+P-00140,1,2026-01-05,2026-01-05,EMP-1071,Dirección / Gerencia,0
+P-00141,1,2026-01-05,2026-01-05,EMP-1072,Jefatura / Coordinación,0
+P-00142,1,2026-01-05,2026-01-05,EMP-1073,Profesional / Analista / Consultor,0
+P-00143,1,2026-01-05,2026-01-05,EMP-1070,Profesional / Analista / Consultor,0
+P-00144,1,2026-01-05,2026-01-05,EMP-0088,Profesional / Analista / Consultor,0
+P-00145,1,2026-01-05,2026-01-05,EMP-0613,Profesional / Analista / Consultor,0
+P-00146,1,2026-01-05,2026-01-05,EMP-1074,Alta dirección (C-level / VP),0
+P-00147,1,2026-01-05,2026-01-05,EMP-1075,Dirección / Gerencia,0
+P-00148,1,2026-01-05,2026-01-05,EMP-1076,Dirección / Gerencia,0
+P-00149,1,2026-01-05,2026-01-05,EMP-1077,Jefatura / Coordinación,0
+P-00150,1,2026-01-05,2026-01-05,EMP-1078,Dirección / Gerencia,0
+P-00151,1,2026-01-05,2026-01-05,EMP-1079,Dirección / Gerencia,0
+P-00152,3,2026-01-05,2026-08-19,EMP-1080,Dirección / Gerencia,0
+P-00153,1,2026-01-05,2026-01-05,EMP-0626,Dirección / Gerencia,0
+P-00154,1,2026-01-05,2026-01-05,EMP-1081,Profesional / Analista / Consultor,0
+P-00155,1,2026-01-05,2026-01-05,EMP-1082,Jefatura / Coordinación,0
+P-00156,2,2026-01-05,2026-01-13,EMP-0989,Profesional / Analista / Consultor,0
+P-00157,1,2026-01-05,2026-01-05,EMP-1083,Profesional / Analista / Consultor,0
+P-00158,1,2026-01-05,2026-01-05,EMP-1084,Otro,0
+P-00159,1,2026-01-05,2026-01-05,EMP-1085,Dirección / Gerencia,0
+P-00160,1,2026-01-05,2026-01-05,EMP-1086,Profesional / Analista / Consultor,0
+P-00161,2,2026-01-05,2026-01-13,EMP-1087,Dirección / Gerencia,0
+P-00162,1,2026-01-05,2026-01-05,EMP-1088,Profesional / Analista / Consultor,0
+P-00163,1,2026-01-05,2026-01-05,EMP-1089,Jefatura / Coordinación,0
+P-00164,1,2026-01-05,2026-01-05,EMP-1090,Jefatura / Coordinación,0
+P-00165,1,2026-01-05,2026-01-05,EMP-0877,Alta dirección (C-level / VP),0
+P-00166,1,2026-01-05,2026-01-05,EMP-1091,Profesional / Analista / Consultor,0
+P-00167,1,2026-01-05,2026-01-05,EMP-1092,Otro,0
+P-00168,1,2026-01-05,2026-01-05,EMP-0609,Dirección / Gerencia,0
+P-00169,1,2026-01-05,2026-01-05,EMP-0811,Jefatura / Coordinación,0
+P-00170,1,2026-01-05,2026-01-05,EMP-0811,Jefatura / Coordinación,0
+P-00171,1,2026-01-05,2026-01-05,EMP-0806,Otro,0
+P-00172,1,2026-01-05,2026-01-05,EMP-1078,Otro,0
+P-00173,1,2026-01-05,2026-01-05,EMP-1093,Jefatura / Coordinación,0
+P-00174,1,2026-01-05,2026-01-05,EMP-1093,Dirección / Gerencia,0
+P-00175,1,2026-01-05,2026-01-05,EMP-1094,Otro,0
+P-00176,1,2026-01-05,2026-01-05,EMP-1095,Profesional / Analista / Consultor,0
+P-00177,1,2026-01-05,2026-01-05,EMP-1096,Jefatura / Coordinación,0
+P-00178,1,2026-01-05,2026-01-05,EMP-1097,Jefatura / Coordinación,0
+P-00179,1,2026-01-05,2026-01-05,EMP-1098,Profesional / Analista / Consultor,0
+P-00180,1,2026-01-05,2026-01-05,EMP-1099,Dirección / Gerencia,0
+P-00181,1,2026-01-05,2026-01-05,EMP-1100,Dirección / Gerencia,0
+P-00182,1,2026-01-05,2026-01-05,EMP-1079,Dirección / Gerencia,0
+P-00183,1,2026-01-05,2026-01-05,EMP-1101,Otro,0
+P-00184,1,2026-01-05,2026-01-05,EMP-1102,Dirección / Gerencia,0
+P-00185,1,2026-01-05,2026-01-05,EMP-1098,Jefatura / Coordinación,0
+P-00186,1,2026-01-05,2026-01-05,EMP-1078,Profesional / Analista / Consultor,0
+P-00187,1,2026-01-05,2026-01-05,EMP-1103,Dirección / Gerencia,0
+P-00188,1,2026-01-05,2026-01-05,EMP-1079,Dirección / Gerencia,0
+P-00189,1,2026-01-05,2026-01-05,EMP-1104,Jefatura / Coordinación,0
+P-00190,1,2026-01-05,2026-01-05,EMP-1105,Profesional / Analista / Consultor,0
+P-00191,2,2026-01-05,2026-01-13,EMP-1106,Profesional / Analista / Consultor,0
+P-00192,1,2026-01-05,2026-01-05,EMP-1098,Jefatura / Coordinación,0
+P-00193,1,2026-01-05,2026-01-05,EMP-1107,Jefatura / Coordinación,0
+P-00194,1,2026-01-05,2026-01-05,EMP-0779,Jefatura / Coordinación,1
+P-00195,1,2026-01-05,2026-01-05,EMP-1108,Jefatura / Coordinación,0
+P-00196,1,2026-01-05,2026-01-05,EMP-1109,Dirección / Gerencia,0
+P-00197,3,2026-01-05,2026-04-16,EMP-1110,Jefatura / Coordinación,0
+P-00198,1,2026-01-05,2026-01-05,EMP-1111,Jefatura / Coordinación,0
+P-00199,1,2026-01-05,2026-01-05,EMP-1112,Jefatura / Coordinación,0
+P-00200,1,2026-01-05,2026-01-05,EMP-1093,Jefatura / Coordinación,0
+P-00201,1,2026-01-05,2026-01-05,EMP-1061,Jefatura / Coordinación,0
+P-00202,1,2026-01-05,2026-01-05,EMP-1113,Otro,0
+P-00203,1,2026-01-05,2026-01-05,EMP-1110,Jefatura / Coordinación,0
+P-00204,1,2026-01-05,2026-01-05,EMP-1078,Otro,0
+P-00205,1,2026-01-05,2026-01-05,EMP-1114,Profesional / Analista / Consultor,0
+P-00206,1,2026-01-05,2026-01-05,EMP-1114,Profesional / Analista / Consultor,0
+P-00207,1,2026-01-05,2026-01-05,EMP-1115,Profesional / Analista / Consultor,0
+P-00208,1,2026-01-05,2026-01-05,EMP-1116,Jefatura / Coordinación,0
+P-00209,1,2026-01-05,2026-01-05,EMP-1117,Jefatura / Coordinación,0
+P-00210,1,2026-01-05,2026-01-05,EMP-1118,Dirección / Gerencia,0
+P-00211,1,2026-01-05,2026-01-05,EMP-1119,Otro,0
+P-00212,1,2026-01-05,2026-01-05,EMP-1120,Profesional / Analista / Consultor,0
+P-00213,1,2026-01-05,2026-01-05,EMP-1121,Jefatura / Coordinación,0
+P-00214,2,2026-01-05,2026-01-13,EMP-0855,Jefatura / Coordinación,0
+P-00215,1,2026-01-05,2026-01-05,EMP-1122,Profesional / Analista / Consultor,0
+P-00216,1,2026-01-05,2026-01-05,EMP-1113,Jefatura / Coordinación,0
+P-00217,5,2026-01-05,2026-08-27,EMP-1123,Dirección / Gerencia,0
+P-00218,1,2026-01-05,2026-01-05,EMP-1113,Dirección / Gerencia,0
+P-00219,1,2026-01-05,2026-01-05,EMP-0613,Otro,0
+P-00220,1,2026-01-05,2026-01-05,EMP-1124,Otro,0
+P-00221,1,2026-01-05,2026-01-05,EMP-1125,Alta dirección (C-level / VP),0
+P-00222,1,2026-01-05,2026-01-05,EMP-1126,Dirección / Gerencia,0
+P-00223,1,2026-01-05,2026-01-05,EMP-1127,Jefatura / Coordinación,0
+P-00224,1,2026-01-05,2026-01-05,EMP-1128,Dirección / Gerencia,0
+P-00225,1,2026-01-05,2026-01-05,EMP-0855,Dirección / Gerencia,0
+P-00226,3,2026-01-05,2026-08-19,EMP-1129,Profesional / Analista / Consultor,0
+P-00227,1,2026-01-05,2026-01-05,EMP-1130,Dirección / Gerencia,0
+P-00228,1,2026-01-05,2026-01-05,EMP-1131,Dirección / Gerencia,0
+P-00229,1,2026-01-05,2026-01-05,EMP-1132,Dirección / Gerencia,0
+P-00230,1,2026-01-05,2026-01-05,EMP-1133,Dirección / Gerencia,0
+P-00231,1,2026-01-05,2026-01-05,EMP-1134,Dirección / Gerencia,0
+P-00232,1,2026-01-05,2026-01-05,EMP-0165,Dirección / Gerencia,0
+P-00233,1,2026-01-05,2026-01-05,EMP-1135,Dirección / Gerencia,0
+P-00234,1,2026-01-05,2026-01-05,EMP-1136,Dirección / Gerencia,0
+P-00235,1,2026-01-05,2026-01-05,EMP-1137,Jefatura / Coordinación,0
+P-00236,1,2026-01-05,2026-01-05,EMP-1138,Jefatura / Coordinación,0
+P-00237,1,2026-01-05,2026-01-05,EMP-1057,Profesional / Analista / Consultor,0
+P-00238,1,2026-01-05,2026-01-05,EMP-0810,Dirección / Gerencia,0
+P-00239,1,2026-01-05,2026-01-05,EMP-0810,Profesional / Analista / Consultor,0
+P-00240,1,2026-01-05,2026-01-05,EMP-1139,Jefatura / Coordinación,0
+P-00241,2,2026-01-05,2026-04-16,EMP-1140,Jefatura / Coordinación,0
+P-00242,1,2026-01-05,2026-01-05,EMP-1130,Dirección / Gerencia,0
+P-00243,1,2026-01-05,2026-01-05,EMP-1141,Jefatura / Coordinación,0
+P-00244,1,2026-01-05,2026-01-05,EMP-1142,Profesional / Analista / Consultor,0
+P-00245,1,2026-01-05,2026-01-05,EMP-1143,Profesional / Analista / Consultor,0
+P-00246,1,2026-01-05,2026-01-05,EMP-0139,Jefatura / Coordinación,0
+P-00247,1,2026-01-05,2026-01-05,EMP-1144,Jefatura / Coordinación,0
+P-00248,1,2026-01-05,2026-01-05,EMP-1145,Dirección / Gerencia,0
+P-00249,2,2026-01-05,2026-04-16,EMP-1146,Jefatura / Coordinación,0
+P-00250,1,2026-01-05,2026-01-05,EMP-0386,Profesional / Analista / Consultor,0
+P-00251,4,2026-01-05,2026-07-23,EMP-0162,Dirección / Gerencia,0
+P-00252,1,2026-01-05,2026-01-05,EMP-1147,Otro,0
+P-00253,1,2026-01-05,2026-01-05,EMP-0317,Dirección / Gerencia,0
+P-00254,1,2026-01-05,2026-01-05,EMP-1148,Jefatura / Coordinación,0
+P-00255,1,2026-01-05,2026-01-05,EMP-1149,Profesional / Analista / Consultor,0
+P-00256,1,2026-01-05,2026-01-05,EMP-1150,Profesional / Analista / Consultor,0
+P-00257,1,2026-01-05,2026-01-05,EMP-1151,Jefatura / Coordinación,0
+P-00258,1,2026-01-05,2026-01-05,EMP-1152,Alta dirección (C-level / VP),0
+P-00259,1,2026-01-05,2026-01-05,EMP-1153,Profesional / Analista / Consultor,0
+P-00260,1,2026-01-05,2026-01-05,EMP-1154,Dirección / Gerencia,0
+P-00261,1,2026-01-05,2026-01-05,EMP-1155,Dirección / Gerencia,0
+P-00262,1,2026-01-05,2026-01-05,EMP-1156,Jefatura / Coordinación,0
+P-00263,1,2026-01-05,2026-01-05,EMP-1157,Dirección / Gerencia,0
+P-00264,1,2026-01-05,2026-01-05,EMP-1158,Dirección / Gerencia,0
+P-00265,2,2026-01-05,2026-01-13,EMP-1159,Profesional / Analista / Consultor,0
+P-00266,1,2026-01-05,2026-01-05,EMP-0155,Dirección / Gerencia,0
+P-00267,1,2026-01-05,2026-01-05,EMP-0807,Otro,0
+P-00268,1,2026-01-05,2026-01-05,EMP-1160,Profesional / Analista / Consultor,0
+P-00269,1,2026-01-05,2026-01-05,EMP-1161,Dirección / Gerencia,0
+P-00270,1,2026-01-05,2026-01-05,EMP-1162,Jefatura / Coordinación,0
+P-00271,2,2026-01-05,2026-10-27,EMP-0807,Jefatura / Coordinación,0
+P-00272,1,2026-01-05,2026-01-05,EMP-0836,Dirección / Gerencia,0
+P-00273,2,2026-01-05,2026-01-13,EMP-1163,Otro,0
+P-00274,1,2026-01-05,2026-01-05,EMP-1164,Jefatura / Coordinación,0
+P-00275,1,2026-01-05,2026-01-05,EMP-1165,Dirección / Gerencia,0
+P-00276,4,2026-01-05,2026-08-27,EMP-1166,Dirección / Gerencia,0
+P-00277,1,2026-01-05,2026-01-05,EMP-1167,Jefatura / Coordinación,0
+P-00278,4,2026-01-05,2026-04-16,EMP-1168,Jefatura / Coordinación,0
+P-00279,1,2026-01-05,2026-01-05,EMP-1169,Jefatura / Coordinación,0
+P-00280,1,2026-01-05,2026-01-05,EMP-1170,Jefatura / Coordinación,0
+P-00281,3,2026-01-05,2026-08-18,EMP-1171,Jefatura / Coordinación,0
+P-00282,5,2026-01-05,2026-09-25,EMP-0281,Dirección / Gerencia,1
+P-00283,1,2026-01-05,2026-01-05,EMP-1172,Dirección / Gerencia,0
+P-00284,1,2026-01-05,2026-01-05,EMP-1173,Dirección / Gerencia,0
+P-00285,1,2026-01-05,2026-01-05,EMP-1174,Jefatura / Coordinación,0
+P-00286,4,2026-01-05,2026-08-19,EMP-0834,Dirección / Gerencia,0
+P-00287,1,2026-01-05,2026-01-05,EMP-1175,Dirección / Gerencia,0
+P-00288,1,2026-01-05,2026-01-05,EMP-1176,Dirección / Gerencia,0
+P-00289,1,2026-01-05,2026-01-05,EMP-1177,Dirección / Gerencia,0
+P-00290,1,2026-01-05,2026-01-05,EMP-1178,Dirección / Gerencia,0
+P-00291,1,2026-01-05,2026-01-05,EMP-1179,Dirección / Gerencia,0
+P-00292,1,2026-01-05,2026-01-05,EMP-1180,Jefatura / Coordinación,0
+P-00293,1,2026-01-05,2026-01-05,EMP-1179,Profesional / Analista / Consultor,0
+P-00294,1,2026-01-05,2026-01-05,EMP-0772,Profesional / Analista / Consultor,0
+P-00295,1,2026-01-05,2026-01-05,EMP-1181,Jefatura / Coordinación,0
+P-00296,2,2026-01-05,2026-01-13,EMP-1182,Dirección / Gerencia,0
+P-00297,1,2026-01-05,2026-01-05,EMP-0623,Jefatura / Coordinación,1
+P-00298,1,2026-01-05,2026-01-05,EMP-1183,Jefatura / Coordinación,0
+P-00299,1,2026-01-05,2026-01-05,EMP-0613,Profesional / Analista / Consultor,0
+P-00300,1,2026-01-05,2026-01-05,EMP-1184,Jefatura / Coordinación,0
+P-00301,1,2026-01-05,2026-01-05,EMP-1185,Profesional / Analista / Consultor,0
+P-00302,1,2026-01-05,2026-01-05,EMP-0352,Alta dirección (C-level / VP),0
+P-00303,1,2026-01-05,2026-01-05,EMP-1186,Dirección / Gerencia,0
+P-00304,1,2026-01-05,2026-01-05,EMP-0772,Jefatura / Coordinación,0
+P-00305,1,2026-01-05,2026-01-05,EMP-0613,Profesional / Analista / Consultor,0
+P-00306,1,2026-01-05,2026-01-05,EMP-1187,Dirección / Gerencia,0
+P-00307,1,2026-01-05,2026-01-05,EMP-1188,Dirección / Gerencia,0
+P-00308,1,2026-01-05,2026-01-05,EMP-1189,Jefatura / Coordinación,0
+P-00309,1,2026-01-05,2026-01-05,EMP-1190,Dirección / Gerencia,0
+P-00310,1,2026-01-05,2026-01-05,EMP-1191,Jefatura / Coordinación,0
+P-00311,2,2026-01-05,2026-08-27,EMP-1192,Profesional / Analista / Consultor,0
+P-00312,1,2026-01-05,2026-01-05,EMP-1193,Alta dirección (C-level / VP),0
+P-00313,2,2026-01-05,2026-01-13,EMP-1194,Profesional / Analista / Consultor,0
+P-00314,1,2026-01-05,2026-01-05,EMP-1195,Jefatura / Coordinación,0
+P-00315,1,2026-01-05,2026-01-05,EMP-1196,Dirección / Gerencia,0
+P-00316,1,2026-01-05,2026-01-05,EMP-1023,Profesional / Analista / Consultor,0
+P-00317,1,2026-01-05,2026-01-05,EMP-0619,Dirección / Gerencia,0
+P-00318,1,2026-01-05,2026-01-05,EMP-0619,Dirección / Gerencia,1
+P-00319,2,2026-01-05,2026-07-28,EMP-0619,Jefatura / Coordinación,0
+P-00320,1,2026-01-05,2026-01-05,EMP-0619,Dirección / Gerencia,0
+P-00321,1,2026-01-05,2026-01-05,EMP-1197,Alta dirección (C-level / VP),0
+P-00322,1,2026-01-05,2026-01-05,EMP-0613,Profesional / Analista / Consultor,0
+P-00323,2,2026-01-05,2026-10-27,EMP-1198,Jefatura / Coordinación,1
+P-00324,1,2026-01-05,2026-01-05,EMP-1199,Profesional / Analista / Consultor,0
+P-00325,2,2026-01-05,2026-01-13,EMP-1200,Dirección / Gerencia,0
+P-00326,1,2026-01-05,2026-01-05,EMP-0081,Dirección / Gerencia,0
+P-00327,2,2026-01-05,2026-01-13,EMP-1201,Alta dirección (C-level / VP),0
+P-00328,6,2026-01-05,2026-09-02,EMP-0703,Dirección / Gerencia,2
+P-00329,1,2026-01-05,2026-01-05,EMP-1202,Dirección / Gerencia,0
+P-00330,1,2026-01-05,2026-01-05,EMP-1202,Dirección / Gerencia,0
+P-00331,1,2026-01-05,2026-01-05,EMP-1203,Jefatura / Coordinación,0
+P-00332,1,2026-01-05,2026-01-05,EMP-1204,Jefatura / Coordinación,0
+P-00333,2,2026-01-05,2026-03-25,EMP-0613,Profesional / Analista / Consultor,0
+P-00334,1,2026-01-05,2026-01-05,EMP-1205,Profesional / Analista / Consultor,0
+P-00335,5,2026-01-05,2026-07-28,EMP-0647,Dirección / Gerencia,0
+P-00336,1,2026-01-05,2026-01-05,EMP-0210,Jefatura / Coordinación,0
+P-00337,3,2026-01-05,2026-04-16,EMP-1206,Jefatura / Coordinación,1
+P-00338,1,2026-01-05,2026-01-05,EMP-0210,Jefatura / Coordinación,0
+P-00339,1,2026-01-05,2026-01-05,EMP-0210,Jefatura / Coordinación,0
+P-00340,1,2026-01-05,2026-01-05,EMP-1207,Alta dirección (C-level / VP),0
+P-00341,1,2026-01-05,2026-01-05,EMP-0210,Jefatura / Coordinación,0
+P-00342,1,2026-01-05,2026-01-05,EMP-0210,Jefatura / Coordinación,0
+P-00343,1,2026-01-05,2026-01-05,EMP-1104,Dirección / Gerencia,0
+P-00344,2,2026-01-05,2026-06-12,EMP-1208,Jefatura / Coordinación,0
+P-00345,1,2026-01-05,2026-01-05,EMP-1209,Jefatura / Coordinación,0
+P-00346,1,2026-01-05,2026-01-05,EMP-0613,Profesional / Analista / Consultor,0
+P-00347,1,2026-01-05,2026-01-05,EMP-1210,Otro,0
+P-00348,5,2026-01-05,2026-07-16,EMP-0525,Jefatura / Coordinación,2
+P-00349,2,2026-01-05,2026-05-22,EMP-1211,Dirección / Gerencia,0
+P-00350,1,2026-01-05,2026-01-05,EMP-1212,Dirección / Gerencia,0
+P-00351,1,2026-01-05,2026-01-05,EMP-0613,Jefatura / Coordinación,0
+P-00352,1,2026-01-05,2026-01-05,EMP-1213,Dirección / Gerencia,0
+P-00353,1,2026-01-05,2026-01-05,SIN-EMPRESA,Profesional / Analista / Consultor,0
+P-00354,1,2026-01-05,2026-01-05,EMP-0613,Profesional / Analista / Consultor,0
+P-00355,2,2026-01-05,2026-01-13,EMP-0419,Dirección / Gerencia,0
+P-00356,1,2026-01-05,2026-01-05,EMP-1214,Dirección / Gerencia,0
+P-00357,1,2026-01-05,2026-01-05,EMP-1215,Otro,0
+P-00358,1,2026-01-05,2026-01-05,EMP-1216,Profesional / Analista / Consultor,0
+P-00359,2,2026-01-05,2026-01-13,EMP-1217,Jefatura / Coordinación,0
+P-00360,1,2026-01-05,2026-01-05,EMP-1218,Jefatura / Coordinación,0
+P-00361,1,2026-01-05,2026-01-05,SIN-EMPRESA,Profesional / Analista / Consultor,0
+P-00362,1,2026-01-05,2026-01-05,EMP-1219,Profesional / Analista / Consultor,0
+P-00363,1,2026-01-05,2026-01-05,EMP-0148,Jefatura / Coordinación,0
+P-00364,1,2026-01-05,2026-01-05,EMP-1220,Dirección / Gerencia,0
+P-00365,1,2026-01-05,2026-01-05,EMP-1221,Dirección / Gerencia,0
+P-00366,1,2026-01-05,2026-01-05,EMP-1222,Otro,0
+P-00367,1,2026-01-05,2026-01-05,EMP-0399,Dirección / Gerencia,0
+P-00368,2,2026-01-05,2026-07-28,EMP-0279,Jefatura / Coordinación,0
+P-00369,1,2026-01-05,2026-01-05,EMP-1223,Dirección / Gerencia,0
+P-00370,2,2026-01-05,2026-02-04,EMP-1224,Jefatura / Coordinación,0
+P-00371,1,2026-01-05,2026-01-05,EMP-0074,Dirección / Gerencia,0
+P-00372,1,2026-01-05,2026-01-05,EMP-1225,Jefatura / Coordinación,0
+P-00373,1,2026-01-05,2026-01-05,EMP-1226,Alta dirección (C-level / VP),0
+P-00374,1,2026-01-05,2026-01-05,EMP-1227,Otro,0
+P-00375,1,2026-01-05,2026-01-05,EMP-1228,Profesional / Analista / Consultor,0
+P-00376,2,2026-01-05,2026-01-13,EMP-1229,Alta dirección (C-level / VP),0
+P-00377,3,2026-01-05,2026-08-27,EMP-1230,Dirección / Gerencia,0
+P-00378,1,2026-01-05,2026-01-05,EMP-0148,Dirección / Gerencia,0
+P-00379,1,2026-01-05,2026-01-05,EMP-1231,Jefatura / Coordinación,0
+P-00380,1,2026-01-05,2026-01-05,EMP-1232,Profesional / Analista / Consultor,0
+P-00381,1,2026-01-05,2026-01-05,EMP-1233,Dirección / Gerencia,0
+P-00382,1,2026-01-05,2026-01-05,EMP-1234,Dirección / Gerencia,0
+P-00383,1,2026-01-05,2026-01-05,EMP-1235,Dirección / Gerencia,0
+P-00384,1,2026-01-05,2026-01-05,EMP-1236,Dirección / Gerencia,0
+P-00385,1,2026-01-05,2026-01-05,EMP-1237,Dirección / Gerencia,0
+P-00386,1,2026-01-05,2026-01-05,EMP-0318,Profesional / Analista / Consultor,0
+P-00387,1,2026-01-05,2026-01-05,EMP-1236,Dirección / Gerencia,0
+P-00388,1,2026-01-05,2026-01-05,EMP-1236,Dirección / Gerencia,0
+P-00389,2,2026-01-05,2026-01-13,EMP-1238,Jefatura / Coordinación,1
+P-00390,1,2026-01-05,2026-01-05,EMP-0074,Profesional / Analista / Consultor,0
+P-00391,3,2026-01-05,2026-02-04,EMP-1239,Dirección / Gerencia,0
+P-00392,2,2026-01-05,2026-01-13,EMP-1240,Profesional / Analista / Consultor,0
+P-00393,1,2026-01-05,2026-01-05,EMP-1241,Dirección / Gerencia,0
+P-00394,1,2026-01-05,2026-01-05,EMP-1154,Alta dirección (C-level / VP),0
+P-00395,2,2026-01-05,2026-01-13,EMP-1292,Dirección / Gerencia,0
+P-00396,1,2026-01-05,2026-01-05,EMP-1242,Jefatura / Coordinación,0
+P-00397,2,2026-01-05,2026-01-13,EMP-1243,Dirección / Gerencia,0
+P-00398,1,2026-01-05,2026-01-05,EMP-1244,Dirección / Gerencia,0
+P-00399,1,2026-01-05,2026-01-05,EMP-1245,Dirección / Gerencia,0
+P-00400,1,2026-01-05,2026-01-05,EMP-1061,Jefatura / Coordinación,0
+P-00401,1,2026-01-05,2026-01-05,EMP-0034,Alta dirección (C-level / VP),0
+P-00402,2,2026-01-05,2026-03-25,EMP-0443,Profesional / Analista / Consultor,0
+P-00403,1,2026-01-05,2026-01-05,EMP-1246,Jefatura / Coordinación,0
+P-00404,3,2026-01-05,2026-04-16,EMP-0443,Jefatura / Coordinación,1
+P-00405,1,2026-01-05,2026-01-05,EMP-0839,Dirección / Gerencia,0
+P-00406,1,2026-01-05,2026-01-05,EMP-1247,Profesional / Analista / Consultor,0
+P-00407,2,2026-01-05,2026-01-13,EMP-0613,Profesional / Analista / Consultor,1
+P-00408,1,2026-01-05,2026-01-05,EMP-1248,Jefatura / Coordinación,0
+P-00409,1,2026-01-05,2026-01-05,EMP-1249,Profesional / Analista / Consultor,0
+P-00410,1,2026-01-05,2026-01-05,EMP-1250,Dirección / Gerencia,0
+P-00411,1,2026-01-05,2026-01-05,EMP-0613,Profesional / Analista / Consultor,0
+P-00412,1,2026-01-05,2026-01-05,EMP-1251,Dirección / Gerencia,0
+P-00413,1,2026-01-05,2026-01-05,EMP-1252,Jefatura / Coordinación,0
+P-00414,1,2026-01-05,2026-01-05,EMP-1253,Profesional / Analista / Consultor,0
+P-00415,1,2026-01-05,2026-01-05,EMP-0920,Dirección / Gerencia,0
+P-00416,1,2026-01-05,2026-01-05,EMP-1254,Dirección / Gerencia,0
+P-00417,1,2026-01-05,2026-01-05,EMP-1081,Dirección / Gerencia,0
+P-00418,2,2026-01-05,2026-08-19,EMP-1255,Dirección / Gerencia,0
+P-00419,1,2026-01-05,2026-01-05,EMP-0487,Alta dirección (C-level / VP),0
+P-00420,1,2026-01-05,2026-01-05,EMP-0152,Profesional / Analista / Consultor,0
+P-00421,1,2026-01-05,2026-01-05,EMP-0121,Alta dirección (C-level / VP),0
+P-00422,3,2026-01-05,2026-07-28,EMP-1256,Profesional / Analista / Consultor,0
+P-00423,2,2026-01-05,2026-01-13,EMP-1061,Dirección / Gerencia,0
+P-00424,1,2026-01-05,2026-01-05,EMP-1257,Profesional / Analista / Consultor,0
+P-00425,1,2026-01-05,2026-01-05,EMP-1081,Jefatura / Coordinación,0
+P-00426,1,2026-01-05,2026-01-05,EMP-1853,Jefatura / Coordinación,0
+P-00427,2,2026-01-05,2026-01-13,EMP-0613,Profesional / Analista / Consultor,0
+P-00428,2,2026-01-05,2026-03-25,EMP-1061,Dirección / Gerencia,0
+P-00429,1,2026-01-05,2026-01-05,EMP-0842,Profesional / Analista / Consultor,0
+P-00430,1,2026-01-05,2026-01-05,EMP-0323,Jefatura / Coordinación,0
+P-00431,1,2026-01-05,2026-01-05,EMP-0052,Jefatura / Coordinación,0
+P-00432,5,2026-01-05,2026-08-27,EMP-1470,Dirección / Gerencia,0
+P-00433,1,2026-01-05,2026-01-05,EMP-1260,Dirección / Gerencia,0
+P-00434,2,2026-01-05,2026-09-16,EMP-0589,Profesional / Analista / Consultor,0
+P-00435,1,2026-01-05,2026-01-05,EMP-1261,Jefatura / Coordinación,0
+P-00436,3,2026-01-05,2026-04-16,EMP-0449,Otro,0
+P-00437,1,2026-01-05,2026-01-05,EMP-0290,Jefatura / Coordinación,0
+P-00438,2,2026-01-05,2026-01-13,EMP-1246,Alta dirección (C-level / VP),0
+P-00439,1,2026-01-05,2026-01-05,EMP-1105,Otro,0
+P-00440,2,2026-01-05,2026-01-13,EMP-0153,Jefatura / Coordinación,0
+P-00441,1,2026-01-05,2026-01-05,EMP-0040,Dirección / Gerencia,0
+P-00442,1,2026-01-05,2026-01-05,EMP-0024,Jefatura / Coordinación,0
+P-00443,1,2026-01-05,2026-01-05,EMP-0331,Jefatura / Coordinación,0
+P-00444,3,2026-01-05,2026-10-27,EMP-0452,Jefatura / Coordinación,1
+P-00445,1,2026-01-05,2026-01-05,EMP-0901,Dirección / Gerencia,0
+P-00446,1,2026-01-05,2026-01-05,EMP-0752,Dirección / Gerencia,0
+P-00447,2,2026-01-05,2026-03-17,EMP-1262,Jefatura / Coordinación,0
+P-00448,1,2026-01-05,2026-01-05,EMP-0530,Profesional / Analista / Consultor,0
+P-00449,1,2026-01-05,2026-01-05,EMP-0530,Profesional / Analista / Consultor,0
+P-00450,1,2026-01-05,2026-01-05,EMP-0530,Profesional / Analista / Consultor,0
+P-00451,1,2026-01-05,2026-01-05,EMP-0058,Alta dirección (C-level / VP),0
+P-00452,1,2026-01-05,2026-01-05,EMP-0058,Alta dirección (C-level / VP),0
+P-00453,1,2026-01-05,2026-01-05,EMP-0530,Jefatura / Coordinación,0
+P-00454,1,2026-01-05,2026-01-05,EMP-1263,Profesional / Analista / Consultor,0
+P-00455,1,2026-01-05,2026-01-05,EMP-1264,Jefatura / Coordinación,0
+P-00456,1,2026-01-05,2026-01-05,EMP-0323,Dirección / Gerencia,0
+P-00457,5,2026-01-05,2026-08-27,EMP-0530,Profesional / Analista / Consultor,0
+P-00458,1,2026-01-05,2026-01-05,EMP-1265,Otro,0
+P-00459,3,2026-01-05,2026-06-10,EMP-0318,Jefatura / Coordinación,0
+P-00460,2,2026-01-05,2026-07-28,EMP-0377,Dirección / Gerencia,0
+P-00461,1,2026-01-05,2026-01-05,EMP-1266,Dirección / Gerencia,0
+P-00462,1,2026-01-05,2026-01-05,EMP-0613,Profesional / Analista / Consultor,0
+P-00463,1,2026-01-05,2026-01-05,EMP-1267,Jefatura / Coordinación,0
+P-00464,1,2026-01-05,2026-01-05,EMP-1268,Profesional / Analista / Consultor,0
+P-00465,1,2026-01-05,2026-01-05,EMP-1269,Jefatura / Coordinación,0
+P-00466,1,2026-01-05,2026-01-05,EMP-0323,Profesional / Analista / Consultor,0
+P-00467,1,2026-01-05,2026-01-05,EMP-1270,Dirección / Gerencia,0
+P-00468,1,2026-01-05,2026-01-05,EMP-0136,Dirección / Gerencia,0
+P-00469,2,2026-01-05,2026-03-25,EMP-0122,Profesional / Analista / Consultor,0
+P-00470,1,2026-01-05,2026-01-05,EMP-1271,Otro,0
+P-00471,1,2026-01-05,2026-01-05,EMP-1272,Dirección / Gerencia,0
+P-00472,1,2026-01-05,2026-01-05,EMP-1273,Profesional / Analista / Consultor,0
+P-00473,1,2026-01-05,2026-01-05,EMP-0525,Dirección / Gerencia,0
+P-00474,3,2026-01-05,2026-08-27,EMP-0613,Profesional / Analista / Consultor,0
+P-00475,1,2026-01-05,2026-01-05,EMP-1105,Otro,0
+P-00476,3,2026-01-05,2026-04-16,EMP-1274,Dirección / Gerencia,0
+P-00477,2,2026-01-05,2026-03-17,EMP-0259,Alta dirección (C-level / VP),0
+P-00478,3,2026-01-05,2026-06-12,EMP-0525,Dirección / Gerencia,0
+P-00479,1,2026-01-05,2026-01-05,EMP-1275,Dirección / Gerencia,0
+P-00480,1,2026-01-05,2026-01-05,EMP-1276,Alta dirección (C-level / VP),0
+P-00481,3,2026-01-05,2026-07-28,EMP-0415,Jefatura / Coordinación,0
+P-00482,1,2026-01-05,2026-01-05,EMP-1278,Profesional / Analista / Consultor,0
+P-00483,1,2026-01-05,2026-01-05,EMP-0330,Dirección / Gerencia,0
+P-00484,1,2026-01-05,2026-01-05,EMP-0613,Otro,0
+P-00485,4,2026-01-05,2026-06-12,EMP-0210,Profesional / Analista / Consultor,1
+P-00486,2,2026-01-05,2026-01-13,EMP-1279,Otro,1
+P-00487,3,2026-01-05,2026-08-27,EMP-0355,Profesional / Analista / Consultor,0
+P-00488,1,2026-01-05,2026-01-05,EMP-0355,Profesional / Analista / Consultor,0
+P-00489,3,2026-01-05,2026-08-27,EMP-0058,Dirección / Gerencia,0
+P-00490,2,2026-01-05,2026-08-18,EMP-0463,Jefatura / Coordinación,0
+P-00491,1,2026-01-05,2026-01-05,EMP-1205,Alta dirección (C-level / VP),0
+P-00492,1,2026-01-05,2026-01-05,EMP-0958,Dirección / Gerencia,0
+P-00493,1,2026-01-05,2026-01-05,EMP-0703,Alta dirección (C-level / VP),0
+P-00494,1,2026-01-05,2026-01-05,EMP-1264,Jefatura / Coordinación,0
+P-00495,2,2026-01-05,2026-07-28,EMP-1280,Dirección / Gerencia,0
+P-00496,1,2026-01-05,2026-01-05,EMP-0613,Profesional / Analista / Consultor,0
+P-00497,1,2026-01-05,2026-01-05,EMP-1264,Jefatura / Coordinación,0
+P-00498,1,2026-01-05,2026-01-05,EMP-0483,Otro,0
+P-00499,2,2026-01-05,2026-04-16,EMP-0096,Profesional / Analista / Consultor,0
+P-00500,1,2026-01-05,2026-01-05,EMP-0296,Estudiante / Practicante,0
+P-00501,1,2026-01-05,2026-01-05,EMP-0296,Estudiante / Practicante,0
+P-00502,1,2026-01-05,2026-01-05,EMP-1056,Dirección / Gerencia,0
+P-00503,1,2026-01-05,2026-01-05,EMP-1281,Profesional / Analista / Consultor,0
+P-00504,1,2026-01-05,2026-01-05,EMP-0360,Profesional / Analista / Consultor,0
+P-00505,2,2026-01-05,2026-04-16,EMP-1282,Dirección / Gerencia,0
+P-00506,2,2026-01-05,2026-04-16,EMP-0087,Dirección / Gerencia,1
+P-00507,1,2026-01-05,2026-01-05,EMP-1283,Jefatura / Coordinación,0
+P-00508,1,2026-01-05,2026-01-05,EMP-1284,Alta dirección (C-level / VP),0
+P-00509,2,2026-01-05,2026-03-17,EMP-0613,Profesional / Analista / Consultor,0
+P-00510,2,2026-01-05,2026-01-13,EMP-1285,Dirección / Gerencia,0
+P-00511,2,2026-01-05,2026-03-17,EMP-0383,Otro,0
+P-00512,1,2026-01-13,2026-01-13,EMP-0515,Jefatura / Coordinación,0
+P-00513,1,2026-01-13,2026-01-13,EMP-0460,Jefatura / Coordinación,0
+P-00514,1,2026-01-13,2026-01-13,EMP-0530,Jefatura / Coordinación,0
+P-00515,2,2026-01-13,2026-05-21,EMP-0026,Jefatura / Coordinación,0
+P-00516,1,2026-01-13,2026-01-13,EMP-0035,Profesional / Analista / Consultor,0
+P-00517,2,2026-01-13,2026-03-17,EMP-0636,Alta dirección (C-level / VP),0
+P-00518,1,2026-01-13,2026-01-13,EMP-0040,Dirección / Gerencia,0
+P-00519,2,2026-01-13,2026-06-12,EMP-0047,Dirección / Gerencia,0
+P-00520,1,2026-01-13,2026-01-13,EMP-0057,Jefatura / Coordinación,0
+P-00521,5,2026-01-13,2026-06-03,EMP-0093,Alta dirección (C-level / VP),0
+P-00522,1,2026-01-13,2026-01-13,EMP-0104,Dirección / Gerencia,0
+P-00523,2,2026-01-13,2026-04-16,EMP-0105,Jefatura / Coordinación,2
+P-00524,1,2026-01-13,2026-01-13,EMP-0107,Sin dato,0
+P-00525,1,2026-01-13,2026-01-13,EMP-0121,Otro,0
+P-00526,2,2026-01-13,2026-04-16,EMP-0122,Profesional / Analista / Consultor,0
+P-00527,2,2026-01-13,2026-06-03,EMP-0085,Dirección / Gerencia,0
+P-00528,4,2026-01-13,2026-07-28,EMP-0505,Dirección / Gerencia,0
+P-00529,1,2026-01-13,2026-01-13,EMP-0143,Dirección / Gerencia,0
+P-00530,1,2026-01-13,2026-01-13,EMP-0145,Dirección / Gerencia,0
+P-00531,2,2026-01-13,2026-06-10,EMP-0150,Dirección / Gerencia,0
+P-00532,4,2026-01-13,2026-08-27,EMP-0130,Dirección / Gerencia,0
+P-00533,1,2026-01-13,2026-01-13,EMP-0152,Otro,0
+P-00534,2,2026-01-13,2026-03-17,EMP-0090,Dirección / Gerencia,0
+P-00535,1,2026-01-13,2026-01-13,EMP-0153,Sin dato,0
+P-00536,1,2026-01-13,2026-01-13,EMP-0782,Profesional / Analista / Consultor,0
+P-00537,1,2026-01-13,2026-01-13,EMP-0160,Dirección / Gerencia,0
+P-00538,3,2026-01-13,2026-08-19,EMP-0134,Alta dirección (C-level / VP),0
+P-00539,2,2026-01-13,2026-03-17,EMP-0188,Dirección / Gerencia,0
+P-00540,3,2026-01-13,2026-08-27,EMP-0190,Alta dirección (C-level / VP),0
+P-00541,3,2026-01-13,2026-03-17,EMP-0052,Otro,0
+P-00542,1,2026-01-13,2026-01-13,EMP-0235,Profesional / Analista / Consultor,0
+P-00543,1,2026-01-13,2026-01-13,EMP-0309,Sin dato,0
+P-00544,1,2026-01-13,2026-01-13,EMP-0246,Dirección / Gerencia,0
+P-00545,2,2026-01-13,2026-04-16,EMP-0218,Jefatura / Coordinación,0
+P-00546,1,2026-01-13,2026-01-13,EMP-0260,Jefatura / Coordinación,0
+P-00547,1,2026-01-13,2026-01-13,EMP-0286,Jefatura / Coordinación,1
+P-00548,2,2026-01-13,2026-03-17,EMP-0604,Dirección / Gerencia,1
+P-00549,2,2026-01-13,2026-09-02,EMP-0299,Jefatura / Coordinación,0
+P-00550,4,2026-01-13,2026-08-27,EMP-0790,Alta dirección (C-level / VP),0
+P-00551,1,2026-01-13,2026-01-13,EMP-0321,Sin dato,0
+P-00552,1,2026-01-13,2026-01-13,EMP-0335,Jefatura / Coordinación,0
+P-00553,1,2026-01-13,2026-01-13,EMP-0338,Otro,0
+P-00554,6,2026-01-13,2026-09-23,EMP-0289,Jefatura / Coordinación,0
+P-00555,1,2026-01-13,2026-01-13,EMP-0358,Jefatura / Coordinación,0
+P-00556,1,2026-01-13,2026-01-13,EMP-0175,Profesional / Analista / Consultor,0
+P-00557,3,2026-01-13,2026-09-16,EMP-0378,Profesional / Analista / Consultor,2
+P-00558,1,2026-01-13,2026-01-13,EMP-0380,Jefatura / Coordinación,0
+P-00559,1,2026-01-13,2026-01-13,EMP-0381,Jefatura / Coordinación,0
+P-00560,3,2026-01-13,2026-06-12,EMP-0798,Jefatura / Coordinación,0
+P-00561,1,2026-01-13,2026-01-13,EMP-0399,Dirección / Gerencia,0
+P-00562,3,2026-01-13,2026-07-28,EMP-0437,Alta dirección (C-level / VP),0
+P-00563,1,2026-01-13,2026-01-13,EMP-0244,Sin dato,0
+P-00564,1,2026-01-13,2026-01-13,EMP-0449,Sin dato,0
+P-00565,2,2026-01-13,2026-09-23,EMP-0474,Dirección / Gerencia,1
+P-00566,2,2026-01-13,2026-06-10,EMP-0783,Jefatura / Coordinación,0
+P-00567,1,2026-01-13,2026-01-13,EMP-0157,Profesional / Analista / Consultor,0
+P-00568,1,2026-01-13,2026-01-13,EMP-0498,Dirección / Gerencia,0
+P-00569,2,2026-01-13,2026-04-28,EMP-0506,Profesional / Analista / Consultor,0
+P-00570,3,2026-01-13,2026-07-23,EMP-0507,Jefatura / Coordinación,0
+P-00571,1,2026-01-13,2026-01-13,EMP-0669,Dirección / Gerencia,0
+P-00572,1,2026-01-13,2026-01-13,EMP-0528,Jefatura / Coordinación,0
+P-00573,1,2026-01-13,2026-01-13,EMP-0545,Dirección / Gerencia,0
+P-00574,2,2026-01-13,2026-07-28,EMP-0546,Jefatura / Coordinación,0
+P-00575,2,2026-01-13,2026-08-18,EMP-0156,Alta dirección (C-level / VP),0
+P-00576,1,2026-01-13,2026-01-13,EMP-0554,Jefatura / Coordinación,0
+P-00577,3,2026-01-13,2026-07-28,EMP-0578,Jefatura / Coordinación,0
+P-00578,1,2026-01-13,2026-01-13,EMP-0582,Dirección / Gerencia,0
+P-00579,2,2026-01-13,2026-07-28,EMP-1011,Profesional / Analista / Consultor,0
+P-00580,1,2026-01-13,2026-01-13,EMP-1286,Sin dato,0
+P-00581,1,2026-01-13,2026-01-13,EMP-1287,Sin dato,0
+P-00582,2,2026-01-13,2026-05-22,EMP-1288,Dirección / Gerencia,0
+P-00583,1,2026-01-13,2026-01-13,EMP-1289,Sin dato,0
+P-00584,1,2026-01-13,2026-01-13,EMP-1290,Jefatura / Coordinación,0
+P-00585,1,2026-01-13,2026-01-13,EMP-1291,Otro,0
+P-00586,1,2026-01-13,2026-01-13,EMP-1293,Dirección / Gerencia,0
+P-00587,1,2026-01-13,2026-01-13,EMP-1294,Sin dato,0
+P-00588,1,2026-01-13,2026-01-13,EMP-1295,Dirección / Gerencia,0
+P-00589,1,2026-01-13,2026-01-13,EMP-1296,Sin dato,0
+P-00590,1,2026-01-13,2026-01-13,EMP-1297,Otro,1
+P-00591,1,2026-01-13,2026-01-13,EMP-1298,Jefatura / Coordinación,0
+P-00592,1,2026-01-13,2026-01-13,EMP-1299,Alta dirección (C-level / VP),0
+P-00593,1,2026-01-13,2026-01-13,EMP-1300,Profesional / Analista / Consultor,0
+P-00594,1,2026-01-13,2026-01-13,EMP-1301,Dirección / Gerencia,0
+P-00595,1,2026-01-13,2026-01-13,EMP-1302,Sin dato,0
+P-00596,1,2026-01-13,2026-01-13,EMP-1303,Profesional / Analista / Consultor,0
+P-00597,1,2026-01-13,2026-01-13,EMP-1304,Profesional / Analista / Consultor,1
+P-00598,1,2026-01-13,2026-01-13,EMP-1305,Alta dirección (C-level / VP),0
+P-00599,1,2026-01-13,2026-01-13,EMP-1306,Otro,0
+P-00600,1,2026-01-13,2026-01-13,EMP-1159,Jefatura / Coordinación,0
+P-00601,3,2026-01-13,2026-07-23,EMP-0066,Dirección / Gerencia,0
+P-00602,1,2026-01-13,2026-01-13,EMP-1308,Sin dato,0
+P-00603,1,2026-01-13,2026-01-13,EMP-1288,Otro,0
+P-00604,1,2026-01-13,2026-01-13,EMP-1309,Dirección / Gerencia,0
+P-00605,1,2026-01-13,2026-01-13,EMP-1310,Dirección / Gerencia,0
+P-00606,1,2026-01-13,2026-01-13,EMP-1311,Jefatura / Coordinación,0
+P-00607,2,2026-01-13,2026-08-27,EMP-1312,Dirección / Gerencia,0
+P-00608,1,2026-01-13,2026-01-13,EMP-1313,Dirección / Gerencia,0
+P-00609,1,2026-01-13,2026-01-13,EMP-0802,Jefatura / Coordinación,0
+P-00610,1,2026-01-13,2026-01-13,EMP-1314,Dirección / Gerencia,0
+P-00611,1,2026-01-13,2026-01-13,EMP-1315,Sin dato,0
+P-00612,1,2026-01-13,2026-01-13,EMP-1316,Jefatura / Coordinación,0
+P-00613,1,2026-01-13,2026-01-13,EMP-1317,Otro,0
+P-00614,1,2026-01-13,2026-01-13,EMP-0091,Jefatura / Coordinación,0
+P-00615,2,2026-01-13,2026-03-17,EMP-0163,Dirección / Gerencia,0
+P-00616,1,2026-01-13,2026-01-13,EMP-1194,Dirección / Gerencia,0
+P-00617,3,2026-01-13,2026-03-25,EMP-0614,Profesional / Analista / Consultor,0
+P-00618,1,2026-01-13,2026-01-13,EMP-0614,Profesional / Analista / Consultor,0
+P-00619,1,2026-01-13,2026-01-13,EMP-1319,Profesional / Analista / Consultor,0
+P-00620,1,2026-01-13,2026-01-13,EMP-1320,Profesional / Analista / Consultor,0
+P-00621,1,2026-01-13,2026-01-13,EMP-0899,Alta dirección (C-level / VP),0
+P-00622,1,2026-01-13,2026-01-13,EMP-1322,Jefatura / Coordinación,0
+P-00623,1,2026-01-13,2026-01-13,EMP-1323,Sin dato,0
+P-00624,2,2026-01-13,2026-03-25,EMP-1324,Dirección / Gerencia,0
+P-00625,1,2026-01-13,2026-01-13,EMP-1326,Jefatura / Coordinación,0
+P-00626,1,2026-01-13,2026-01-13,EMP-1327,Sin dato,0
+P-00627,1,2026-01-13,2026-01-13,EMP-1328,Dirección / Gerencia,0
+P-00628,1,2026-01-13,2026-01-13,EMP-1329,Profesional / Analista / Consultor,1
+P-00629,1,2026-01-13,2026-01-13,EMP-1330,Profesional / Analista / Consultor,0
+P-00630,1,2026-01-13,2026-01-13,EMP-1331,Sin dato,0
+P-00631,1,2026-01-13,2026-01-13,EMP-1332,Jefatura / Coordinación,0
+P-00632,1,2026-01-13,2026-01-13,EMP-1333,Jefatura / Coordinación,0
+P-00633,1,2026-01-13,2026-01-13,EMP-1334,Profesional / Analista / Consultor,0
+P-00634,1,2026-01-13,2026-01-13,EMP-1335,Profesional / Analista / Consultor,0
+P-00635,1,2026-01-13,2026-01-13,EMP-1336,Alta dirección (C-level / VP),0
+P-00636,1,2026-01-13,2026-01-13,EMP-1337,Dirección / Gerencia,0
+P-00637,1,2026-01-13,2026-01-13,EMP-0232,Sin dato,0
+P-00638,2,2026-01-13,2026-03-17,EMP-1338,Dirección / Gerencia,0
+P-00639,1,2026-01-13,2026-01-13,EMP-0251,Sin dato,0
+P-00640,1,2026-01-13,2026-01-13,EMP-1339,Jefatura / Coordinación,0
+P-00641,1,2026-01-13,2026-01-13,EMP-1340,Dirección / Gerencia,0
+P-00642,1,2026-01-13,2026-01-13,EMP-1341,Jefatura / Coordinación,0
+P-00643,1,2026-01-13,2026-01-13,EMP-1147,Profesional / Analista / Consultor,0
+P-00644,1,2026-01-13,2026-01-13,EMP-1342,Alta dirección (C-level / VP),0
+P-00645,1,2026-01-13,2026-01-13,EMP-1343,Profesional / Analista / Consultor,0
+P-00646,1,2026-01-13,2026-01-13,EMP-1344,Sin dato,0
+P-00647,1,2026-01-13,2026-01-13,EMP-1855,Profesional / Analista / Consultor,0
+P-00648,1,2026-01-13,2026-01-13,EMP-0976,Jefatura / Coordinación,0
+P-00649,1,2026-01-13,2026-01-13,EMP-1346,Dirección / Gerencia,0
+P-00650,1,2026-01-13,2026-01-13,EMP-1347,Otro,0
+P-00651,1,2026-01-13,2026-01-13,EMP-1348,Dirección / Gerencia,0
+P-00652,1,2026-01-13,2026-01-13,EMP-1349,Jefatura / Coordinación,0
+P-00653,1,2026-01-13,2026-01-13,EMP-1350,Jefatura / Coordinación,0
+P-00654,1,2026-01-13,2026-01-13,EMP-1351,Dirección / Gerencia,0
+P-00655,1,2026-01-13,2026-01-13,EMP-1352,Dirección / Gerencia,0
+P-00656,1,2026-01-13,2026-01-13,EMP-1353,Profesional / Analista / Consultor,0
+P-00657,1,2026-01-13,2026-01-13,EMP-1354,Jefatura / Coordinación,0
+P-00658,1,2026-01-13,2026-01-13,EMP-1856,Sin dato,0
+P-00659,1,2026-01-13,2026-01-13,EMP-1356,Profesional / Analista / Consultor,0
+P-00660,1,2026-01-13,2026-01-13,EMP-1357,Dirección / Gerencia,0
+P-00661,1,2026-01-13,2026-01-13,EMP-1358,Dirección / Gerencia,0
+P-00662,1,2026-01-13,2026-01-13,EMP-1359,Dirección / Gerencia,0
+P-00663,1,2026-01-13,2026-01-13,EMP-0613,Sin dato,0
+P-00664,1,2026-01-13,2026-01-13,EMP-0613,Profesional / Analista / Consultor,0
+P-00665,1,2026-01-13,2026-01-13,EMP-0613,Profesional / Analista / Consultor,0
+P-00666,1,2026-01-13,2026-01-13,EMP-0613,Sin dato,0
+P-00667,2,2026-01-13,2026-04-16,EMP-0613,Profesional / Analista / Consultor,0
+P-00668,1,2026-01-13,2026-01-13,EMP-0613,Sin dato,0
+P-00669,1,2026-01-13,2026-01-13,EMP-0613,Profesional / Analista / Consultor,0
+P-00670,1,2026-01-13,2026-01-13,EMP-0613,Sin dato,0
+P-00671,2,2026-01-13,2026-04-16,EMP-0613,Profesional / Analista / Consultor,1
+P-00672,2,2026-01-13,2026-03-17,EMP-0613,Profesional / Analista / Consultor,0
+P-00673,1,2026-01-13,2026-01-13,EMP-0613,Profesional / Analista / Consultor,0
+P-00674,1,2026-01-13,2026-01-13,EMP-0613,Sin dato,0
+P-00675,1,2026-01-13,2026-01-13,EMP-1360,Profesional / Analista / Consultor,0
+P-00676,1,2026-01-13,2026-01-13,EMP-1361,Dirección / Gerencia,0
+P-00677,1,2026-01-13,2026-01-13,EMP-1203,Sin dato,0
+P-00678,1,2026-01-13,2026-01-13,EMP-1362,Alta dirección (C-level / VP),0
+P-00679,1,2026-01-13,2026-01-13,EMP-1363,Dirección / Gerencia,0
+P-00680,1,2026-01-13,2026-01-13,EMP-1364,Profesional / Analista / Consultor,1
+P-00681,1,2026-01-13,2026-01-13,EMP-1365,Profesional / Analista / Consultor,0
+P-00682,1,2026-01-13,2026-01-13,EMP-1366,Profesional / Analista / Consultor,0
+P-00683,1,2026-01-13,2026-01-13,EMP-1368,Dirección / Gerencia,0
+P-00684,1,2026-01-13,2026-01-13,EMP-1369,Dirección / Gerencia,0
+P-00685,1,2026-01-13,2026-01-13,EMP-0346,Dirección / Gerencia,0
+P-00686,1,2026-01-13,2026-01-13,EMP-1370,Profesional / Analista / Consultor,0
+P-00687,1,2026-01-13,2026-01-13,EMP-0962,Dirección / Gerencia,0
+P-00688,1,2026-01-13,2026-01-13,EMP-1371,Sin dato,0
+P-00689,1,2026-01-13,2026-01-13,EMP-1372,Sin dato,0
+P-00690,1,2026-01-13,2026-01-13,EMP-1373,Sin dato,0
+P-00691,1,2026-01-13,2026-01-13,EMP-1374,Profesional / Analista / Consultor,0
+P-00692,2,2026-01-13,2026-07-28,EMP-1375,Jefatura / Coordinación,0
+P-00693,1,2026-01-13,2026-01-13,EMP-1376,Alta dirección (C-level / VP),0
+P-00694,1,2026-01-13,2026-01-13,EMP-1377,Otro,0
+P-00695,1,2026-01-13,2026-01-13,EMP-1150,Jefatura / Coordinación,1
+P-00696,1,2026-01-13,2026-01-13,EMP-1378,Jefatura / Coordinación,0
+P-00697,2,2026-01-13,2026-08-27,EMP-1379,Profesional / Analista / Consultor,0
+P-00698,1,2026-01-13,2026-01-13,EMP-1380,Jefatura / Coordinación,0
+P-00699,1,2026-01-13,2026-01-13,EMP-1381,Profesional / Analista / Consultor,0
+P-00700,1,2026-01-13,2026-01-13,EMP-1382,Sin dato,0
+P-00701,1,2026-01-13,2026-01-13,EMP-1383,Sin dato,0
+P-00702,2,2026-01-13,2026-08-18,EMP-1186,Dirección / Gerencia,0
+P-00703,1,2026-01-13,2026-01-13,EMP-1384,Jefatura / Coordinación,0
+P-00704,1,2026-01-13,2026-01-13,EMP-1385,Profesional / Analista / Consultor,0
+P-00705,2,2026-01-13,2026-03-25,EMP-1029,Dirección / Gerencia,0
+P-00706,1,2026-01-13,2026-01-13,EMP-1386,Dirección / Gerencia,0
+P-00707,1,2026-01-13,2026-01-13,EMP-1387,Sin dato,0
+P-00708,1,2026-01-13,2026-01-13,EMP-1388,Otro,0
+P-00709,1,2026-01-13,2026-01-13,EMP-1389,Otro,0
+P-00710,1,2026-01-13,2026-01-13,EMP-1390,Jefatura / Coordinación,0
+P-00711,1,2026-01-13,2026-01-13,EMP-1391,Dirección / Gerencia,0
+P-00712,1,2026-01-13,2026-01-13,EMP-1392,Jefatura / Coordinación,0
+P-00713,1,2026-01-13,2026-01-13,EMP-1393,Jefatura / Coordinación,0
+P-00714,1,2026-01-13,2026-01-13,EMP-0468,Otro,0
+P-00715,1,2026-01-13,2026-01-13,EMP-1394,Dirección / Gerencia,0
+P-00716,1,2026-01-13,2026-01-13,EMP-1395,Sin dato,0
+P-00717,1,2026-01-13,2026-01-13,EMP-1396,Jefatura / Coordinación,0
+P-00718,1,2026-01-13,2026-01-13,EMP-0492,Dirección / Gerencia,0
+P-00719,1,2026-01-13,2026-01-13,EMP-1397,Profesional / Analista / Consultor,0
+P-00720,1,2026-01-13,2026-01-13,EMP-1398,Dirección / Gerencia,0
+P-00721,1,2026-01-13,2026-01-13,EMP-1086,Jefatura / Coordinación,0
+P-00722,1,2026-01-13,2026-01-13,EMP-1399,Jefatura / Coordinación,0
+P-00723,1,2026-01-13,2026-01-13,EMP-0704,Dirección / Gerencia,0
+P-00724,3,2026-01-13,2026-08-19,EMP-1400,Dirección / Gerencia,1
+P-00725,1,2026-01-13,2026-01-13,EMP-1401,Jefatura / Coordinación,0
+P-00726,3,2026-01-13,2026-07-28,EMP-0183,Profesional / Analista / Consultor,1
+P-00727,3,2026-01-13,2026-10-27,EMP-0204,Jefatura / Coordinación,2
+P-00728,1,2026-01-13,2026-01-13,EMP-1403,Jefatura / Coordinación,0
+P-00729,1,2026-01-13,2026-01-13,EMP-0534,Dirección / Gerencia,0
+P-00730,1,2026-01-13,2026-01-13,EMP-1404,Alta dirección (C-level / VP),0
+P-00731,1,2026-01-13,2026-01-13,EMP-1405,Otro,0
+P-00732,1,2026-01-13,2026-01-13,EMP-1406,Jefatura / Coordinación,0
+P-00733,1,2026-01-13,2026-01-13,EMP-1407,Profesional / Analista / Consultor,1
+P-00734,1,2026-01-13,2026-01-13,EMP-1409,Jefatura / Coordinación,0
+P-00735,1,2026-01-13,2026-01-13,EMP-1410,Dirección / Gerencia,1
+P-00736,1,2026-01-13,2026-01-13,EMP-1411,Dirección / Gerencia,0
+P-00737,1,2026-01-13,2026-01-13,EMP-1412,Sin dato,0
+P-00738,2,2026-01-13,2026-08-19,EMP-1413,Profesional / Analista / Consultor,0
+P-00739,1,2026-01-13,2026-01-13,EMP-1414,Profesional / Analista / Consultor,0
+P-00740,1,2026-01-13,2026-01-13,EMP-1415,Jefatura / Coordinación,0
+P-00741,1,2026-01-13,2026-01-13,EMP-0855,Jefatura / Coordinación,0
+P-00742,2,2026-01-13,2026-03-25,EMP-1416,Profesional / Analista / Consultor,0
+P-00743,2,2026-01-13,2026-08-27,EMP-0153,Dirección / Gerencia,0
+P-00744,2,2026-01-13,2026-03-25,EMP-1417,Dirección / Gerencia,0
+P-00745,1,2026-01-13,2026-01-13,EMP-1418,Jefatura / Coordinación,0
+P-00746,1,2026-01-13,2026-01-13,EMP-1419,Jefatura / Coordinación,0
+P-00747,1,2026-01-13,2026-01-13,EMP-0503,Dirección / Gerencia,0
+P-00748,1,2026-01-13,2026-01-13,EMP-0399,Dirección / Gerencia,0
+P-00749,2,2026-01-13,2026-03-17,EMP-0460,Dirección / Gerencia,0
+P-00750,1,2026-01-13,2026-01-13,EMP-0920,Dirección / Gerencia,0
+P-00751,1,2026-01-13,2026-01-13,EMP-0530,Jefatura / Coordinación,0
+P-00752,1,2026-01-13,2026-01-13,EMP-1420,Alta dirección (C-level / VP),0
+P-00753,1,2026-01-13,2026-01-13,EMP-1420,Sin dato,0
+P-00754,1,2026-01-13,2026-01-13,EMP-1303,Sin dato,0
+P-00755,1,2026-01-13,2026-01-13,EMP-1421,Alta dirección (C-level / VP),0
+P-00756,1,2026-01-13,2026-01-13,EMP-0057,Dirección / Gerencia,0
+P-00757,1,2026-01-13,2026-01-13,EMP-0057,Profesional / Analista / Consultor,0
+P-00758,1,2026-01-13,2026-01-13,EMP-1288,Jefatura / Coordinación,0
+P-00759,1,2026-01-13,2026-01-13,EMP-0121,Alta dirección (C-level / VP),0
+P-00760,1,2026-01-13,2026-01-13,EMP-0121,Dirección / Gerencia,0
+P-00761,1,2026-01-13,2026-01-13,EMP-1316,Jefatura / Coordinación,0
+P-00762,1,2026-01-13,2026-01-13,EMP-1316,Jefatura / Coordinación,0
+P-00763,1,2026-01-13,2026-01-13,EMP-1316,Jefatura / Coordinación,0
+P-00764,1,2026-01-13,2026-01-13,EMP-0143,Jefatura / Coordinación,0
+P-00765,1,2026-01-13,2026-01-13,EMP-0143,Profesional / Analista / Consultor,0
+P-00766,1,2026-01-13,2026-01-13,EMP-0855,Jefatura / Coordinación,0
+P-00767,1,2026-01-13,2026-01-13,EMP-0855,Profesional / Analista / Consultor,0
+P-00768,1,2026-01-13,2026-01-13,EMP-1326,Jefatura / Coordinación,0
+P-00769,1,2026-01-13,2026-01-13,EMP-1326,Jefatura / Coordinación,0
+P-00770,1,2026-01-13,2026-01-13,EMP-1414,Profesional / Analista / Consultor,0
+P-00771,1,2026-01-13,2026-01-13,EMP-1414,Profesional / Analista / Consultor,0
+P-00772,1,2026-01-13,2026-01-13,EMP-1414,Profesional / Analista / Consultor,0
+P-00773,1,2026-01-13,2026-01-13,EMP-1414,Jefatura / Coordinación,0
+P-00774,1,2026-01-13,2026-01-13,EMP-1414,Jefatura / Coordinación,0
+P-00775,1,2026-01-13,2026-01-13,EMP-1168,Jefatura / Coordinación,0
+P-00776,1,2026-01-13,2026-01-13,EMP-0260,Jefatura / Coordinación,0
+P-00777,1,2026-01-13,2026-01-13,EMP-0604,Dirección / Gerencia,0
+P-00778,1,2026-01-13,2026-01-13,EMP-0962,Sin dato,0
+P-00779,2,2026-01-13,2026-03-17,EMP-0962,Profesional / Analista / Consultor,0
+P-00780,1,2026-01-13,2026-01-13,EMP-1374,Profesional / Analista / Consultor,0
+P-00781,3,2026-01-13,2026-09-16,EMP-0378,Profesional / Analista / Consultor,1
+P-00782,2,2026-01-13,2026-03-17,EMP-0378,Profesional / Analista / Consultor,0
+P-00783,2,2026-01-13,2026-04-16,EMP-0380,Otro,0
+P-00784,1,2026-01-13,2026-01-13,EMP-0380,Jefatura / Coordinación,0
+P-00785,2,2026-01-13,2026-04-16,EMP-0380,Jefatura / Coordinación,1
+P-00786,1,2026-01-13,2026-01-13,EMP-1316,Jefatura / Coordinación,0
+P-00787,1,2026-01-13,2026-01-13,EMP-1186,Dirección / Gerencia,0
+P-00788,2,2026-01-13,2026-03-17,EMP-0460,Dirección / Gerencia,0
+P-00789,2,2026-01-13,2026-03-17,EMP-0460,Dirección / Gerencia,0
+P-00790,3,2026-01-13,2026-05-29,EMP-0460,Dirección / Gerencia,0
+P-00791,2,2026-01-13,2026-03-17,EMP-0460,Jefatura / Coordinación,0
+P-00792,1,2026-01-13,2026-01-13,EMP-0460,Dirección / Gerencia,0
+P-00793,5,2026-01-13,2026-07-28,EMP-0157,Jefatura / Coordinación,0
+P-00794,1,2026-01-13,2026-01-13,EMP-0515,Jefatura / Coordinación,0
+P-00795,2,2026-01-13,2026-07-28,EMP-0546,Dirección / Gerencia,0
+P-00796,3,2026-01-13,2026-07-28,EMP-1422,Alta dirección (C-level / VP),0
+P-00797,1,2026-01-13,2026-01-13,EMP-0554,Sin dato,0
+P-00798,3,2026-01-13,2026-07-16,EMP-0578,Jefatura / Coordinación,0
+P-00799,2,2026-01-13,2026-08-19,EMP-1413,Profesional / Analista / Consultor,0
+P-00800,3,2026-02-04,2026-08-18,EMP-0002,Jefatura / Coordinación,0
+P-00801,1,2026-02-04,2026-02-04,EMP-0603,Dirección / Gerencia,0
+P-00802,2,2026-02-04,2026-08-19,EMP-0124,Jefatura / Coordinación,0
+P-00803,1,2026-02-04,2026-02-04,EMP-0147,Jefatura / Coordinación,0
+P-00804,1,2026-02-04,2026-02-04,EMP-0088,Jefatura / Coordinación,0
+P-00805,1,2026-02-04,2026-02-04,EMP-0181,Profesional / Analista / Consultor,0
+P-00806,1,2026-02-04,2026-02-04,EMP-0235,Profesional / Analista / Consultor,0
+P-00807,1,2026-02-04,2026-02-04,EMP-0305,Jefatura / Coordinación,0
+P-00808,1,2026-02-04,2026-02-04,EMP-0191,Alta dirección (C-level / VP),0
+P-00809,2,2026-02-04,2026-05-21,EMP-0360,Profesional / Analista / Consultor,0
+P-00810,4,2026-02-04,2026-07-23,EMP-0658,Alta dirección (C-level / VP),1
+P-00811,1,2026-02-04,2026-02-04,EMP-0379,Otro,0
+P-00812,1,2026-02-04,2026-02-04,EMP-0382,Jefatura / Coordinación,0
+P-00813,1,2026-02-04,2026-02-04,EMP-0409,Jefatura / Coordinación,0
+P-00814,4,2026-02-04,2026-08-19,EMP-0357,Alta dirección (C-level / VP),0
+P-00815,2,2026-02-04,2026-03-17,EMP-0487,Dirección / Gerencia,0
+P-00816,1,2026-02-04,2026-02-04,EMP-0154,Jefatura / Coordinación,0
+P-00817,1,2026-02-04,2026-02-04,EMP-0489,Sin dato,0
+P-00818,4,2026-02-04,2026-07-28,EMP-0496,Profesional / Analista / Consultor,0
+P-00819,1,2026-02-04,2026-02-04,EMP-0543,Dirección / Gerencia,0
+P-00820,1,2026-02-04,2026-02-04,EMP-0561,Profesional / Analista / Consultor,0
+P-00821,2,2026-02-04,2026-03-17,EMP-0814,Dirección / Gerencia,0
+P-00822,1,2026-02-04,2026-02-04,EMP-1423,Dirección / Gerencia,0
+P-00823,1,2026-02-04,2026-02-04,EMP-1424,Profesional / Analista / Consultor,0
+P-00824,1,2026-02-04,2026-02-04,EMP-0613,Profesional / Analista / Consultor,0
+P-00825,1,2026-02-04,2026-02-04,EMP-1425,Alta dirección (C-level / VP),0
+P-00826,2,2026-02-04,2026-03-17,EMP-0801,Otro,0
+P-00827,1,2026-02-04,2026-02-04,EMP-0042,Dirección / Gerencia,0
+P-00828,1,2026-02-04,2026-02-04,EMP-1426,Profesional / Analista / Consultor,0
+P-00829,1,2026-02-04,2026-02-04,EMP-0738,Dirección / Gerencia,0
+P-00830,1,2026-02-04,2026-02-04,EMP-1427,Dirección / Gerencia,0
+P-00831,1,2026-02-04,2026-02-04,EMP-0055,Otro,0
+P-00832,3,2026-02-04,2026-04-16,EMP-1428,Otro,1
+P-00833,1,2026-02-04,2026-02-04,EMP-0862,Dirección / Gerencia,0
+P-00834,1,2026-02-04,2026-02-04,EMP-0055,Profesional / Analista / Consultor,0
+P-00835,1,2026-02-04,2026-02-04,EMP-0055,Profesional / Analista / Consultor,0
+P-00836,1,2026-02-04,2026-02-04,EMP-1429,Otro,0
+P-00837,2,2026-02-04,2026-03-17,EMP-0489,Otro,0
+P-00838,1,2026-02-04,2026-02-04,EMP-0561,Otro,0
+P-00839,2,2026-02-10,2026-07-28,EMP-0487,Dirección / Gerencia,0
+P-00840,2,2026-02-10,2026-07-28,EMP-0168,Dirección / Gerencia,0
+P-00841,1,2026-02-10,2026-02-10,EMP-0169,Profesional / Analista / Consultor,0
+P-00842,3,2026-02-10,2026-07-28,EMP-0789,Dirección / Gerencia,0
+P-00843,1,2026-02-10,2026-02-10,EMP-0031,Dirección / Gerencia,0
+P-00844,1,2026-02-10,2026-02-10,EMP-0212,Otro,0
+P-00845,1,2026-02-10,2026-02-10,EMP-0559,Profesional / Analista / Consultor,0
+P-00846,3,2026-02-10,2026-07-28,EMP-0379,Jefatura / Coordinación,0
+P-00847,1,2026-02-10,2026-02-10,EMP-0204,Jefatura / Coordinación,0
+P-00848,1,2026-02-10,2026-02-10,EMP-0088,Profesional / Analista / Consultor,0
+P-00849,2,2026-02-10,2026-06-12,EMP-0214,Dirección / Gerencia,0
+P-00850,2,2026-02-10,2026-07-28,EMP-0782,Jefatura / Coordinación,0
+P-00851,1,2026-02-10,2026-02-10,EMP-0581,Sin dato,0
+P-00852,2,2026-02-10,2026-04-16,EMP-1430,Jefatura / Coordinación,0
+P-00853,1,2026-02-10,2026-02-10,EMP-0024,Jefatura / Coordinación,0
+P-00854,1,2026-02-10,2026-02-10,EMP-0487,Dirección / Gerencia,0
+P-00855,2,2026-02-10,2026-06-12,EMP-0352,Profesional / Analista / Consultor,0
+P-00856,2,2026-02-10,2026-03-17,EMP-0145,Dirección / Gerencia,0
+P-00857,3,2026-02-12,2026-07-28,EMP-0331,Dirección / Gerencia,0
+P-00858,1,2026-02-12,2026-02-12,EMP-0581,Profesional / Analista / Consultor,0
+P-00859,1,2026-02-12,2026-02-12,EMP-0085,Jefatura / Coordinación,0
+P-00860,1,2026-02-12,2026-02-12,EMP-0484,Jefatura / Coordinación,0
+P-00861,2,2026-02-12,2026-03-17,EMP-0473,Alta dirección (C-level / VP),0
+P-00862,2,2026-02-12,2026-03-17,EMP-0026,Jefatura / Coordinación,0
+P-00863,3,2026-02-12,2026-09-29,EMP-1431,Dirección / Gerencia,0
+P-00864,1,2026-02-12,2026-02-12,EMP-1431,Dirección / Gerencia,0
+P-00865,1,2026-02-12,2026-02-12,EMP-0581,Sin dato,0
+P-00866,2,2026-02-12,2026-03-17,EMP-0636,Dirección / Gerencia,0
+P-00867,3,2026-02-12,2026-07-28,EMP-0093,Dirección / Gerencia,0
+P-00868,1,2026-02-12,2026-02-12,EMP-1432,Jefatura / Coordinación,0
+P-00869,1,2026-02-12,2026-02-12,EMP-0026,Profesional / Analista / Consultor,0
+P-00870,1,2026-02-12,2026-02-12,EMP-0026,Profesional / Analista / Consultor,0
+P-00871,1,2026-03-17,2026-03-17,EMP-0681,Otro,0
+P-00872,2,2026-03-17,2026-07-28,EMP-0020,Alta dirección (C-level / VP),0
+P-00873,1,2026-03-17,2026-03-17,EMP-0026,Jefatura / Coordinación,0
+P-00874,1,2026-03-17,2026-03-17,EMP-0029,Jefatura / Coordinación,0
+P-00875,2,2026-03-17,2026-07-16,EMP-0033,Profesional / Analista / Consultor,0
+P-00876,1,2026-03-17,2026-03-17,EMP-0035,Dirección / Gerencia,0
+P-00877,1,2026-03-17,2026-03-17,EMP-0037,Alta dirección (C-level / VP),0
+P-00878,2,2026-03-17,2026-07-23,EMP-0041,Dirección / Gerencia,1
+P-00879,1,2026-03-17,2026-03-17,EMP-0042,Jefatura / Coordinación,1
+P-00880,1,2026-03-17,2026-03-17,EMP-0044,Profesional / Analista / Consultor,0
+P-00881,1,2026-03-17,2026-03-17,EMP-0004,Dirección / Gerencia,0
+P-00882,1,2026-03-17,2026-03-17,EMP-0807,Dirección / Gerencia,0
+P-00883,1,2026-03-17,2026-03-17,EMP-0239,Alta dirección (C-level / VP),0
+P-00884,1,2026-03-17,2026-03-17,EMP-0046,Dirección / Gerencia,0
+P-00885,3,2026-03-17,2026-07-16,EMP-0047,Alta dirección (C-level / VP),0
+P-00886,1,2026-03-17,2026-03-17,EMP-1433,Jefatura / Coordinación,0
+P-00887,2,2026-03-17,2026-07-28,EMP-0050,Alta dirección (C-level / VP),0
+P-00888,1,2026-03-17,2026-03-17,EMP-0054,Profesional / Analista / Consultor,0
+P-00889,1,2026-03-17,2026-03-17,EMP-0061,Profesional / Analista / Consultor,0
+P-00890,1,2026-03-17,2026-03-17,EMP-0051,Dirección / Gerencia,0
+P-00891,1,2026-03-17,2026-03-17,EMP-0064,Alta dirección (C-level / VP),0
+P-00892,1,2026-03-17,2026-03-17,EMP-1434,Profesional / Analista / Consultor,0
+P-00893,1,2026-03-17,2026-03-17,EMP-1435,Dirección / Gerencia,0
+P-00894,1,2026-03-17,2026-03-17,EMP-1423,Profesional / Analista / Consultor,0
+P-00895,1,2026-03-17,2026-03-17,EMP-1436,Alta dirección (C-level / VP),0
+P-00896,1,2026-03-17,2026-03-17,EMP-0082,Jefatura / Coordinación,0
+P-00897,1,2026-03-17,2026-03-17,EMP-0089,Jefatura / Coordinación,0
+P-00898,1,2026-03-17,2026-03-17,EMP-0088,Jefatura / Coordinación,0
+P-00899,1,2026-03-17,2026-03-17,EMP-0096,Dirección / Gerencia,0
+P-00900,1,2026-03-17,2026-03-17,EMP-0167,Profesional / Analista / Consultor,0
+P-00901,1,2026-03-17,2026-03-17,EMP-0104,Dirección / Gerencia,0
+P-00902,2,2026-03-17,2026-05-05,EMP-0107,Jefatura / Coordinación,0
+P-00903,1,2026-03-17,2026-03-17,EMP-0110,Jefatura / Coordinación,0
+P-00904,1,2026-03-17,2026-03-17,EMP-0112,Jefatura / Coordinación,0
+P-00905,1,2026-03-17,2026-03-17,EMP-0113,Dirección / Gerencia,0
+P-00906,1,2026-03-17,2026-03-17,EMP-0114,Dirección / Gerencia,0
+P-00907,1,2026-03-17,2026-03-17,EMP-0115,Dirección / Gerencia,1
+P-00908,1,2026-03-17,2026-03-17,EMP-0122,Alta dirección (C-level / VP),0
+P-00909,1,2026-03-17,2026-03-17,EMP-0130,Jefatura / Coordinación,0
+P-00910,1,2026-03-17,2026-03-17,EMP-0132,Jefatura / Coordinación,0
+P-00911,2,2026-03-17,2026-07-28,EMP-0134,Profesional / Analista / Consultor,0
+P-00912,2,2026-03-17,2026-09-29,EMP-0150,Dirección / Gerencia,0
+P-00913,1,2026-03-17,2026-03-17,EMP-0156,Jefatura / Coordinación,0
+P-00914,1,2026-03-17,2026-03-17,EMP-1437,Alta dirección (C-level / VP),0
+P-00915,1,2026-03-17,2026-03-17,EMP-0152,Alta dirección (C-level / VP),0
+P-00916,2,2026-03-17,2026-04-16,EMP-0411,Jefatura / Coordinación,0
+P-00917,1,2026-03-17,2026-03-17,EMP-0164,Jefatura / Coordinación,0
+P-00918,1,2026-03-17,2026-03-17,EMP-1438,Dirección / Gerencia,0
+P-00919,3,2026-03-17,2026-10-27,EMP-0168,Jefatura / Coordinación,0
+P-00920,2,2026-03-17,2026-05-29,EMP-0175,Jefatura / Coordinación,0
+P-00921,2,2026-03-17,2026-07-28,EMP-0176,Dirección / Gerencia,0
+P-00922,3,2026-03-17,2026-09-23,EMP-0832,Dirección / Gerencia,0
+P-00923,5,2026-03-17,2026-08-27,EMP-0178,Dirección / Gerencia,1
+P-00924,2,2026-03-17,2026-05-22,EMP-0575,Profesional / Analista / Consultor,0
+P-00925,4,2026-03-17,2026-07-28,EMP-0181,Dirección / Gerencia,0
+P-00926,1,2026-03-17,2026-03-17,EMP-0185,Alta dirección (C-level / VP),0
+P-00927,1,2026-03-17,2026-03-17,EMP-0189,Alta dirección (C-level / VP),0
+P-00928,1,2026-03-17,2026-03-17,EMP-0192,Dirección / Gerencia,0
+P-00929,1,2026-03-17,2026-03-17,EMP-0052,Dirección / Gerencia,0
+P-00930,1,2026-03-17,2026-03-17,EMP-0194,Jefatura / Coordinación,0
+P-00931,2,2026-03-17,2026-04-16,EMP-0795,Jefatura / Coordinación,0
+P-00932,3,2026-03-17,2026-09-02,EMP-0197,Dirección / Gerencia,0
+P-00933,1,2026-03-17,2026-03-17,EMP-0202,Dirección / Gerencia,0
+P-00934,1,2026-03-17,2026-03-17,EMP-0204,Jefatura / Coordinación,0
+P-00935,1,2026-03-17,2026-03-17,EMP-0205,Jefatura / Coordinación,0
+P-00936,1,2026-03-17,2026-03-17,EMP-0206,Profesional / Analista / Consultor,1
+P-00937,1,2026-03-17,2026-03-17,EMP-0211,Dirección / Gerencia,0
+P-00938,1,2026-03-17,2026-03-17,EMP-0217,Profesional / Analista / Consultor,1
+P-00939,1,2026-03-17,2026-03-17,EMP-0630,Dirección / Gerencia,0
+P-00940,1,2026-03-17,2026-03-17,EMP-0223,Dirección / Gerencia,0
+P-00941,1,2026-03-17,2026-03-17,EMP-0243,Profesional / Analista / Consultor,0
+P-00942,1,2026-03-17,2026-03-17,EMP-1440,Dirección / Gerencia,0
+P-00943,2,2026-03-17,2026-09-29,EMP-0245,Dirección / Gerencia,0
+P-00944,1,2026-03-17,2026-03-17,EMP-0247,Jefatura / Coordinación,0
+P-00945,2,2026-03-17,2026-09-25,EMP-0131,Dirección / Gerencia,0
+P-00946,1,2026-03-17,2026-03-17,EMP-1441,Jefatura / Coordinación,0
+P-00947,1,2026-03-17,2026-03-17,EMP-1442,Dirección / Gerencia,0
+P-00948,1,2026-03-17,2026-03-17,EMP-0269,Dirección / Gerencia,0
+P-00949,2,2026-03-17,2026-06-24,EMP-0685,Dirección / Gerencia,0
+P-00950,1,2026-03-17,2026-03-17,EMP-0274,Alta dirección (C-level / VP),0
+P-00951,1,2026-03-17,2026-03-17,EMP-0688,Dirección / Gerencia,0
+P-00952,2,2026-03-17,2026-06-12,EMP-0769,Dirección / Gerencia,0
+P-00953,1,2026-03-17,2026-03-17,EMP-0280,Jefatura / Coordinación,0
+P-00954,1,2026-03-17,2026-03-17,EMP-0030,Dirección / Gerencia,0
+P-00955,1,2026-03-17,2026-03-17,EMP-0284,Dirección / Gerencia,0
+P-00956,1,2026-03-17,2026-03-17,EMP-0422,Alta dirección (C-level / VP),0
+P-00957,1,2026-03-17,2026-03-17,EMP-0854,Jefatura / Coordinación,0
+P-00958,1,2026-03-17,2026-03-17,EMP-0609,Jefatura / Coordinación,0
+P-00959,1,2026-03-17,2026-03-17,EMP-0301,Dirección / Gerencia,0
+P-00960,1,2026-03-17,2026-03-17,EMP-0305,Jefatura / Coordinación,0
+P-00961,1,2026-03-17,2026-03-17,EMP-0823,Dirección / Gerencia,0
+P-00962,1,2026-03-17,2026-03-17,EMP-0937,Otro,0
+P-00963,1,2026-03-17,2026-03-17,EMP-0677,Dirección / Gerencia,0
+P-00964,1,2026-03-17,2026-03-17,EMP-0309,Otro,0
+P-00965,1,2026-03-17,2026-03-17,EMP-0019,Jefatura / Coordinación,0
+P-00966,4,2026-03-17,2026-07-28,EMP-0803,Jefatura / Coordinación,1
+P-00967,1,2026-03-17,2026-03-17,EMP-0319,Alta dirección (C-level / VP),0
+P-00968,1,2026-03-17,2026-03-17,EMP-0933,Dirección / Gerencia,0
+P-00969,1,2026-03-17,2026-03-17,EMP-1443,Dirección / Gerencia,0
+P-00970,3,2026-03-17,2026-04-30,EMP-0322,Jefatura / Coordinación,0
+P-00971,2,2026-03-17,2026-09-16,EMP-0760,Jefatura / Coordinación,0
+P-00972,3,2026-03-17,2026-07-28,EMP-0625,Alta dirección (C-level / VP),0
+P-00973,1,2026-03-17,2026-03-17,EMP-0816,Jefatura / Coordinación,0
+P-00974,2,2026-03-17,2026-04-16,EMP-0331,Jefatura / Coordinación,0
+P-00975,1,2026-03-17,2026-03-17,EMP-0332,Otro,0
+P-00976,4,2026-03-17,2026-10-27,EMP-0768,Profesional / Analista / Consultor,2
+P-00977,1,2026-03-17,2026-03-17,EMP-0338,Dirección / Gerencia,0
+P-00978,1,2026-03-17,2026-03-17,EMP-0683,Dirección / Gerencia,0
+P-00979,2,2026-03-17,2026-07-28,EMP-0155,Dirección / Gerencia,0
+P-00980,2,2026-03-17,2026-07-23,EMP-1444,Dirección / Gerencia,0
+P-00981,1,2026-03-17,2026-03-17,EMP-0352,Jefatura / Coordinación,0
+P-00982,2,2026-03-17,2026-05-21,EMP-0360,Profesional / Analista / Consultor,0
+P-00983,2,2026-03-17,2026-07-28,EMP-0369,Dirección / Gerencia,1
+P-00984,2,2026-03-17,2026-07-28,EMP-0372,Dirección / Gerencia,0
+P-00985,1,2026-03-17,2026-03-17,EMP-1445,Jefatura / Coordinación,0
+P-00986,1,2026-03-17,2026-03-17,EMP-0379,Otro,0
+P-00987,1,2026-03-17,2026-03-17,EMP-0380,Dirección / Gerencia,0
+P-00988,2,2026-03-17,2026-05-22,EMP-0382,Jefatura / Coordinación,0
+P-00989,1,2026-03-17,2026-03-17,EMP-0843,Dirección / Gerencia,0
+P-00990,3,2026-03-17,2026-07-28,EMP-0392,Jefatura / Coordinación,0
+P-00991,1,2026-03-17,2026-03-17,EMP-0396,Jefatura / Coordinación,0
+P-00992,1,2026-03-17,2026-03-17,EMP-0397,Dirección / Gerencia,0
+P-00993,6,2026-03-17,2026-10-27,EMP-0400,Alta dirección (C-level / VP),3
+P-00994,1,2026-03-17,2026-03-17,EMP-0402,Profesional / Analista / Consultor,0
+P-00995,1,2026-03-17,2026-03-17,EMP-0912,Dirección / Gerencia,0
+P-00996,2,2026-03-17,2026-09-29,EMP-0407,Dirección / Gerencia,1
+P-00997,1,2026-03-17,2026-03-17,EMP-0794,Dirección / Gerencia,0
+P-00998,1,2026-03-17,2026-03-17,EMP-0414,Dirección / Gerencia,0
+P-00999,1,2026-03-17,2026-03-17,EMP-0415,Jefatura / Coordinación,0
+P-01000,1,2026-03-17,2026-03-17,EMP-0009,Dirección / Gerencia,0
+P-01001,1,2026-03-17,2026-03-17,EMP-0632,Dirección / Gerencia,0
+P-01002,1,2026-03-17,2026-03-17,EMP-0439,Jefatura / Coordinación,0
+P-01003,1,2026-03-17,2026-03-17,EMP-0440,Dirección / Gerencia,0
+P-01004,3,2026-03-17,2026-08-27,EMP-0443,Dirección / Gerencia,0
+P-01005,4,2026-03-17,2026-08-19,EMP-0453,Jefatura / Coordinación,0
+P-01006,2,2026-03-17,2026-07-28,EMP-0773,Profesional / Analista / Consultor,0
+P-01007,1,2026-03-17,2026-03-17,EMP-0458,Jefatura / Coordinación,0
+P-01008,3,2026-03-17,2026-08-27,EMP-0459,Alta dirección (C-level / VP),0
+P-01009,1,2026-03-17,2026-03-17,EMP-0461,Dirección / Gerencia,0
+P-01010,1,2026-03-17,2026-03-17,EMP-1446,Jefatura / Coordinación,0
+P-01011,1,2026-03-17,2026-03-17,EMP-0464,Jefatura / Coordinación,0
+P-01012,2,2026-03-17,2026-05-05,EMP-0465,Alta dirección (C-level / VP),0
+P-01013,1,2026-03-17,2026-03-17,EMP-0483,Otro,0
+P-01014,2,2026-03-17,2026-05-05,EMP-0484,Dirección / Gerencia,0
+P-01015,2,2026-03-17,2026-10-27,EMP-0489,Jefatura / Coordinación,0
+P-01016,1,2026-03-17,2026-03-17,EMP-0501,Otro,0
+P-01017,1,2026-03-17,2026-03-17,EMP-0502,Alta dirección (C-level / VP),0
+P-01018,2,2026-03-17,2026-04-16,EMP-0828,Dirección / Gerencia,0
+P-01019,1,2026-03-17,2026-03-17,EMP-0738,Profesional / Analista / Consultor,0
+P-01020,1,2026-03-17,2026-03-17,EMP-0510,Jefatura / Coordinación,0
+P-01021,2,2026-03-17,2026-07-28,EMP-0659,Alta dirección (C-level / VP),0
+P-01022,1,2026-03-17,2026-03-17,EMP-0525,Profesional / Analista / Consultor,0
+P-01023,1,2026-03-17,2026-03-17,EMP-1447,Alta dirección (C-level / VP),0
+P-01024,4,2026-03-17,2026-07-28,EMP-1023,Profesional / Analista / Consultor,0
+P-01025,1,2026-03-17,2026-03-17,EMP-0537,Dirección / Gerencia,0
+P-01026,1,2026-03-17,2026-03-17,EMP-0543,Jefatura / Coordinación,0
+P-01027,1,2026-03-17,2026-03-17,EMP-0545,Profesional / Analista / Consultor,0
+P-01028,1,2026-03-17,2026-03-17,EMP-1448,Jefatura / Coordinación,0
+P-01029,2,2026-03-17,2026-09-29,EMP-0547,Alta dirección (C-level / VP),0
+P-01030,3,2026-03-17,2026-09-16,EMP-0551,Alta dirección (C-level / VP),1
+P-01031,2,2026-03-17,2026-07-28,EMP-0554,Alta dirección (C-level / VP),0
+P-01032,2,2026-03-17,2026-08-19,EMP-0557,Dirección / Gerencia,1
+P-01033,1,2026-03-17,2026-03-17,EMP-0561,Jefatura / Coordinación,0
+P-01034,1,2026-03-17,2026-03-17,EMP-0764,Dirección / Gerencia,0
+P-01035,1,2026-03-17,2026-03-17,EMP-0564,Dirección / Gerencia,0
+P-01036,2,2026-03-17,2026-09-25,EMP-0559,Profesional / Analista / Consultor,1
+P-01037,3,2026-03-17,2026-05-22,EMP-0566,Otro,0
+P-01038,1,2026-03-17,2026-03-17,EMP-0567,Dirección / Gerencia,0
+P-01039,3,2026-03-17,2026-07-28,EMP-0825,Alta dirección (C-level / VP),0
+P-01040,4,2026-03-17,2026-09-02,EMP-0579,Dirección / Gerencia,0
+P-01041,1,2026-03-17,2026-03-17,EMP-0582,Dirección / Gerencia,0
+P-01042,1,2026-03-17,2026-03-17,EMP-1450,Otro,0
+P-01043,1,2026-03-17,2026-03-17,EMP-0676,Dirección / Gerencia,0
+P-01044,1,2026-03-17,2026-03-17,EMP-0205,Jefatura / Coordinación,0
+P-01045,1,2026-03-17,2026-03-17,EMP-1451,Dirección / Gerencia,0
+P-01046,1,2026-03-17,2026-03-17,EMP-0321,Jefatura / Coordinación,0
+P-01047,1,2026-03-17,2026-03-17,EMP-1452,Jefatura / Coordinación,0
+P-01048,1,2026-03-17,2026-03-17,EMP-1453,Dirección / Gerencia,0
+P-01049,1,2026-03-17,2026-03-17,EMP-0623,Jefatura / Coordinación,0
+P-01050,1,2026-03-17,2026-03-17,EMP-0849,Otro,0
+P-01051,1,2026-03-17,2026-03-17,EMP-1454,Jefatura / Coordinación,0
+P-01052,1,2026-03-17,2026-03-17,EMP-1455,Dirección / Gerencia,0
+P-01053,1,2026-03-17,2026-03-17,EMP-0848,Jefatura / Coordinación,0
+P-01054,1,2026-03-17,2026-03-17,EMP-0681,Otro,0
+P-01055,1,2026-03-17,2026-03-17,EMP-0026,Jefatura / Coordinación,0
+P-01056,2,2026-03-17,2026-06-10,EMP-0026,Jefatura / Coordinación,0
+P-01057,1,2026-03-17,2026-03-17,EMP-0026,Jefatura / Coordinación,0
+P-01058,1,2026-03-17,2026-03-17,EMP-1302,Alta dirección (C-level / VP),0
+P-01059,1,2026-03-17,2026-03-17,EMP-1302,Alta dirección (C-level / VP),0
+P-01060,1,2026-03-17,2026-03-17,EMP-0035,Dirección / Gerencia,0
+P-01061,1,2026-03-17,2026-03-17,EMP-0037,Jefatura / Coordinación,0
+P-01062,1,2026-03-17,2026-03-17,EMP-0037,Jefatura / Coordinación,0
+P-01063,1,2026-03-17,2026-03-17,EMP-0037,Jefatura / Coordinación,0
+P-01064,1,2026-03-17,2026-03-17,EMP-0041,Profesional / Analista / Consultor,0
+P-01065,1,2026-03-17,2026-03-17,EMP-0042,Jefatura / Coordinación,0
+P-01066,1,2026-03-17,2026-03-17,EMP-0044,Profesional / Analista / Consultor,0
+P-01067,1,2026-03-17,2026-03-17,EMP-0044,Dirección / Gerencia,0
+P-01068,1,2026-03-17,2026-03-17,EMP-0004,Profesional / Analista / Consultor,0
+P-01069,1,2026-03-17,2026-03-17,EMP-0807,Dirección / Gerencia,0
+P-01070,1,2026-03-17,2026-03-17,EMP-0239,Dirección / Gerencia,0
+P-01071,1,2026-03-17,2026-03-17,EMP-0239,Dirección / Gerencia,0
+P-01072,1,2026-03-17,2026-03-17,EMP-0487,Jefatura / Coordinación,0
+P-01073,2,2026-03-17,2026-05-22,EMP-0487,Alta dirección (C-level / VP),0
+P-01074,1,2026-03-17,2026-03-17,EMP-0054,Jefatura / Coordinación,0
+P-01075,1,2026-03-17,2026-03-17,EMP-0054,Jefatura / Coordinación,0
+P-01076,1,2026-03-17,2026-03-17,EMP-0061,Otro,0
+P-01077,1,2026-03-17,2026-03-17,EMP-0061,Dirección / Gerencia,0
+P-01078,1,2026-03-17,2026-03-17,EMP-0061,Profesional / Analista / Consultor,0
+P-01079,1,2026-03-17,2026-03-17,EMP-0064,Profesional / Analista / Consultor,0
+P-01080,1,2026-03-17,2026-03-17,EMP-0064,Profesional / Analista / Consultor,0
+P-01081,1,2026-03-17,2026-03-17,EMP-1434,Dirección / Gerencia,0
+P-01082,1,2026-03-17,2026-03-17,EMP-1434,Alta dirección (C-level / VP),0
+P-01083,1,2026-03-17,2026-03-17,EMP-1435,Jefatura / Coordinación,0
+P-01084,1,2026-03-17,2026-03-17,EMP-1423,Profesional / Analista / Consultor,0
+P-01085,1,2026-03-17,2026-03-17,EMP-1423,Otro,0
+P-01086,1,2026-03-17,2026-03-17,EMP-1423,Alta dirección (C-level / VP),0
+P-01087,2,2026-03-17,2026-06-12,EMP-0072,Profesional / Analista / Consultor,0
+P-01088,2,2026-03-17,2026-06-12,EMP-0072,Profesional / Analista / Consultor,0
+P-01089,1,2026-03-17,2026-03-17,EMP-0157,Otro,0
+P-01090,1,2026-03-17,2026-03-17,EMP-0157,Otro,0
+P-01091,1,2026-03-17,2026-03-17,EMP-0157,Otro,0
+P-01092,1,2026-03-17,2026-03-17,EMP-0157,Otro,0
+P-01093,1,2026-03-17,2026-03-17,EMP-0157,Otro,0
+P-01094,1,2026-03-17,2026-03-17,EMP-0157,Jefatura / Coordinación,0
+P-01095,1,2026-03-17,2026-03-17,EMP-0157,Jefatura / Coordinación,0
+P-01096,1,2026-03-17,2026-03-17,EMP-1456,Profesional / Analista / Consultor,0
+P-01097,1,2026-03-17,2026-03-17,EMP-0082,Jefatura / Coordinación,0
+P-01098,1,2026-03-17,2026-03-17,EMP-0082,Profesional / Analista / Consultor,0
+P-01099,1,2026-03-17,2026-03-17,EMP-0089,Profesional / Analista / Consultor,0
+P-01100,1,2026-03-17,2026-03-17,EMP-0089,Jefatura / Coordinación,0
+P-01101,1,2026-03-17,2026-03-17,EMP-0089,Jefatura / Coordinación,0
+P-01102,1,2026-03-17,2026-03-17,EMP-0088,Profesional / Analista / Consultor,0
+P-01103,1,2026-03-17,2026-03-17,EMP-0088,Profesional / Analista / Consultor,0
+P-01104,1,2026-03-17,2026-03-17,EMP-0088,Jefatura / Coordinación,0
+P-01105,1,2026-03-17,2026-03-17,EMP-0090,Profesional / Analista / Consultor,0
+P-01106,1,2026-03-17,2026-03-17,EMP-0090,Profesional / Analista / Consultor,0
+P-01107,1,2026-03-17,2026-03-17,EMP-0090,Jefatura / Coordinación,0
+P-01108,1,2026-03-17,2026-03-17,EMP-0090,Profesional / Analista / Consultor,0
+P-01109,1,2026-03-17,2026-03-17,EMP-0090,Profesional / Analista / Consultor,0
+P-01110,1,2026-03-17,2026-03-17,EMP-0090,Alta dirección (C-level / VP),0
+P-01111,2,2026-03-17,2026-10-27,EMP-0090,Otro,1
+P-01112,1,2026-03-17,2026-03-17,EMP-0090,Jefatura / Coordinación,0
+P-01113,1,2026-03-17,2026-03-17,EMP-0090,Jefatura / Coordinación,0
+P-01114,1,2026-03-17,2026-03-17,EMP-0091,Dirección / Gerencia,0
+P-01115,1,2026-03-17,2026-03-17,EMP-0091,Profesional / Analista / Consultor,0
+P-01116,1,2026-03-17,2026-03-17,EMP-0091,Dirección / Gerencia,0
+P-01117,1,2026-03-17,2026-03-17,EMP-0091,Dirección / Gerencia,0
+P-01118,3,2026-03-17,2026-09-23,EMP-0091,Profesional / Analista / Consultor,0
+P-01119,1,2026-03-17,2026-03-17,EMP-0091,Dirección / Gerencia,0
+P-01120,1,2026-03-17,2026-03-17,EMP-0091,Dirección / Gerencia,0
+P-01121,1,2026-03-17,2026-03-17,EMP-0091,Jefatura / Coordinación,0
+P-01122,2,2026-03-17,2026-07-28,EMP-0091,Jefatura / Coordinación,0
+P-01123,1,2026-03-17,2026-03-17,EMP-0093,Jefatura / Coordinación,1
+P-01124,1,2026-03-17,2026-03-17,EMP-1457,Alta dirección (C-level / VP),1
+P-01125,1,2026-03-17,2026-03-17,EMP-1458,Dirección / Gerencia,0
+P-01126,1,2026-03-17,2026-03-17,EMP-0110,Dirección / Gerencia,0
+P-01127,1,2026-03-17,2026-03-17,EMP-0113,Profesional / Analista / Consultor,0
+P-01128,1,2026-03-17,2026-03-17,EMP-0113,Profesional / Analista / Consultor,0
+P-01129,1,2026-03-17,2026-03-17,EMP-0678,Jefatura / Coordinación,0
+P-01130,1,2026-03-17,2026-03-17,EMP-0122,Alta dirección (C-level / VP),0
+P-01131,1,2026-03-17,2026-03-17,EMP-0122,Jefatura / Coordinación,0
+P-01132,1,2026-03-17,2026-03-17,EMP-0122,Profesional / Analista / Consultor,0
+P-01133,1,2026-03-17,2026-03-17,EMP-0122,Dirección / Gerencia,0
+P-01134,1,2026-03-17,2026-03-17,EMP-0122,Dirección / Gerencia,0
+P-01135,1,2026-03-17,2026-03-17,EMP-0130,Dirección / Gerencia,0
+P-01136,1,2026-03-17,2026-03-17,EMP-0130,Profesional / Analista / Consultor,0
+P-01137,2,2026-03-17,2026-07-28,EMP-0134,Profesional / Analista / Consultor,0
+P-01138,2,2026-03-17,2026-07-28,EMP-0134,Profesional / Analista / Consultor,0
+P-01139,1,2026-03-17,2026-03-17,EMP-1459,Jefatura / Coordinación,0
+P-01140,1,2026-03-17,2026-03-17,EMP-1459,Dirección / Gerencia,0
+P-01141,2,2026-03-17,2026-07-28,EMP-0505,Dirección / Gerencia,0
+P-01142,1,2026-03-17,2026-03-17,EMP-0156,Jefatura / Coordinación,0
+P-01143,2,2026-03-17,2026-06-10,EMP-0156,Jefatura / Coordinación,0
+P-01144,1,2026-03-17,2026-03-17,EMP-0042,Dirección / Gerencia,0
+P-01145,2,2026-03-17,2026-07-28,EMP-0130,Jefatura / Coordinación,0
+P-01146,1,2026-03-17,2026-03-17,EMP-1460,Dirección / Gerencia,0
+P-01147,1,2026-03-17,2026-03-17,EMP-0152,Estudiante / Practicante,0
+P-01148,1,2026-03-17,2026-03-17,EMP-0152,Profesional / Analista / Consultor,0
+P-01149,1,2026-03-17,2026-03-17,EMP-0152,Otro,0
+P-01150,4,2026-03-17,2026-07-28,EMP-0162,Jefatura / Coordinación,0
+P-01151,1,2026-03-17,2026-03-17,EMP-0162,Jefatura / Coordinación,0
+P-01152,2,2026-03-17,2026-07-28,EMP-0164,Dirección / Gerencia,0
+P-01153,1,2026-03-17,2026-03-17,EMP-1461,Jefatura / Coordinación,0
+P-01154,1,2026-03-17,2026-03-17,EMP-1461,Profesional / Analista / Consultor,0
+P-01155,1,2026-03-17,2026-03-17,EMP-1462,Profesional / Analista / Consultor,0
+P-01156,1,2026-03-17,2026-03-17,EMP-1462,Jefatura / Coordinación,0
+P-01157,1,2026-03-17,2026-03-17,EMP-1462,Profesional / Analista / Consultor,0
+P-01158,2,2026-03-17,2026-07-28,EMP-0168,Jefatura / Coordinación,0
+P-01159,1,2026-03-17,2026-03-17,EMP-0175,Jefatura / Coordinación,0
+P-01160,1,2026-03-17,2026-03-17,EMP-0175,Jefatura / Coordinación,0
+P-01161,1,2026-03-17,2026-03-17,EMP-0176,Jefatura / Coordinación,0
+P-01162,1,2026-03-17,2026-03-17,EMP-1439,Dirección / Gerencia,0
+P-01163,2,2026-03-17,2026-07-28,EMP-1439,Dirección / Gerencia,0
+P-01164,2,2026-03-17,2026-08-27,EMP-0178,Jefatura / Coordinación,0
+P-01165,2,2026-03-17,2026-04-28,EMP-0178,Dirección / Gerencia,0
+P-01166,2,2026-03-17,2026-07-28,EMP-0181,Jefatura / Coordinación,0
+P-01167,1,2026-03-17,2026-03-17,EMP-0185,Otro,0
+P-01168,1,2026-03-17,2026-03-17,EMP-0052,Jefatura / Coordinación,0
+P-01169,1,2026-03-17,2026-03-17,EMP-0052,Jefatura / Coordinación,0
+P-01170,2,2026-03-17,2026-07-16,EMP-0194,Jefatura / Coordinación,0
+P-01171,1,2026-03-17,2026-03-17,EMP-0194,Jefatura / Coordinación,1
+P-01172,1,2026-03-17,2026-03-17,EMP-0194,Jefatura / Coordinación,0
+P-01173,1,2026-03-17,2026-03-17,EMP-0194,Jefatura / Coordinación,0
+P-01174,1,2026-03-17,2026-03-17,EMP-0197,Profesional / Analista / Consultor,0
+P-01175,1,2026-03-17,2026-03-17,EMP-0202,Jefatura / Coordinación,0
+P-01176,2,2026-03-17,2026-05-21,EMP-0204,Jefatura / Coordinación,1
+P-01177,1,2026-03-17,2026-03-17,EMP-0205,Profesional / Analista / Consultor,0
+P-01178,1,2026-03-17,2026-03-17,EMP-0824,Jefatura / Coordinación,0
+P-01179,1,2026-03-17,2026-03-17,EMP-1463,Alta dirección (C-level / VP),0
+P-01180,1,2026-03-17,2026-03-17,EMP-0217,Profesional / Analista / Consultor,2
+P-01181,1,2026-03-17,2026-03-17,EMP-0223,Dirección / Gerencia,0
+P-01182,2,2026-03-17,2026-07-23,EMP-1464,Dirección / Gerencia,0
+P-01183,1,2026-03-17,2026-03-17,EMP-0233,Profesional / Analista / Consultor,0
+P-01184,1,2026-03-17,2026-03-17,EMP-0233,Dirección / Gerencia,0
+P-01185,2,2026-03-17,2026-07-28,EMP-0233,Dirección / Gerencia,0
+P-01186,1,2026-03-17,2026-03-17,EMP-1465,Jefatura / Coordinación,0
+P-01187,1,2026-03-17,2026-03-17,EMP-1466,Dirección / Gerencia,0
+P-01188,1,2026-03-17,2026-03-17,EMP-0850,Jefatura / Coordinación,0
+P-01189,1,2026-03-17,2026-03-17,EMP-0850,Profesional / Analista / Consultor,0
+P-01190,1,2026-03-17,2026-03-17,EMP-0850,Profesional / Analista / Consultor,0
+P-01191,1,2026-03-17,2026-03-17,EMP-0243,Dirección / Gerencia,0
+P-01192,1,2026-03-17,2026-03-17,EMP-0243,Profesional / Analista / Consultor,0
+P-01193,1,2026-03-17,2026-03-17,EMP-1440,Dirección / Gerencia,0
+P-01194,1,2026-03-17,2026-03-17,EMP-1440,Profesional / Analista / Consultor,0
+P-01195,2,2026-03-17,2026-07-28,EMP-0247,Dirección / Gerencia,0
+P-01196,1,2026-03-17,2026-03-17,EMP-0247,Jefatura / Coordinación,0
+P-01197,2,2026-03-17,2026-07-28,EMP-0259,Dirección / Gerencia,0
+P-01198,1,2026-03-17,2026-03-17,EMP-1467,Profesional / Analista / Consultor,0
+P-01199,1,2026-03-17,2026-03-17,EMP-1467,Dirección / Gerencia,0
+P-01200,1,2026-03-17,2026-03-17,EMP-0269,Profesional / Analista / Consultor,0
+P-01201,1,2026-03-17,2026-03-17,EMP-0269,Dirección / Gerencia,0
+P-01202,1,2026-03-17,2026-03-17,EMP-1468,Alta dirección (C-level / VP),0
+P-01203,1,2026-03-17,2026-03-17,EMP-1468,Jefatura / Coordinación,0
+P-01204,1,2026-03-17,2026-03-17,EMP-0688,Profesional / Analista / Consultor,0
+P-01205,1,2026-03-17,2026-03-17,EMP-0688,Profesional / Analista / Consultor,1
+P-01206,1,2026-03-17,2026-03-17,EMP-0688,Profesional / Analista / Consultor,0
+P-01207,1,2026-03-17,2026-03-17,EMP-0688,Jefatura / Coordinación,0
+P-01208,1,2026-03-17,2026-03-17,EMP-1469,Jefatura / Coordinación,0
+P-01209,1,2026-03-17,2026-03-17,EMP-0769,Alta dirección (C-level / VP),0
+P-01210,1,2026-03-17,2026-03-17,EMP-0928,Jefatura / Coordinación,0
+P-01211,1,2026-03-17,2026-03-17,EMP-0928,Profesional / Analista / Consultor,0
+P-01212,1,2026-03-17,2026-03-17,EMP-0422,Jefatura / Coordinación,0
+P-01213,4,2026-03-17,2026-06-10,EMP-0609,Jefatura / Coordinación,0
+P-01214,1,2026-03-17,2026-03-17,EMP-0930,Profesional / Analista / Consultor,0
+P-01215,1,2026-03-17,2026-03-17,EMP-0613,Otro,0
+P-01216,1,2026-03-17,2026-03-17,EMP-0613,Otro,0
+P-01217,1,2026-03-17,2026-03-17,EMP-0677,Dirección / Gerencia,0
+P-01218,1,2026-03-17,2026-03-17,EMP-0677,Dirección / Gerencia,0
+P-01219,1,2026-03-17,2026-03-17,EMP-0677,Dirección / Gerencia,0
+P-01220,1,2026-03-17,2026-03-17,EMP-0677,Dirección / Gerencia,0
+P-01221,1,2026-03-17,2026-03-17,EMP-0803,Alta dirección (C-level / VP),0
+P-01222,1,2026-03-17,2026-03-17,EMP-0803,Dirección / Gerencia,0
+P-01223,1,2026-03-17,2026-03-17,EMP-0319,Profesional / Analista / Consultor,0
+P-01224,1,2026-03-17,2026-03-17,EMP-0319,Dirección / Gerencia,0
+P-01225,1,2026-03-17,2026-03-17,EMP-0319,Alta dirección (C-level / VP),0
+P-01226,1,2026-03-17,2026-03-17,EMP-0319,Profesional / Analista / Consultor,0
+P-01227,1,2026-03-17,2026-03-17,EMP-0797,Jefatura / Coordinación,0
+P-01228,1,2026-03-17,2026-03-17,EMP-0322,Profesional / Analista / Consultor,0
+P-01229,2,2026-03-17,2026-07-16,EMP-0816,Dirección / Gerencia,0
+P-01230,1,2026-03-17,2026-03-17,EMP-0816,Jefatura / Coordinación,0
+P-01231,1,2026-03-17,2026-03-17,EMP-0816,Jefatura / Coordinación,0
+P-01232,1,2026-03-17,2026-03-17,EMP-0816,Jefatura / Coordinación,0
+P-01233,1,2026-03-17,2026-03-17,EMP-0816,Profesional / Analista / Consultor,0
+P-01234,1,2026-03-17,2026-03-17,EMP-0331,Dirección / Gerencia,0
+P-01235,1,2026-03-17,2026-03-17,EMP-0332,Alta dirección (C-level / VP),0
+P-01236,1,2026-03-17,2026-03-17,EMP-0332,Dirección / Gerencia,0
+P-01237,1,2026-03-17,2026-03-17,EMP-0332,Otro,0
+P-01238,4,2026-03-17,2026-08-27,EMP-0338,Dirección / Gerencia,0
+P-01239,1,2026-03-17,2026-03-17,EMP-0683,Dirección / Gerencia,0
+P-01240,2,2026-03-17,2026-03-25,EMP-0155,Otro,0
+P-01241,2,2026-03-17,2026-08-27,EMP-0155,Otro,0
+P-01242,2,2026-03-17,2026-07-28,EMP-1471,Dirección / Gerencia,0
+P-01243,1,2026-03-17,2026-03-17,EMP-1472,Alta dirección (C-level / VP),0
+P-01244,1,2026-03-17,2026-03-17,EMP-0244,Profesional / Analista / Consultor,0
+P-01245,1,2026-03-17,2026-03-17,EMP-0289,Jefatura / Coordinación,0
+P-01246,2,2026-03-17,2026-09-29,EMP-0289,Dirección / Gerencia,0
+P-01247,1,2026-03-17,2026-03-17,EMP-0289,Profesional / Analista / Consultor,0
+P-01248,4,2026-03-17,2026-09-23,EMP-1473,Jefatura / Coordinación,1
+P-01249,1,2026-03-17,2026-03-17,EMP-1473,Jefatura / Coordinación,0
+P-01250,1,2026-03-17,2026-03-17,EMP-0380,Otro,0
+P-01251,1,2026-03-17,2026-03-17,EMP-0843,Dirección / Gerencia,0
+P-01252,1,2026-03-17,2026-03-17,EMP-0843,Profesional / Analista / Consultor,0
+P-01253,1,2026-03-17,2026-03-17,EMP-0392,Dirección / Gerencia,0
+P-01254,1,2026-03-17,2026-03-17,EMP-0392,Dirección / Gerencia,0
+P-01255,1,2026-03-17,2026-03-17,EMP-0397,Jefatura / Coordinación,0
+P-01256,1,2026-03-17,2026-03-17,EMP-1474,Alta dirección (C-level / VP),0
+P-01257,1,2026-03-17,2026-03-17,EMP-1474,Profesional / Analista / Consultor,0
+P-01258,1,2026-03-17,2026-03-17,EMP-1475,Dirección / Gerencia,0
+P-01259,1,2026-03-17,2026-03-17,EMP-0847,Jefatura / Coordinación,0
+P-01260,1,2026-03-17,2026-03-17,EMP-0632,Profesional / Analista / Consultor,0
+P-01261,1,2026-03-17,2026-03-17,EMP-0632,Otro,0
+P-01262,1,2026-03-17,2026-03-17,EMP-0632,Sin dato,0
+P-01263,1,2026-03-17,2026-03-17,EMP-0439,Profesional / Analista / Consultor,0
+P-01264,1,2026-03-17,2026-03-17,EMP-0439,Profesional / Analista / Consultor,0
+P-01265,1,2026-03-17,2026-03-17,EMP-0440,Dirección / Gerencia,0
+P-01266,1,2026-03-17,2026-03-17,EMP-0863,Profesional / Analista / Consultor,0
+P-01267,1,2026-03-17,2026-03-17,EMP-0863,Otro,0
+P-01268,2,2026-03-17,2026-07-28,EMP-0244,Jefatura / Coordinación,0
+P-01269,1,2026-03-17,2026-03-17,EMP-1476,Dirección / Gerencia,0
+P-01270,1,2026-03-17,2026-03-17,EMP-0458,Dirección / Gerencia,0
+P-01271,1,2026-03-17,2026-03-17,EMP-0458,Dirección / Gerencia,0
+P-01272,1,2026-03-17,2026-03-17,EMP-0458,Dirección / Gerencia,0
+P-01273,1,2026-03-17,2026-03-17,EMP-0458,Jefatura / Coordinación,0
+P-01274,1,2026-03-17,2026-03-17,EMP-0383,Estudiante / Practicante,0
+P-01275,1,2026-03-17,2026-03-17,EMP-0460,Dirección / Gerencia,0
+P-01276,1,2026-03-17,2026-03-17,EMP-0461,Dirección / Gerencia,0
+P-01277,1,2026-03-17,2026-03-17,EMP-0461,Dirección / Gerencia,0
+P-01278,1,2026-03-17,2026-03-17,EMP-0461,Dirección / Gerencia,0
+P-01279,1,2026-03-17,2026-03-17,EMP-1446,Dirección / Gerencia,0
+P-01280,1,2026-03-17,2026-03-17,EMP-1477,Profesional / Analista / Consultor,0
+P-01281,2,2026-03-17,2026-05-05,EMP-0465,Alta dirección (C-level / VP),0
+P-01282,1,2026-03-17,2026-03-17,EMP-1478,Jefatura / Coordinación,0
+P-01283,1,2026-03-17,2026-03-17,EMP-0483,Profesional / Analista / Consultor,0
+P-01284,1,2026-03-17,2026-03-17,EMP-0483,Otro,0
+P-01285,1,2026-03-17,2026-03-17,EMP-0483,Profesional / Analista / Consultor,0
+P-01286,1,2026-03-17,2026-03-17,EMP-0483,Profesional / Analista / Consultor,0
+P-01287,1,2026-03-17,2026-03-17,EMP-0483,Profesional / Analista / Consultor,0
+P-01288,1,2026-03-17,2026-03-17,EMP-0483,Profesional / Analista / Consultor,0
+P-01289,1,2026-03-17,2026-03-17,EMP-1479,Alta dirección (C-level / VP),0
+P-01290,2,2026-03-17,2026-04-16,EMP-0484,Otro,3
+P-01291,1,2026-03-17,2026-03-17,EMP-0489,Jefatura / Coordinación,0
+P-01292,1,2026-03-17,2026-03-17,EMP-0489,Profesional / Analista / Consultor,0
+P-01293,1,2026-03-17,2026-03-17,EMP-0489,Jefatura / Coordinación,0
+P-01294,1,2026-03-17,2026-03-17,EMP-0489,Jefatura / Coordinación,0
+P-01295,4,2026-03-17,2026-07-28,EMP-0489,Jefatura / Coordinación,0
+P-01296,1,2026-03-17,2026-03-17,EMP-0489,Profesional / Analista / Consultor,0
+P-01297,2,2026-03-17,2026-07-28,EMP-0489,Alta dirección (C-level / VP),0
+P-01298,2,2026-03-17,2026-04-16,EMP-0828,Jefatura / Coordinación,0
+P-01299,1,2026-03-17,2026-03-17,EMP-0738,Profesional / Analista / Consultor,0
+P-01300,1,2026-03-17,2026-03-17,EMP-0510,Dirección / Gerencia,0
+P-01301,1,2026-03-17,2026-03-17,EMP-0510,Dirección / Gerencia,0
+P-01302,1,2026-03-17,2026-03-17,EMP-0996,Jefatura / Coordinación,0
+P-01303,1,2026-03-17,2026-03-17,EMP-0851,Dirección / Gerencia,0
+P-01304,1,2026-03-17,2026-03-17,EMP-1480,Jefatura / Coordinación,0
+P-01305,1,2026-03-17,2026-03-17,EMP-1480,Jefatura / Coordinación,0
+P-01306,1,2026-03-17,2026-03-17,EMP-0525,Jefatura / Coordinación,0
+P-01307,1,2026-03-17,2026-03-17,EMP-0525,Jefatura / Coordinación,0
+P-01308,1,2026-03-17,2026-03-17,EMP-0525,Jefatura / Coordinación,0
+P-01309,1,2026-03-17,2026-03-17,EMP-0525,Jefatura / Coordinación,0
+P-01310,1,2026-03-17,2026-03-17,EMP-0525,Jefatura / Coordinación,0
+P-01311,1,2026-03-17,2026-03-17,EMP-0525,Jefatura / Coordinación,0
+P-01312,1,2026-03-17,2026-03-17,EMP-0525,Jefatura / Coordinación,0
+P-01313,2,2026-03-17,2026-07-28,EMP-0525,Jefatura / Coordinación,0
+P-01314,1,2026-03-17,2026-03-17,EMP-0525,Profesional / Analista / Consultor,0
+P-01315,1,2026-03-17,2026-03-17,EMP-0537,Jefatura / Coordinación,0
+P-01316,1,2026-03-17,2026-03-17,EMP-0543,Profesional / Analista / Consultor,0
+P-01317,1,2026-03-17,2026-03-17,EMP-0543,Profesional / Analista / Consultor,0
+P-01318,1,2026-03-17,2026-03-17,EMP-1481,Jefatura / Coordinación,0
+P-01319,1,2026-03-17,2026-03-17,EMP-0554,Dirección / Gerencia,0
+P-01320,1,2026-03-17,2026-03-17,EMP-0554,Alta dirección (C-level / VP),0
+P-01321,1,2026-03-17,2026-03-17,EMP-1482,Dirección / Gerencia,0
+P-01322,1,2026-03-17,2026-03-17,EMP-0561,Profesional / Analista / Consultor,0
+P-01323,1,2026-03-17,2026-03-17,EMP-0205,Jefatura / Coordinación,0
+P-01324,2,2026-03-17,2026-09-25,EMP-0559,Profesional / Analista / Consultor,1
+P-01325,1,2026-03-17,2026-03-17,EMP-0566,Profesional / Analista / Consultor,0
+P-01326,1,2026-03-17,2026-03-17,EMP-1483,Dirección / Gerencia,0
+P-01327,1,2026-03-17,2026-03-17,EMP-1483,Otro,0
+P-01328,1,2026-03-17,2026-03-17,EMP-0582,Dirección / Gerencia,0
+P-01329,2,2026-03-17,2026-03-25,EMP-0587,Dirección / Gerencia,0
+P-01330,1,2026-03-17,2026-03-17,EMP-0676,Jefatura / Coordinación,0
+P-01331,3,2026-03-25,2026-08-19,EMP-0005,Dirección / Gerencia,1
+P-01332,1,2026-03-25,2026-03-25,EMP-0530,Dirección / Gerencia,0
+P-01333,1,2026-03-25,2026-03-25,EMP-0026,Jefatura / Coordinación,0
+P-01334,1,2026-03-25,2026-03-25,EMP-0260,Profesional / Analista / Consultor,0
+P-01335,1,2026-03-25,2026-03-25,EMP-0089,Jefatura / Coordinación,0
+P-01336,3,2026-03-25,2026-06-12,EMP-0097,Dirección / Gerencia,1
+P-01337,1,2026-03-25,2026-03-25,EMP-0125,Jefatura / Coordinación,0
+P-01338,1,2026-03-25,2026-03-25,EMP-0246,Dirección / Gerencia,0
+P-01339,2,2026-03-25,2026-08-27,EMP-0793,Dirección / Gerencia,0
+P-01340,2,2026-03-25,2026-07-28,EMP-0445,Dirección / Gerencia,0
+P-01341,1,2026-03-25,2026-03-25,EMP-0454,Dirección / Gerencia,0
+P-01342,4,2026-03-25,2026-07-28,EMP-0490,Jefatura / Coordinación,0
+P-01343,2,2026-03-25,2026-08-19,EMP-0084,Dirección / Gerencia,0
+P-01344,1,2026-03-25,2026-03-25,EMP-1485,Sin dato,0
+P-01345,1,2026-03-25,2026-03-25,EMP-1486,Dirección / Gerencia,0
+P-01346,1,2026-03-25,2026-03-25,EMP-1487,Dirección / Gerencia,0
+P-01347,1,2026-03-25,2026-03-25,EMP-1488,Dirección / Gerencia,0
+P-01348,1,2026-03-25,2026-03-25,EMP-1489,Sin dato,0
+P-01349,1,2026-03-25,2026-03-25,EMP-1490,Dirección / Gerencia,0
+P-01350,1,2026-03-25,2026-03-25,EMP-1491,Jefatura / Coordinación,0
+P-01351,1,2026-03-25,2026-03-25,EMP-1492,Dirección / Gerencia,0
+P-01352,1,2026-03-25,2026-03-25,EMP-1493,Dirección / Gerencia,0
+P-01353,1,2026-03-25,2026-03-25,EMP-0613,Sin dato,1
+P-01354,1,2026-03-25,2026-03-25,EMP-0613,Profesional / Analista / Consultor,0
+P-01355,1,2026-03-25,2026-03-25,EMP-0613,Profesional / Analista / Consultor,0
+P-01356,3,2026-03-25,2026-08-19,EMP-0613,Profesional / Analista / Consultor,0
+P-01357,1,2026-03-25,2026-03-25,EMP-1494,Dirección / Gerencia,0
+P-01358,1,2026-03-25,2026-03-25,EMP-1495,Profesional / Analista / Consultor,0
+P-01359,1,2026-03-25,2026-03-25,EMP-1496,Jefatura / Coordinación,0
+P-01360,1,2026-03-25,2026-03-25,EMP-1497,Sin dato,0
+P-01361,1,2026-03-25,2026-03-25,EMP-1498,Jefatura / Coordinación,0
+P-01362,1,2026-03-25,2026-03-25,EMP-1499,Dirección / Gerencia,0
+P-01363,1,2026-03-25,2026-03-25,EMP-1500,Otro,0
+P-01364,1,2026-03-25,2026-03-25,EMP-1501,Dirección / Gerencia,0
+P-01365,1,2026-03-25,2026-03-25,EMP-1502,Dirección / Gerencia,0
+P-01366,2,2026-03-25,2026-04-16,EMP-1503,Jefatura / Coordinación,0
+P-01367,1,2026-03-25,2026-03-25,EMP-1504,Estudiante / Practicante,0
+P-01368,1,2026-03-25,2026-03-25,EMP-1505,Estudiante / Practicante,0
+P-01369,1,2026-03-25,2026-03-25,EMP-1273,Profesional / Analista / Consultor,0
+P-01370,1,2026-03-25,2026-03-25,EMP-1506,Alta dirección (C-level / VP),0
+P-01371,2,2026-03-25,2026-08-27,EMP-0842,Profesional / Analista / Consultor,0
+P-01372,2,2026-03-25,2026-04-16,EMP-0915,Dirección / Gerencia,0
+P-01373,1,2026-03-25,2026-03-25,EMP-1507,Jefatura / Coordinación,0
+P-01374,2,2026-03-25,2026-08-27,EMP-0097,Profesional / Analista / Consultor,0
+P-01375,1,2026-03-25,2026-03-25,EMP-1487,Jefatura / Coordinación,0
+P-01376,2,2026-03-25,2026-04-16,EMP-0793,Otro,1
+P-01377,3,2026-03-25,2026-07-28,EMP-0322,Profesional / Analista / Consultor,2
+P-01378,1,2026-03-25,2026-03-25,EMP-1495,Dirección / Gerencia,0
+P-01379,3,2026-03-25,2026-07-23,EMP-1509,Dirección / Gerencia,0
+P-01380,1,2026-03-25,2026-03-25,EMP-1857,Estudiante / Practicante,0
+P-01381,2,2026-03-25,2026-04-16,EMP-1858,Otro,0
+P-01382,2,2026-03-25,2026-04-16,EMP-1502,Dirección / Gerencia,0
+P-01383,1,2026-03-25,2026-03-25,EMP-1512,Estudiante / Practicante,0
+P-01384,1,2026-03-25,2026-03-25,EMP-1512,Estudiante / Practicante,0
+P-01385,1,2026-03-25,2026-03-25,EMP-1512,Estudiante / Practicante,0
+P-01386,1,2026-03-25,2026-03-25,EMP-1512,Estudiante / Practicante,1
+P-01387,1,2026-03-25,2026-03-25,EMP-1512,Estudiante / Practicante,0
+P-01388,1,2026-03-25,2026-03-25,EMP-1512,Sin dato,0
+P-01389,1,2026-03-25,2026-03-25,EMP-1512,Estudiante / Practicante,0
+P-01390,1,2026-03-25,2026-03-25,EMP-1512,Sin dato,0
+P-01391,1,2026-03-25,2026-03-25,EMP-1512,Sin dato,0
+P-01392,1,2026-03-25,2026-03-25,EMP-1512,Estudiante / Practicante,1
+P-01393,1,2026-03-25,2026-03-25,EMP-1512,Sin dato,0
+P-01394,1,2026-03-25,2026-03-25,EMP-1512,Sin dato,0
+P-01395,1,2026-03-25,2026-03-25,EMP-1512,Estudiante / Practicante,0
+P-01396,1,2026-03-25,2026-03-25,EMP-1512,Sin dato,0
+P-01397,1,2026-03-25,2026-03-25,EMP-1512,Estudiante / Practicante,1
+P-01398,1,2026-03-25,2026-03-25,EMP-1512,Estudiante / Practicante,0
+P-01399,1,2026-03-25,2026-03-25,EMP-1512,Sin dato,0
+P-01400,1,2026-03-25,2026-03-25,EMP-1512,Estudiante / Practicante,0
+P-01401,1,2026-03-25,2026-03-25,EMP-1512,Estudiante / Practicante,0
+P-01402,1,2026-03-25,2026-03-25,EMP-1512,Sin dato,0
+P-01403,1,2026-04-16,2026-04-16,EMP-0005,Profesional / Analista / Consultor,1
+P-01404,1,2026-04-16,2026-04-16,EMP-0487,Dirección / Gerencia,0
+P-01405,1,2026-04-16,2026-04-16,EMP-0052,Profesional / Analista / Consultor,0
+P-01406,1,2026-04-16,2026-04-16,EMP-0053,Dirección / Gerencia,0
+P-01407,1,2026-04-16,2026-04-16,EMP-0058,Dirección / Gerencia,0
+P-01408,1,2026-04-16,2026-04-16,EMP-0051,Dirección / Gerencia,0
+P-01409,2,2026-04-16,2026-07-28,EMP-0078,Profesional / Analista / Consultor,1
+P-01410,1,2026-04-16,2026-04-16,EMP-0108,Dirección / Gerencia,0
+P-01411,1,2026-04-16,2026-04-16,EMP-0109,Otro,0
+P-01412,2,2026-04-16,2026-07-28,EMP-0118,Jefatura / Coordinación,0
+P-01413,3,2026-04-16,2026-07-28,EMP-0129,Dirección / Gerencia,0
+P-01414,1,2026-04-16,2026-04-16,EMP-0782,Jefatura / Coordinación,0
+P-01415,1,2026-04-16,2026-04-16,EMP-0091,Jefatura / Coordinación,1
+P-01416,1,2026-04-16,2026-04-16,EMP-0679,Profesional / Analista / Consultor,1
+P-01417,1,2026-04-16,2026-04-16,EMP-0173,Dirección / Gerencia,1
+P-01418,1,2026-04-16,2026-04-16,EMP-0233,Profesional / Analista / Consultor,0
+P-01419,1,2026-04-16,2026-04-16,EMP-0240,Dirección / Gerencia,0
+P-01420,3,2026-04-16,2026-08-19,EMP-0252,Dirección / Gerencia,0
+P-01421,1,2026-04-16,2026-04-16,EMP-0258,Otro,0
+P-01422,1,2026-04-16,2026-04-16,EMP-0262,Jefatura / Coordinación,0
+P-01423,1,2026-04-16,2026-04-16,EMP-0269,Profesional / Analista / Consultor,0
+P-01424,2,2026-04-16,2026-05-05,EMP-0275,Profesional / Analista / Consultor,0
+P-01425,1,2026-04-16,2026-04-16,EMP-0277,Profesional / Analista / Consultor,0
+P-01426,1,2026-04-16,2026-04-16,EMP-0604,Profesional / Analista / Consultor,0
+P-01427,2,2026-04-16,2026-07-28,EMP-0369,Jefatura / Coordinación,0
+P-01428,1,2026-04-16,2026-04-16,EMP-0323,Profesional / Analista / Consultor,0
+P-01429,1,2026-04-16,2026-04-16,EMP-0784,Jefatura / Coordinación,0
+P-01430,1,2026-04-16,2026-04-16,EMP-0380,Jefatura / Coordinación,0
+P-01431,1,2026-04-16,2026-04-16,EMP-0420,Profesional / Analista / Consultor,0
+P-01432,1,2026-04-16,2026-04-16,EMP-0279,Sin dato,0
+P-01433,1,2026-04-16,2026-04-16,EMP-0466,Dirección / Gerencia,0
+P-01434,1,2026-04-16,2026-04-16,EMP-0502,Dirección / Gerencia,0
+P-01435,2,2026-04-16,2026-05-21,EMP-0507,Otro,0
+P-01436,1,2026-04-16,2026-04-16,EMP-0508,Profesional / Analista / Consultor,0
+P-01437,1,2026-04-16,2026-04-16,EMP-0515,Otro,0
+P-01438,1,2026-04-16,2026-04-16,EMP-0525,Profesional / Analista / Consultor,0
+P-01439,2,2026-04-16,2026-07-28,EMP-0530,Dirección / Gerencia,0
+P-01440,5,2026-04-16,2026-09-23,EMP-0559,Profesional / Analista / Consultor,2
+P-01441,1,2026-04-16,2026-04-16,EMP-0352,Profesional / Analista / Consultor,0
+P-01442,2,2026-04-16,2026-04-30,EMP-0853,Profesional / Analista / Consultor,1
+P-01443,1,2026-04-16,2026-04-16,EMP-1513,Dirección / Gerencia,0
+P-01444,1,2026-04-16,2026-04-16,SIN-EMPRESA,Alta dirección (C-level / VP),0
+P-01445,2,2026-04-16,2026-07-23,EMP-0269,Dirección / Gerencia,0
+P-01446,1,2026-04-16,2026-04-16,EMP-1514,Profesional / Analista / Consultor,0
+P-01447,3,2026-04-16,2026-08-19,EMP-0006,Otro,0
+P-01448,1,2026-04-16,2026-04-16,EMP-1282,Jefatura / Coordinación,0
+P-01449,1,2026-04-16,2026-04-16,EMP-1516,Dirección / Gerencia,0
+P-01450,1,2026-04-16,2026-04-16,EMP-1517,Profesional / Analista / Consultor,0
+P-01451,1,2026-04-16,2026-04-16,EMP-1518,Jefatura / Coordinación,1
+P-01452,1,2026-04-16,2026-04-16,EMP-1519,Profesional / Analista / Consultor,0
+P-01453,1,2026-04-16,2026-04-16,EMP-1520,Dirección / Gerencia,0
+P-01454,1,2026-04-16,2026-04-16,EMP-1521,Profesional / Analista / Consultor,0
+P-01455,3,2026-04-16,2026-06-01,EMP-1522,Jefatura / Coordinación,0
+P-01456,1,2026-04-16,2026-04-16,EMP-1523,Profesional / Analista / Consultor,0
+P-01457,1,2026-04-16,2026-04-16,EMP-1524,Profesional / Analista / Consultor,0
+P-01458,1,2026-04-16,2026-04-16,EMP-1525,Jefatura / Coordinación,0
+P-01459,2,2026-04-16,2026-08-18,EMP-1526,Otro,1
+P-01460,1,2026-04-16,2026-04-16,EMP-1527,Jefatura / Coordinación,0
+P-01461,1,2026-04-16,2026-04-16,EMP-1528,Jefatura / Coordinación,0
+P-01462,1,2026-04-16,2026-04-16,EMP-1529,Jefatura / Coordinación,0
+P-01463,1,2026-04-16,2026-04-16,EMP-1530,Jefatura / Coordinación,0
+P-01464,1,2026-04-16,2026-04-16,EMP-1531,Otro,0
+P-01465,1,2026-04-16,2026-04-16,EMP-1532,Profesional / Analista / Consultor,0
+P-01466,1,2026-04-16,2026-04-16,EMP-1533,Profesional / Analista / Consultor,0
+P-01467,1,2026-04-16,2026-04-16,EMP-1534,Profesional / Analista / Consultor,0
+P-01468,1,2026-04-16,2026-04-16,EMP-1534,Jefatura / Coordinación,1
+P-01469,1,2026-04-16,2026-04-16,EMP-1535,Dirección / Gerencia,0
+P-01470,1,2026-04-16,2026-04-16,EMP-1536,Profesional / Analista / Consultor,0
+P-01471,1,2026-04-16,2026-04-16,EMP-1537,Jefatura / Coordinación,1
+P-01472,1,2026-04-16,2026-04-16,EMP-1538,Dirección / Gerencia,0
+P-01473,1,2026-04-16,2026-04-16,EMP-1539,Dirección / Gerencia,0
+P-01474,1,2026-04-16,2026-04-16,EMP-1540,Jefatura / Coordinación,0
+P-01475,1,2026-04-16,2026-04-16,EMP-1541,Profesional / Analista / Consultor,0
+P-01476,1,2026-04-16,2026-04-16,EMP-1542,Dirección / Gerencia,0
+P-01477,1,2026-04-16,2026-04-16,EMP-1543,Profesional / Analista / Consultor,1
+P-01478,1,2026-04-16,2026-04-16,EMP-1544,Dirección / Gerencia,0
+P-01479,1,2026-04-16,2026-04-16,EMP-1545,Jefatura / Coordinación,0
+P-01480,1,2026-04-16,2026-04-16,EMP-1546,Dirección / Gerencia,0
+P-01481,2,2026-04-16,2026-08-18,EMP-1547,Dirección / Gerencia,0
+P-01482,1,2026-04-16,2026-04-16,EMP-0221,Dirección / Gerencia,0
+P-01483,1,2026-04-16,2026-04-16,EMP-1548,Dirección / Gerencia,0
+P-01484,1,2026-04-16,2026-04-16,EMP-1549,Jefatura / Coordinación,0
+P-01485,1,2026-04-16,2026-04-16,EMP-1550,Jefatura / Coordinación,0
+P-01486,1,2026-04-16,2026-04-16,EMP-1551,Jefatura / Coordinación,0
+P-01487,3,2026-04-16,2026-08-18,EMP-1552,Jefatura / Coordinación,1
+P-01488,1,2026-04-16,2026-04-16,EMP-0269,Jefatura / Coordinación,0
+P-01489,1,2026-04-16,2026-04-16,EMP-1553,Jefatura / Coordinación,1
+P-01490,1,2026-04-16,2026-04-16,EMP-0269,Jefatura / Coordinación,0
+P-01491,1,2026-04-16,2026-04-16,EMP-0283,Jefatura / Coordinación,0
+P-01492,1,2026-04-16,2026-04-16,EMP-1187,Profesional / Analista / Consultor,0
+P-01493,1,2026-04-16,2026-04-16,EMP-0286,Profesional / Analista / Consultor,0
+P-01494,2,2026-04-16,2026-07-28,EMP-0292,Dirección / Gerencia,0
+P-01495,1,2026-04-16,2026-04-16,EMP-1554,Alta dirección (C-level / VP),1
+P-01496,1,2026-04-16,2026-04-16,EMP-1555,Jefatura / Coordinación,0
+P-01497,2,2026-04-16,2026-08-27,EMP-0613,Profesional / Analista / Consultor,0
+P-01498,1,2026-04-16,2026-04-16,EMP-0613,Profesional / Analista / Consultor,1
+P-01499,1,2026-04-16,2026-04-16,EMP-0613,Profesional / Analista / Consultor,0
+P-01500,1,2026-04-16,2026-04-16,EMP-1556,Dirección / Gerencia,0
+P-01501,1,2026-04-16,2026-04-16,EMP-1557,Profesional / Analista / Consultor,0
+P-01502,1,2026-04-16,2026-04-16,EMP-1137,Profesional / Analista / Consultor,0
+P-01503,1,2026-04-16,2026-04-16,EMP-1558,Dirección / Gerencia,0
+P-01504,1,2026-04-16,2026-04-16,EMP-1559,Dirección / Gerencia,1
+P-01505,1,2026-04-16,2026-04-16,EMP-1560,Jefatura / Coordinación,0
+P-01506,1,2026-04-16,2026-04-16,EMP-1561,Jefatura / Coordinación,0
+P-01507,1,2026-04-16,2026-04-16,EMP-1562,Dirección / Gerencia,1
+P-01508,1,2026-04-16,2026-04-16,EMP-1563,Jefatura / Coordinación,0
+P-01509,1,2026-04-16,2026-04-16,EMP-1564,Profesional / Analista / Consultor,0
+P-01510,1,2026-04-16,2026-04-16,EMP-1430,Otro,0
+P-01511,1,2026-04-16,2026-04-16,EMP-1565,Dirección / Gerencia,1
+P-01512,1,2026-04-16,2026-04-16,EMP-1566,Dirección / Gerencia,0
+P-01513,1,2026-04-16,2026-04-16,EMP-1567,Sin dato,0
+P-01514,1,2026-04-16,2026-04-16,EMP-1568,Profesional / Analista / Consultor,0
+P-01515,1,2026-04-16,2026-04-16,EMP-1418,Profesional / Analista / Consultor,0
+P-01516,3,2026-04-16,2026-08-19,EMP-1569,Profesional / Analista / Consultor,0
+P-01517,1,2026-04-16,2026-04-16,EMP-1186,Dirección / Gerencia,0
+P-01518,1,2026-04-16,2026-04-16,EMP-1570,Jefatura / Coordinación,1
+P-01519,1,2026-04-16,2026-04-16,EMP-1571,Dirección / Gerencia,0
+P-01520,1,2026-04-16,2026-04-16,EMP-1572,Profesional / Analista / Consultor,1
+P-01521,1,2026-04-16,2026-04-16,EMP-1573,Dirección / Gerencia,0
+P-01522,2,2026-04-16,2026-07-16,EMP-0442,Dirección / Gerencia,0
+P-01523,1,2026-04-16,2026-04-16,EMP-1574,Jefatura / Coordinación,0
+P-01524,1,2026-04-16,2026-04-16,EMP-0455,Otro,0
+P-01525,1,2026-04-16,2026-04-16,EMP-1240,Profesional / Analista / Consultor,1
+P-01526,1,2026-04-16,2026-04-16,EMP-1071,Profesional / Analista / Consultor,0
+P-01527,2,2026-04-16,2026-08-27,EMP-1575,Alta dirección (C-level / VP),0
+P-01528,1,2026-04-16,2026-04-16,EMP-1576,Jefatura / Coordinación,1
+P-01529,1,2026-04-16,2026-04-16,EMP-1577,Profesional / Analista / Consultor,0
+P-01530,1,2026-04-16,2026-04-16,EMP-1578,Profesional / Analista / Consultor,0
+P-01531,1,2026-04-16,2026-04-16,EMP-1579,Dirección / Gerencia,0
+P-01532,1,2026-04-16,2026-04-16,EMP-0503,Otro,0
+P-01533,2,2026-04-16,2026-08-18,EMP-0455,Jefatura / Coordinación,0
+P-01534,1,2026-04-16,2026-04-16,EMP-0449,Otro,0
+P-01535,1,2026-04-16,2026-04-16,EMP-1581,Jefatura / Coordinación,0
+P-01536,1,2026-04-16,2026-04-16,EMP-0915,Otro,0
+P-01537,2,2026-04-16,2026-08-27,EMP-1582,Dirección / Gerencia,0
+P-01538,1,2026-04-16,2026-04-16,EMP-1583,Dirección / Gerencia,0
+P-01539,1,2026-04-16,2026-04-16,EMP-1584,Jefatura / Coordinación,0
+P-01540,1,2026-04-16,2026-04-16,EMP-1399,Jefatura / Coordinación,1
+P-01541,1,2026-04-16,2026-04-16,EMP-1126,Profesional / Analista / Consultor,0
+P-01542,1,2026-04-16,2026-04-16,EMP-1585,Otro,0
+P-01543,2,2026-04-16,2026-07-28,EMP-1586,Dirección / Gerencia,0
+P-01544,1,2026-04-16,2026-04-16,EMP-1587,Profesional / Analista / Consultor,0
+P-01545,3,2026-04-16,2026-08-27,EMP-1665,Jefatura / Coordinación,0
+P-01546,1,2026-04-16,2026-04-16,EMP-1588,Profesional / Analista / Consultor,0
+P-01547,1,2026-04-16,2026-04-16,EMP-1589,Jefatura / Coordinación,0
+P-01548,2,2026-04-16,2026-07-28,EMP-0005,Profesional / Analista / Consultor,0
+P-01549,1,2026-04-16,2026-04-16,EMP-1515,Profesional / Analista / Consultor,0
+P-01550,1,2026-04-16,2026-04-16,EMP-1515,Profesional / Analista / Consultor,0
+P-01551,1,2026-04-16,2026-04-16,EMP-1282,Jefatura / Coordinación,0
+P-01552,1,2026-04-16,2026-04-16,EMP-1282,Jefatura / Coordinación,0
+P-01553,1,2026-04-16,2026-04-16,EMP-1522,Jefatura / Coordinación,0
+P-01554,1,2026-04-16,2026-04-16,EMP-1522,Jefatura / Coordinación,0
+P-01555,1,2026-04-16,2026-04-16,EMP-1522,Jefatura / Coordinación,0
+P-01556,1,2026-04-16,2026-04-16,EMP-1523,Jefatura / Coordinación,0
+P-01557,1,2026-04-16,2026-04-16,EMP-1523,Profesional / Analista / Consultor,0
+P-01558,1,2026-04-16,2026-04-16,EMP-0052,Jefatura / Coordinación,0
+P-01559,1,2026-04-16,2026-04-16,EMP-0051,Profesional / Analista / Consultor,0
+P-01560,2,2026-04-16,2026-08-27,EMP-0051,Profesional / Analista / Consultor,0
+P-01561,1,2026-04-16,2026-04-16,EMP-0066,Jefatura / Coordinación,0
+P-01562,2,2026-04-16,2026-04-28,EMP-0096,Jefatura / Coordinación,1
+P-01563,1,2026-04-16,2026-04-16,EMP-0096,Profesional / Analista / Consultor,1
+P-01564,1,2026-04-16,2026-04-16,EMP-0096,Profesional / Analista / Consultor,2
+P-01565,1,2026-04-16,2026-04-16,EMP-0109,Otro,0
+P-01566,1,2026-04-16,2026-04-16,EMP-0097,Profesional / Analista / Consultor,0
+P-01567,4,2026-04-16,2026-09-29,EMP-0853,Profesional / Analista / Consultor,3
+P-01568,1,2026-04-16,2026-04-16,EMP-1541,Profesional / Analista / Consultor,0
+P-01569,1,2026-04-16,2026-04-16,EMP-1541,Profesional / Analista / Consultor,0
+P-01570,1,2026-04-16,2026-04-16,EMP-1541,Profesional / Analista / Consultor,1
+P-01571,2,2026-04-16,2026-07-28,EMP-0679,Jefatura / Coordinación,0
+P-01572,1,2026-04-16,2026-04-16,EMP-1543,Dirección / Gerencia,0
+P-01573,1,2026-04-16,2026-04-16,EMP-1543,Profesional / Analista / Consultor,0
+P-01574,1,2026-04-16,2026-04-16,EMP-1543,Jefatura / Coordinación,0
+P-01575,1,2026-04-16,2026-04-16,EMP-1543,Dirección / Gerencia,0
+P-01576,2,2026-04-16,2026-07-28,EMP-0052,Jefatura / Coordinación,0
+P-01577,1,2026-04-16,2026-04-16,EMP-1546,Dirección / Gerencia,0
+P-01578,1,2026-04-16,2026-04-16,EMP-0233,Profesional / Analista / Consultor,0
+P-01579,1,2026-04-16,2026-04-16,EMP-0233,Jefatura / Coordinación,0
+P-01580,2,2026-04-16,2026-04-30,EMP-0218,Profesional / Analista / Consultor,1
+P-01581,2,2026-04-16,2026-05-05,EMP-0218,Profesional / Analista / Consultor,0
+P-01582,1,2026-04-16,2026-04-16,EMP-0262,Profesional / Analista / Consultor,0
+P-01583,1,2026-04-16,2026-04-16,EMP-0262,Dirección / Gerencia,0
+P-01584,1,2026-04-16,2026-04-16,EMP-0269,Profesional / Analista / Consultor,0
+P-01585,1,2026-04-16,2026-04-16,EMP-0286,Dirección / Gerencia,0
+P-01586,1,2026-04-16,2026-04-16,EMP-0604,Profesional / Analista / Consultor,0
+P-01587,1,2026-04-16,2026-04-16,EMP-0322,Profesional / Analista / Consultor,0
+P-01588,2,2026-04-16,2026-04-30,EMP-0322,Jefatura / Coordinación,0
+P-01589,1,2026-04-16,2026-04-16,EMP-0322,Profesional / Analista / Consultor,0
+P-01590,1,2026-04-16,2026-04-16,EMP-0323,Jefatura / Coordinación,0
+P-01591,1,2026-04-16,2026-04-16,EMP-1560,Dirección / Gerencia,0
+P-01592,1,2026-04-16,2026-04-16,EMP-1560,Jefatura / Coordinación,0
+P-01593,1,2026-04-16,2026-04-16,EMP-1560,Otro,0
+P-01594,2,2026-04-16,2026-05-22,EMP-0784,Jefatura / Coordinación,0
+P-01595,2,2026-04-16,2026-08-27,EMP-1563,Dirección / Gerencia,0
+P-01596,1,2026-04-16,2026-04-16,EMP-0369,Jefatura / Coordinación,0
+P-01597,1,2026-04-16,2026-04-16,EMP-1430,Jefatura / Coordinación,0
+P-01598,1,2026-04-16,2026-04-16,EMP-1430,Jefatura / Coordinación,0
+P-01599,2,2026-02-10,2026-04-16,EMP-1430,Jefatura / Coordinación,1
+P-01600,1,2026-04-16,2026-04-16,EMP-1430,Jefatura / Coordinación,0
+P-01601,1,2026-04-16,2026-04-16,EMP-1430,Jefatura / Coordinación,0
+P-01602,1,2026-04-16,2026-04-16,EMP-1430,Jefatura / Coordinación,0
+P-01603,1,2026-04-16,2026-04-16,EMP-0380,Dirección / Gerencia,0
+P-01604,1,2026-04-16,2026-04-16,EMP-1418,Profesional / Analista / Consultor,0
+P-01605,1,2026-04-16,2026-04-16,EMP-1418,Profesional / Analista / Consultor,0
+P-01606,1,2026-04-16,2026-04-16,EMP-1418,Jefatura / Coordinación,0
+P-01607,1,2026-04-16,2026-04-16,EMP-0279,Profesional / Analista / Consultor,0
+P-01608,1,2026-04-16,2026-04-16,EMP-1571,Profesional / Analista / Consultor,0
+P-01609,2,2026-04-16,2026-08-18,EMP-1571,Dirección / Gerencia,1
+P-01610,1,2026-04-16,2026-04-16,EMP-0466,Jefatura / Coordinación,0
+P-01611,1,2026-04-16,2026-04-16,EMP-0474,Profesional / Analista / Consultor,0
+P-01612,1,2026-04-16,2026-04-16,EMP-1577,Profesional / Analista / Consultor,0
+P-01613,1,2026-04-16,2026-04-16,EMP-1577,Profesional / Analista / Consultor,0
+P-01614,1,2026-04-16,2026-04-16,EMP-0455,Dirección / Gerencia,0
+P-01615,2,2026-04-16,2026-07-28,EMP-0828,Profesional / Analista / Consultor,0
+P-01616,1,2026-04-16,2026-04-16,EMP-0915,Jefatura / Coordinación,0
+P-01617,2,2026-04-16,2026-07-28,EMP-0525,Profesional / Analista / Consultor,0
+P-01618,2,2026-04-28,2026-07-28,EMP-0031,Jefatura / Coordinación,0
+P-01619,1,2026-04-28,2026-04-28,EMP-0311,Profesional / Analista / Consultor,0
+P-01620,4,2026-04-28,2026-09-23,EMP-0832,Profesional / Analista / Consultor,1
+P-01621,1,2026-04-28,2026-04-28,EMP-0286,Profesional / Analista / Consultor,0
+P-01622,3,2026-04-28,2026-07-28,EMP-0490,Profesional / Analista / Consultor,0
+P-01623,1,2026-04-28,2026-04-28,EMP-0008,Jefatura / Coordinación,0
+P-01624,2,2026-04-28,2026-07-28,EMP-0252,Jefatura / Coordinación,0
+P-01625,1,2026-04-28,2026-04-28,EMP-0537,Profesional / Analista / Consultor,0
+P-01626,1,2026-04-28,2026-04-28,EMP-0415,Jefatura / Coordinación,0
+P-01627,1,2026-04-28,2026-04-28,EMP-0309,Profesional / Analista / Consultor,0
+P-01628,1,2026-04-28,2026-04-28,EMP-0124,Jefatura / Coordinación,0
+P-01629,1,2026-04-28,2026-04-28,EMP-0798,Otro,0
+P-01630,2,2026-04-28,2026-06-12,EMP-0507,Profesional / Analista / Consultor,0
+P-01631,3,2026-04-28,2026-08-27,EMP-0047,Dirección / Gerencia,0
+P-01632,4,2026-04-28,2026-08-18,EMP-0566,Profesional / Analista / Consultor,0
+P-01633,1,2026-04-28,2026-04-28,EMP-0436,Profesional / Analista / Consultor,0
+P-01634,3,2026-04-28,2026-07-28,EMP-0252,Profesional / Analista / Consultor,0
+P-01635,1,2026-04-28,2026-04-28,EMP-0200,Profesional / Analista / Consultor,0
+P-01636,1,2026-04-28,2026-04-28,EMP-0266,Dirección / Gerencia,0
+P-01637,1,2026-04-28,2026-04-28,EMP-0155,Jefatura / Coordinación,0
+P-01638,1,2026-04-28,2026-04-28,EMP-0537,Profesional / Analista / Consultor,0
+P-01639,1,2026-04-28,2026-04-28,EMP-0096,Jefatura / Coordinación,1
+P-01640,1,2026-04-28,2026-04-28,EMP-0309,Jefatura / Coordinación,0
+P-01641,1,2026-04-30,2026-04-30,EMP-0634,Profesional / Analista / Consultor,1
+P-01642,1,2026-04-30,2026-04-30,EMP-0019,Jefatura / Coordinación,1
+P-01643,1,2026-04-30,2026-04-30,EMP-0090,Profesional / Analista / Consultor,1
+P-01644,3,2026-04-30,2026-08-18,EMP-0150,Profesional / Analista / Consultor,2
+P-01645,1,2026-04-30,2026-04-30,EMP-0170,Dirección / Gerencia,0
+P-01646,1,2026-04-30,2026-04-30,EMP-0318,Profesional / Analista / Consultor,0
+P-01647,4,2026-04-30,2026-06-10,EMP-0611,Profesional / Analista / Consultor,1
+P-01648,1,2026-04-30,2026-04-30,EMP-0217,Profesional / Analista / Consultor,1
+P-01649,4,2026-04-30,2026-10-27,EMP-0827,Alta dirección (C-level / VP),2
+P-01650,1,2026-04-30,2026-04-30,EMP-0275,Profesional / Analista / Consultor,0
+P-01651,1,2026-04-30,2026-04-30,EMP-0280,Otro,0
+P-01652,2,2026-04-30,2026-05-05,EMP-0609,Profesional / Analista / Consultor,0
+P-01653,1,2026-04-30,2026-04-30,EMP-0345,Dirección / Gerencia,1
+P-01654,1,2026-04-30,2026-04-30,EMP-0355,Jefatura / Coordinación,0
+P-01655,1,2026-04-30,2026-04-30,EMP-0441,Dirección / Gerencia,0
+P-01656,1,2026-04-30,2026-04-30,EMP-0484,Profesional / Analista / Consultor,1
+P-01657,1,2026-04-30,2026-04-30,EMP-0502,Jefatura / Coordinación,0
+P-01658,2,2026-04-30,2026-09-29,EMP-0521,Jefatura / Coordinación,0
+P-01659,1,2026-04-30,2026-04-30,EMP-1590,Profesional / Analista / Consultor,0
+P-01660,1,2026-04-30,2026-04-30,EMP-0090,Profesional / Analista / Consultor,1
+P-01661,1,2026-04-30,2026-04-30,EMP-1590,Jefatura / Coordinación,0
+P-01662,2,2026-04-30,2026-05-05,EMP-0150,Profesional / Analista / Consultor,1
+P-01663,1,2026-04-30,2026-04-30,EMP-0090,Jefatura / Coordinación,0
+P-01664,2,2026-04-30,2026-06-12,EMP-0170,Dirección / Gerencia,1
+P-01665,1,2026-04-30,2026-04-30,EMP-0170,Jefatura / Coordinación,0
+P-01666,1,2026-04-30,2026-04-30,EMP-0217,Profesional / Analista / Consultor,1
+P-01667,1,2026-04-30,2026-04-30,EMP-0217,Profesional / Analista / Consultor,1
+P-01668,2,2026-04-30,2026-06-10,EMP-0331,Jefatura / Coordinación,1
+P-01669,1,2026-04-30,2026-04-30,EMP-0322,Jefatura / Coordinación,0
+P-01670,1,2026-04-30,2026-04-30,EMP-0345,Profesional / Analista / Consultor,1
+P-01671,2,2026-04-30,2026-07-28,EMP-0441,Dirección / Gerencia,0
+P-01672,2,2026-05-05,2026-06-10,EMP-0634,Jefatura / Coordinación,0
+P-01673,2,2026-05-05,2026-06-03,EMP-0019,Profesional / Analista / Consultor,0
+P-01674,1,2026-05-05,2026-05-05,EMP-0026,Profesional / Analista / Consultor,3
+P-01675,1,2026-05-05,2026-05-05,EMP-0322,Profesional / Analista / Consultor,0
+P-01676,1,2026-05-05,2026-05-05,EMP-0322,Profesional / Analista / Consultor,1
+P-01677,1,2026-05-05,2026-05-05,EMP-0374,Dirección / Gerencia,0
+P-01678,1,2026-05-05,2026-05-05,EMP-0087,Profesional / Analista / Consultor,0
+P-01679,1,2026-05-05,2026-05-05,EMP-0865,Profesional / Analista / Consultor,0
+P-01680,1,2026-05-05,2026-05-05,EMP-0545,Profesional / Analista / Consultor,0
+P-01681,1,2026-05-05,2026-05-05,EMP-0545,Jefatura / Coordinación,0
+P-01682,1,2026-05-05,2026-05-05,EMP-0858,Dirección / Gerencia,0
+P-01683,1,2026-05-21,2026-05-21,EMP-0004,Dirección / Gerencia,1
+P-01684,1,2026-05-21,2026-05-21,EMP-0089,Dirección / Gerencia,0
+P-01685,1,2026-05-21,2026-05-21,EMP-0153,Profesional / Analista / Consultor,0
+P-01686,1,2026-05-21,2026-05-21,EMP-0091,Profesional / Analista / Consultor,0
+P-01687,1,2026-05-21,2026-05-21,EMP-0162,Profesional / Analista / Consultor,0
+P-01688,1,2026-05-21,2026-05-21,EMP-0163,Profesional / Analista / Consultor,0
+P-01689,1,2026-05-21,2026-05-21,EMP-0206,Sin dato,1
+P-01690,1,2026-05-21,2026-05-21,EMP-0235,Profesional / Analista / Consultor,0
+P-01691,1,2026-05-21,2026-05-21,EMP-0277,Sin dato,0
+P-01692,2,2026-05-21,2026-09-23,EMP-0299,Profesional / Analista / Consultor,0
+P-01693,2,2026-05-21,2026-08-27,EMP-0670,Dirección / Gerencia,0
+P-01694,4,2026-05-21,2026-07-28,EMP-0843,Profesional / Analista / Consultor,0
+P-01695,1,2026-05-21,2026-05-21,EMP-0401,Dirección / Gerencia,0
+P-01696,1,2026-05-21,2026-05-21,EMP-0429,Dirección / Gerencia,2
+P-01697,1,2026-05-21,2026-05-21,EMP-0084,Profesional / Analista / Consultor,0
+P-01698,2,2026-05-21,2026-07-28,EMP-0523,Jefatura / Coordinación,1
+P-01699,1,2026-05-21,2026-05-21,EMP-0537,Profesional / Analista / Consultor,0
+P-01700,2,2026-05-21,2026-07-28,EMP-0832,Profesional / Analista / Consultor,0
+P-01701,2,2026-05-21,2026-07-23,EMP-0205,Profesional / Analista / Consultor,0
+P-01702,1,2026-05-21,2026-05-21,EMP-0578,Profesional / Analista / Consultor,0
+P-01703,1,2026-05-21,2026-05-21,EMP-0901,Alta dirección (C-level / VP),0
+P-01704,1,2026-05-21,2026-05-21,EMP-1591,Jefatura / Coordinación,2
+P-01705,1,2026-05-21,2026-05-21,EMP-0738,Otro,0
+P-01706,1,2026-05-21,2026-05-21,EMP-1592,Alta dirección (C-level / VP),0
+P-01707,3,2026-05-21,2026-07-23,EMP-1473,Profesional / Analista / Consultor,0
+P-01708,1,2026-05-21,2026-05-21,EMP-0204,Jefatura / Coordinación,2
+P-01709,2,2026-05-21,2026-07-28,EMP-1422,Dirección / Gerencia,0
+P-01710,1,2026-05-21,2026-05-21,EMP-0360,Jefatura / Coordinación,0
+P-01711,1,2026-05-21,2026-05-21,EMP-0091,Profesional / Analista / Consultor,0
+P-01712,1,2026-05-21,2026-05-21,EMP-0091,Profesional / Analista / Consultor,0
+P-01713,1,2026-05-21,2026-05-21,EMP-0206,Profesional / Analista / Consultor,1
+P-01714,1,2026-05-21,2026-05-21,EMP-0206,Otro,0
+P-01715,1,2026-05-21,2026-05-21,EMP-0277,Sin dato,0
+P-01716,3,2026-05-21,2026-09-23,EMP-0277,Dirección / Gerencia,1
+P-01717,1,2026-05-21,2026-05-21,EMP-0026,Jefatura / Coordinación,0
+P-01718,1,2026-05-21,2026-05-21,EMP-0026,Jefatura / Coordinación,1
+P-01719,1,2026-05-21,2026-05-21,EMP-0026,Jefatura / Coordinación,0
+P-01720,2,2026-05-21,2026-09-02,EMP-0360,Dirección / Gerencia,0
+P-01721,1,2026-05-21,2026-05-21,EMP-0360,Profesional / Analista / Consultor,1
+P-01722,1,2026-05-21,2026-05-21,EMP-0738,Jefatura / Coordinación,0
+P-01723,1,2026-05-21,2026-05-21,EMP-0738,Jefatura / Coordinación,0
+P-01724,2,2026-05-21,2026-07-28,EMP-0523,Dirección / Gerencia,1
+P-01725,1,2026-05-21,2026-05-21,EMP-0537,Profesional / Analista / Consultor,0
+P-01726,1,2026-05-22,2026-05-22,EMP-0415,Profesional / Analista / Consultor,0
+P-01727,1,2026-05-22,2026-05-22,EMP-0157,Alta dirección (C-level / VP),0
+P-01728,1,2026-05-22,2026-05-22,EMP-1593,Dirección / Gerencia,4
+P-01729,1,2026-05-22,2026-05-22,EMP-0210,Dirección / Gerencia,0
+P-01730,1,2026-05-22,2026-05-22,EMP-0466,Jefatura / Coordinación,0
+P-01731,1,2026-05-22,2026-05-22,EMP-0382,Jefatura / Coordinación,1
+P-01732,2,2026-05-22,2026-07-28,EMP-0873,Jefatura / Coordinación,0
+P-01733,1,2026-05-22,2026-05-22,EMP-0415,Jefatura / Coordinación,0
+P-01734,2,2026-05-22,2026-08-18,EMP-0574,Jefatura / Coordinación,0
+P-01735,1,2026-05-29,2026-05-29,EMP-0294,Dirección / Gerencia,0
+P-01736,1,2026-05-29,2026-05-29,EMP-0125,Dirección / Gerencia,0
+P-01737,1,2026-05-29,2026-05-29,EMP-0113,Profesional / Analista / Consultor,0
+P-01738,2,2026-05-29,2026-09-16,EMP-1594,Alta dirección (C-level / VP),1
+P-01739,2,2026-05-29,2026-07-28,EMP-0039,Alta dirección (C-level / VP),0
+P-01740,1,2026-05-29,2026-05-29,EMP-0915,Alta dirección (C-level / VP),0
+P-01741,1,2026-06-01,2026-06-01,EMP-0789,Jefatura / Coordinación,0
+P-01742,3,2026-06-01,2026-07-28,EMP-0123,Otro,0
+P-01743,1,2026-06-01,2026-06-01,EMP-0088,Jefatura / Coordinación,0
+P-01744,3,2026-06-01,2026-08-18,EMP-0788,Profesional / Analista / Consultor,0
+P-01745,3,2026-06-01,2026-08-27,EMP-0622,Dirección / Gerencia,0
+P-01746,2,2026-06-01,2026-08-27,EMP-0277,Dirección / Gerencia,0
+P-01747,1,2026-06-01,2026-06-01,EMP-0295,Profesional / Analista / Consultor,1
+P-01748,1,2026-06-01,2026-06-01,EMP-0860,Dirección / Gerencia,0
+P-01749,1,2026-06-01,2026-06-01,EMP-0358,Sin dato,0
+P-01750,1,2026-06-01,2026-06-01,EMP-0888,Profesional / Analista / Consultor,0
+P-01751,1,2026-06-01,2026-06-01,EMP-0669,Jefatura / Coordinación,0
+P-01752,1,2026-06-01,2026-06-01,EMP-0556,Dirección / Gerencia,1
+P-01753,1,2026-06-01,2026-06-01,EMP-0578,Alta dirección (C-level / VP),1
+P-01754,1,2026-06-01,2026-06-01,EMP-0179,Profesional / Analista / Consultor,0
+P-01755,1,2026-06-01,2026-06-01,EMP-1596,Otro,0
+P-01756,1,2026-06-01,2026-06-01,EMP-1597,Profesional / Analista / Consultor,0
+P-01757,1,2026-06-01,2026-06-01,EMP-1598,Alta dirección (C-level / VP),1
+P-01758,1,2026-06-01,2026-06-01,EMP-1599,Alta dirección (C-level / VP),0
+P-01759,1,2026-06-01,2026-06-01,EMP-1600,Dirección / Gerencia,0
+P-01760,1,2026-06-01,2026-06-01,EMP-1601,Dirección / Gerencia,0
+P-01761,1,2026-06-01,2026-06-01,EMP-1602,Alta dirección (C-level / VP),0
+P-01762,1,2026-06-01,2026-06-01,EMP-1603,Dirección / Gerencia,0
+P-01763,1,2026-06-01,2026-06-01,EMP-0278,Profesional / Analista / Consultor,0
+P-01764,1,2026-06-01,2026-06-01,EMP-0309,Jefatura / Coordinación,0
+P-01765,1,2026-06-01,2026-06-01,EMP-1604,Alta dirección (C-level / VP),0
+P-01766,1,2026-06-01,2026-06-01,EMP-1605,Alta dirección (C-level / VP),0
+P-01767,2,2026-06-01,2026-07-28,EMP-1606,Alta dirección (C-level / VP),0
+P-01768,1,2026-06-01,2026-06-01,EMP-1607,Jefatura / Coordinación,0
+P-01769,3,2026-06-01,2026-08-27,EMP-1608,Profesional / Analista / Consultor,0
+P-01770,2,2026-06-01,2026-07-28,EMP-1608,Alta dirección (C-level / VP),0
+P-01771,1,2026-06-01,2026-06-01,EMP-1592,Jefatura / Coordinación,0
+P-01772,1,2026-06-01,2026-06-01,EMP-1609,Alta dirección (C-level / VP),1
+P-01773,1,2026-06-01,2026-06-01,EMP-1013,Dirección / Gerencia,1
+P-01774,1,2026-06-01,2026-06-01,EMP-1609,Alta dirección (C-level / VP),1
+P-01775,2,2026-06-01,2026-08-18,EMP-0066,Profesional / Analista / Consultor,1
+P-01776,2,2026-06-01,2026-08-18,EMP-0066,Profesional / Analista / Consultor,0
+P-01777,1,2026-06-01,2026-06-01,EMP-0277,Dirección / Gerencia,0
+P-01778,1,2026-06-03,2026-06-03,EMP-0115,Profesional / Analista / Consultor,0
+P-01779,1,2026-06-03,2026-06-03,EMP-0085,Jefatura / Coordinación,0
+P-01780,2,2026-06-03,2026-10-27,EMP-0217,Profesional / Analista / Consultor,1
+P-01781,2,2026-06-03,2026-09-29,EMP-0850,Profesional / Analista / Consultor,0
+P-01782,2,2026-06-03,2026-09-29,EMP-0360,Jefatura / Coordinación,0
+P-01783,1,2026-06-03,2026-06-03,EMP-0484,Jefatura / Coordinación,1
+P-01784,1,2026-06-03,2026-06-03,EMP-0637,Jefatura / Coordinación,0
+P-01785,2,2026-06-03,2026-06-10,EMP-0085,Jefatura / Coordinación,0
+P-01786,1,2026-06-03,2026-06-03,EMP-0850,Profesional / Analista / Consultor,0
+P-01787,1,2026-06-03,2026-06-03,EMP-0019,Jefatura / Coordinación,0
+P-01788,1,2026-06-03,2026-06-03,EMP-0115,Jefatura / Coordinación,0
+P-01789,1,2026-06-03,2026-06-03,EMP-0115,Profesional / Analista / Consultor,0
+P-01790,1,2026-06-03,2026-06-03,EMP-0633,Jefatura / Coordinación,0
+P-01791,1,2026-06-03,2026-06-03,EMP-0611,Profesional / Analista / Consultor,0
+P-01792,1,2026-06-03,2026-06-03,EMP-0115,Profesional / Analista / Consultor,0
+P-01793,1,2026-06-03,2026-06-03,EMP-0085,Profesional / Analista / Consultor,0
+P-01794,1,2026-06-03,2026-06-03,EMP-0115,Jefatura / Coordinación,0
+P-01795,1,2026-06-03,2026-06-03,EMP-0115,Jefatura / Coordinación,0
+P-01796,1,2026-06-03,2026-06-03,EMP-0115,Jefatura / Coordinación,0
+P-01797,1,2026-06-03,2026-06-03,EMP-0019,Profesional / Analista / Consultor,0
+P-01798,1,2026-06-03,2026-06-03,EMP-0217,Profesional / Analista / Consultor,0
+P-01799,1,2026-06-03,2026-06-03,EMP-0913,Jefatura / Coordinación,1
+P-01800,1,2026-06-10,2026-06-10,EMP-0634,Dirección / Gerencia,0
+P-01801,1,2026-06-10,2026-06-10,EMP-0085,Jefatura / Coordinación,0
+P-01802,1,2026-06-10,2026-06-10,EMP-0098,Profesional / Analista / Consultor,0
+P-01803,1,2026-06-10,2026-06-10,EMP-0156,Profesional / Analista / Consultor,0
+P-01804,1,2026-06-10,2026-06-10,EMP-0217,Profesional / Analista / Consultor,0
+P-01805,1,2026-06-10,2026-06-10,EMP-0637,Jefatura / Coordinación,0
+P-01806,2,2026-06-10,2026-06-12,EMP-0352,Profesional / Analista / Consultor,0
+P-01807,1,2026-06-10,2026-06-10,EMP-0912,Jefatura / Coordinación,0
+P-01808,1,2026-06-10,2026-06-10,EMP-0521,Profesional / Analista / Consultor,0
+P-01809,1,2026-06-10,2026-06-10,EMP-0026,Sin dato,0
+P-01810,1,2026-06-10,2026-06-10,EMP-0085,Dirección / Gerencia,0
+P-01811,1,2026-06-10,2026-06-10,EMP-1610,Profesional / Analista / Consultor,0
+P-01812,1,2026-06-10,2026-06-10,EMP-1611,Dirección / Gerencia,0
+P-01813,1,2026-06-10,2026-06-10,EMP-1612,Dirección / Gerencia,0
+P-01814,1,2026-06-10,2026-06-10,EMP-0893,Otro,0
+P-01815,2,2026-06-10,2026-07-28,EMP-0974,Dirección / Gerencia,0
+P-01816,1,2026-06-10,2026-06-10,EMP-1000,Dirección / Gerencia,0
+P-01817,1,2026-06-10,2026-06-10,EMP-1613,Dirección / Gerencia,0
+P-01818,1,2026-06-10,2026-06-10,EMP-0634,Profesional / Analista / Consultor,0
+P-01819,1,2026-06-10,2026-06-10,EMP-0156,Jefatura / Coordinación,0
+P-01820,1,2026-06-10,2026-06-10,EMP-0318,Otro,0
+P-01821,1,2026-06-10,2026-06-10,EMP-0217,Jefatura / Coordinación,0
+P-01822,1,2026-06-10,2026-06-10,EMP-0637,Profesional / Analista / Consultor,0
+P-01823,1,2026-06-10,2026-06-10,EMP-0912,Jefatura / Coordinación,1
+P-01824,1,2026-06-10,2026-06-10,EMP-0525,Sin dato,0
+P-01825,1,2026-06-10,2026-06-10,EMP-0525,Sin dato,0
+P-01826,1,2026-06-10,2026-06-10,EMP-0026,Sin dato,1
+P-01827,1,2026-06-12,2026-06-12,EMP-0077,Sin dato,0
+P-01828,1,2026-06-12,2026-06-12,EMP-0352,Dirección / Gerencia,1
+P-01829,1,2026-06-12,2026-06-12,EMP-0075,Dirección / Gerencia,0
+P-01830,3,2026-06-12,2026-09-23,EMP-0436,Dirección / Gerencia,0
+P-01831,1,2026-06-12,2026-06-12,EMP-0888,Profesional / Analista / Consultor,0
+P-01832,1,2026-06-12,2026-06-12,EMP-0278,Profesional / Analista / Consultor,0
+P-01833,1,2026-06-12,2026-06-12,EMP-0120,Dirección / Gerencia,0
+P-01834,2,2026-06-12,2026-08-27,EMP-0122,Otro,0
+P-01835,1,2026-06-12,2026-06-12,EMP-0415,Profesional / Analista / Consultor,0
+P-01836,1,2026-06-12,2026-06-12,EMP-0105,Jefatura / Coordinación,1
+P-01837,2,2026-06-12,2026-07-23,EMP-0862,Dirección / Gerencia,1
+P-01838,1,2026-06-12,2026-06-12,EMP-0011,Dirección / Gerencia,0
+P-01839,1,2026-06-12,2026-06-12,EMP-0217,Profesional / Analista / Consultor,0
+P-01840,2,2026-06-12,2026-08-27,EMP-0112,Dirección / Gerencia,0
+P-01841,1,2026-06-12,2026-06-12,EMP-0277,Profesional / Analista / Consultor,0
+P-01842,1,2026-06-12,2026-06-12,EMP-0669,Alta dirección (C-level / VP),0
+P-01843,1,2026-06-12,2026-06-12,EMP-0901,Dirección / Gerencia,0
+P-01844,1,2026-06-12,2026-06-12,EMP-0832,Sin dato,0
+P-01845,1,2026-06-12,2026-06-12,EMP-0352,Dirección / Gerencia,0
+P-01846,1,2026-06-12,2026-06-12,EMP-0120,Jefatura / Coordinación,2
+P-01847,1,2026-06-12,2026-06-12,EMP-0352,Otro,0
+P-01848,1,2026-06-12,2026-06-12,EMP-1614,Otro,0
+P-01849,1,2026-06-12,2026-06-12,EMP-0355,Dirección / Gerencia,0
+P-01850,1,2026-06-12,2026-06-12,EMP-0849,Otro,0
+P-01851,1,2026-06-12,2026-06-12,EMP-0259,Dirección / Gerencia,0
+P-01852,1,2026-06-12,2026-06-12,EMP-0011,Dirección / Gerencia,0
+P-01853,1,2026-06-12,2026-06-12,EMP-0352,Dirección / Gerencia,0
+P-01854,1,2026-06-12,2026-06-12,EMP-0352,Dirección / Gerencia,0
+P-01855,2,2026-06-12,2026-07-28,EMP-0352,Dirección / Gerencia,0
+P-01856,4,2026-06-12,2026-07-28,EMP-0352,Dirección / Gerencia,0
+P-01857,1,2026-06-12,2026-06-12,EMP-0352,Profesional / Analista / Consultor,0
+P-01858,1,2026-06-12,2026-06-12,EMP-0214,Profesional / Analista / Consultor,0
+P-01859,2,2026-06-12,2026-08-18,EMP-0703,Dirección / Gerencia,0
+P-01860,1,2026-06-12,2026-06-12,EMP-0703,Jefatura / Coordinación,0
+P-01861,4,2026-06-12,2026-07-23,EMP-0061,Dirección / Gerencia,0
+P-01862,3,2026-06-12,2026-08-27,EMP-0097,Profesional / Analista / Consultor,0
+P-01863,1,2026-06-12,2026-06-12,EMP-0352,Jefatura / Coordinación,0
+P-01864,1,2026-06-12,2026-06-12,EMP-0352,Jefatura / Coordinación,0
+P-01865,1,2026-06-12,2026-06-12,EMP-0352,Jefatura / Coordinación,0
+P-01866,1,2026-06-12,2026-06-12,EMP-0352,Profesional / Analista / Consultor,0
+P-01867,1,2026-06-12,2026-06-12,EMP-0352,Dirección / Gerencia,0
+P-01868,1,2026-06-12,2026-06-12,EMP-0352,Jefatura / Coordinación,0
+P-01869,1,2026-06-12,2026-06-12,EMP-0214,Jefatura / Coordinación,0
+P-01870,1,2026-06-12,2026-06-12,EMP-0277,Profesional / Analista / Consultor,0
+P-01871,1,2026-06-12,2026-06-12,EMP-0277,Jefatura / Coordinación,0
+P-01872,1,2026-06-12,2026-06-12,EMP-0669,Jefatura / Coordinación,0
+P-01873,2,2026-06-18,2026-09-16,EMP-0832,Dirección / Gerencia,0
+P-01874,1,2026-06-18,2026-06-18,EMP-0888,Dirección / Gerencia,0
+P-01875,1,2026-06-18,2026-06-18,EMP-0210,Otro,0
+P-01876,2,2026-06-18,2026-09-02,EMP-0197,Dirección / Gerencia,0
+P-01877,1,2026-06-18,2026-06-18,EMP-1615,Otro,0
+P-01878,1,2026-06-18,2026-06-18,EMP-1616,Dirección / Gerencia,0
+P-01879,1,2026-06-18,2026-06-18,EMP-1617,Profesional / Analista / Consultor,0
+P-01880,1,2026-06-18,2026-06-18,EMP-0907,Alta dirección (C-level / VP),0
+P-01881,2,2026-06-18,2026-09-16,EMP-0289,Jefatura / Coordinación,0
+P-01882,1,2026-06-18,2026-06-18,EMP-1618,Dirección / Gerencia,0
+P-01883,1,2026-06-18,2026-06-18,EMP-0210,Jefatura / Coordinación,0
+P-01884,1,2026-06-18,2026-06-18,EMP-0197,Dirección / Gerencia,0
+P-01885,1,2026-06-24,2026-06-24,EMP-0378,Alta dirección (C-level / VP),1
+P-01886,1,2026-06-24,2026-06-24,EMP-0578,Profesional / Analista / Consultor,0
+P-01887,1,2026-06-24,2026-06-24,EMP-0816,Profesional / Analista / Consultor,0
+P-01888,2,2026-06-24,2026-07-23,EMP-0205,Profesional / Analista / Consultor,0
+P-01889,1,2026-06-24,2026-06-24,EMP-0120,Jefatura / Coordinación,0
+P-01890,2,2026-06-24,2026-09-25,EMP-0495,Jefatura / Coordinación,1
+P-01891,1,2026-06-24,2026-06-24,EMP-0352,Jefatura / Coordinación,0
+P-01892,2,2026-06-24,2026-07-28,EMP-0562,Profesional / Analista / Consultor,0
+P-01893,1,2026-06-24,2026-06-24,EMP-0131,Jefatura / Coordinación,1
+P-01894,1,2026-06-24,2026-06-24,EMP-0506,Profesional / Analista / Consultor,0
+P-01895,2,2026-06-24,2026-09-23,EMP-0360,Jefatura / Coordinación,1
+P-01896,1,2026-06-24,2026-06-24,EMP-0252,Profesional / Analista / Consultor,0
+P-01897,1,2026-06-24,2026-06-24,EMP-0531,Profesional / Analista / Consultor,0
+P-01898,1,2026-06-24,2026-06-24,EMP-1619,Jefatura / Coordinación,0
+P-01899,1,2026-06-24,2026-06-24,EMP-0360,Jefatura / Coordinación,0
+P-01900,1,2026-06-24,2026-06-24,EMP-0277,Dirección / Gerencia,0
+P-01901,1,2026-07-16,2026-07-16,EMP-0862,Dirección / Gerencia,0
+P-01902,1,2026-07-16,2026-07-16,EMP-0783,Jefatura / Coordinación,0
+P-01903,1,2026-07-16,2026-07-16,EMP-0637,Dirección / Gerencia,0
+P-01904,1,2026-07-16,2026-07-16,EMP-0260,Estudiante / Practicante,0
+P-01905,1,2026-07-16,2026-07-16,EMP-0901,Profesional / Analista / Consultor,0
+P-01906,1,2026-07-16,2026-07-16,EMP-0246,Dirección / Gerencia,0
+P-01907,1,2026-07-16,2026-07-16,EMP-0052,Jefatura / Coordinación,0
+P-01908,1,2026-07-16,2026-07-16,EMP-0327,Profesional / Analista / Consultor,0
+P-01909,2,2026-07-16,2026-07-28,EMP-0156,Jefatura / Coordinación,0
+P-01910,1,2026-07-16,2026-07-16,EMP-0482,Sin dato,0
+P-01911,1,2026-07-16,2026-07-16,EMP-0064,Profesional / Analista / Consultor,0
+P-01912,2,2026-07-16,2026-07-28,EMP-0078,Jefatura / Coordinación,0
+P-01913,2,2026-07-16,2026-07-28,EMP-0207,Jefatura / Coordinación,0
+P-01914,1,2026-07-16,2026-07-16,EMP-0862,Dirección / Gerencia,0
+P-01915,1,2026-07-16,2026-07-16,EMP-0876,Jefatura / Coordinación,0
+P-01916,1,2026-07-16,2026-07-16,EMP-0338,Dirección / Gerencia,0
+P-01917,1,2026-07-16,2026-07-16,EMP-0789,Dirección / Gerencia,0
+P-01918,1,2026-07-16,2026-07-16,EMP-0361,Dirección / Gerencia,0
+P-01919,1,2026-07-23,2026-07-23,EMP-0118,Otro,0
+P-01920,1,2026-07-23,2026-07-23,EMP-0289,Jefatura / Coordinación,0
+P-01921,1,2026-07-23,2026-07-23,EMP-0172,Profesional / Analista / Consultor,0
+P-01922,1,2026-07-23,2026-07-23,EMP-0338,Profesional / Analista / Consultor,0
+P-01923,1,2026-07-23,2026-07-23,EMP-0245,Otro,0
+P-01924,2,2026-07-23,2026-09-25,EMP-0124,Jefatura / Coordinación,1
+P-01925,1,2026-07-23,2026-07-23,EMP-0121,Jefatura / Coordinación,0
+P-01926,2,2026-07-23,2026-07-28,EMP-0496,Profesional / Analista / Consultor,0
+P-01927,2,2026-07-23,2026-08-27,EMP-0322,Dirección / Gerencia,1
+P-01928,1,2026-07-23,2026-07-23,EMP-0559,Dirección / Gerencia,2
+P-01929,1,2026-07-23,2026-07-23,EMP-0042,Alta dirección (C-level / VP),0
+P-01930,1,2026-07-23,2026-07-23,EMP-0855,Dirección / Gerencia,0
+P-01931,1,2026-07-23,2026-07-23,EMP-0445,Jefatura / Coordinación,0
+P-01932,1,2026-07-23,2026-07-23,EMP-0561,Otro,0
+P-01933,1,2026-07-23,2026-07-23,EMP-0487,Otro,0
+P-01934,1,2026-07-23,2026-07-23,EMP-1620,Profesional / Analista / Consultor,0
+P-01935,2,2026-07-23,2026-07-28,EMP-1621,Alta dirección (C-level / VP),0
+P-01936,1,2026-07-23,2026-07-23,EMP-1622,Profesional / Analista / Consultor,0
+P-01937,1,2026-07-23,2026-07-23,EMP-1623,Jefatura / Coordinación,0
+P-01938,1,2026-07-23,2026-07-23,EMP-1624,Dirección / Gerencia,0
+P-01939,1,2026-07-23,2026-07-23,EMP-0613,Profesional / Analista / Consultor,0
+P-01940,1,2026-07-23,2026-07-23,EMP-0613,Sin dato,0
+P-01941,1,2026-07-23,2026-07-23,EMP-1625,Alta dirección (C-level / VP),0
+P-01942,1,2026-07-23,2026-07-23,EMP-1626,Dirección / Gerencia,0
+P-01943,1,2026-07-23,2026-07-23,EMP-1026,Dirección / Gerencia,0
+P-01944,1,2026-07-23,2026-07-23,EMP-1627,Profesional / Analista / Consultor,0
+P-01945,1,2026-07-23,2026-07-23,EMP-1628,Jefatura / Coordinación,0
+P-01946,1,2026-07-23,2026-07-23,EMP-1629,Jefatura / Coordinación,0
+P-01947,1,2026-07-23,2026-07-23,EMP-1630,Otro,0
+P-01948,1,2026-07-23,2026-07-23,EMP-1631,Jefatura / Coordinación,0
+P-01949,1,2026-07-23,2026-07-23,EMP-1632,Alta dirección (C-level / VP),0
+P-01950,1,2026-07-23,2026-07-23,EMP-1633,Alta dirección (C-level / VP),0
+P-01951,1,2026-07-23,2026-07-23,EMP-1634,Otro,0
+P-01952,1,2026-07-23,2026-07-23,EMP-1635,Dirección / Gerencia,0
+P-01953,2,2026-07-23,2026-09-23,EMP-1636,Alta dirección (C-level / VP),0
+P-01954,1,2026-07-23,2026-07-23,EMP-1637,Dirección / Gerencia,0
+P-01955,1,2026-07-23,2026-07-23,EMP-1638,Profesional / Analista / Consultor,0
+P-01956,1,2026-07-23,2026-07-23,EMP-1639,Profesional / Analista / Consultor,0
+P-01957,1,2026-07-23,2026-07-23,EMP-0118,Jefatura / Coordinación,0
+P-01958,1,2026-07-23,2026-07-23,EMP-0002,Jefatura / Coordinación,0
+P-01959,1,2026-07-23,2026-07-23,EMP-0172,Profesional / Analista / Consultor,0
+P-01960,1,2026-07-23,2026-07-23,EMP-1623,Jefatura / Coordinación,0
+P-01961,1,2026-07-23,2026-07-23,EMP-1623,Jefatura / Coordinación,0
+P-01962,1,2026-07-23,2026-07-23,EMP-1623,Jefatura / Coordinación,0
+P-01963,1,2026-07-23,2026-07-23,EMP-1623,Jefatura / Coordinación,0
+P-01964,1,2026-07-23,2026-07-23,EMP-1623,Dirección / Gerencia,0
+P-01965,1,2026-07-23,2026-07-23,EMP-1623,Dirección / Gerencia,0
+P-01966,1,2026-07-23,2026-07-23,EMP-1624,Jefatura / Coordinación,0
+P-01967,2,2026-07-23,2026-09-16,EMP-0124,Dirección / Gerencia,1
+P-01968,1,2026-07-23,2026-07-23,EMP-0124,Dirección / Gerencia,0
+P-01969,1,2026-07-23,2026-07-23,EMP-1630,Dirección / Gerencia,0
+P-01970,1,2026-07-23,2026-07-23,EMP-0042,Alta dirección (C-level / VP),0
+P-01971,1,2026-07-23,2026-07-23,EMP-0042,Jefatura / Coordinación,0
+P-01972,1,2026-07-23,2026-07-23,EMP-0269,Profesional / Analista / Consultor,0
+P-01973,1,2026-07-23,2026-07-23,EMP-0118,Jefatura / Coordinación,0
+P-01974,1,2026-07-23,2026-07-23,EMP-1640,Profesional / Analista / Consultor,0
+P-01975,1,2026-07-23,2026-07-23,EMP-0559,Otro,0
+P-01976,1,2026-07-23,2026-07-23,EMP-1636,Profesional / Analista / Consultor,0
+P-01977,1,2026-07-23,2026-07-23,EMP-1638,Otro,0
+P-01978,1,2026-07-28,2026-07-28,EMP-0002,Alta dirección (C-level / VP),0
+P-01979,1,2026-07-28,2026-07-28,EMP-0035,Dirección / Gerencia,0
+P-01980,1,2026-07-28,2026-07-28,EMP-0035,Dirección / Gerencia,0
+P-01981,1,2026-07-28,2026-07-28,EMP-1641,Dirección / Gerencia,0
+P-01982,1,2026-07-28,2026-07-28,EMP-1641,Dirección / Gerencia,0
+P-01983,1,2026-07-28,2026-07-28,EMP-0044,Dirección / Gerencia,1
+P-01984,3,2026-07-28,2026-08-27,EMP-0044,Dirección / Gerencia,0
+P-01985,2,2026-07-28,2026-08-27,EMP-0044,Dirección / Gerencia,0
+P-01986,1,2026-07-28,2026-07-28,EMP-0044,Profesional / Analista / Consultor,0
+P-01987,1,2026-07-28,2026-07-28,EMP-0044,Jefatura / Coordinación,0
+P-01988,1,2026-07-28,2026-07-28,EMP-0046,Dirección / Gerencia,0
+P-01989,1,2026-07-28,2026-07-28,EMP-0049,Alta dirección (C-level / VP),0
+P-01990,1,2026-07-28,2026-07-28,EMP-0049,Alta dirección (C-level / VP),0
+P-01991,1,2026-07-28,2026-07-28,EMP-0049,Dirección / Gerencia,0
+P-01992,1,2026-07-28,2026-07-28,EMP-0049,Profesional / Analista / Consultor,0
+P-01993,1,2026-07-28,2026-07-28,EMP-0049,Profesional / Analista / Consultor,0
+P-01994,1,2026-07-28,2026-07-28,EMP-0049,Profesional / Analista / Consultor,0
+P-01995,1,2026-07-28,2026-07-28,EMP-0050,Dirección / Gerencia,0
+P-01996,1,2026-07-28,2026-07-28,EMP-0639,Profesional / Analista / Consultor,0
+P-01997,1,2026-07-28,2026-07-28,EMP-0639,Dirección / Gerencia,0
+P-01998,1,2026-07-28,2026-07-28,EMP-0053,Dirección / Gerencia,0
+P-01999,1,2026-07-28,2026-07-28,EMP-0055,Dirección / Gerencia,0
+P-02000,2,2026-07-28,2026-08-19,EMP-0644,Profesional / Analista / Consultor,0
+P-02001,1,2026-07-28,2026-07-28,EMP-0644,Profesional / Analista / Consultor,0
+P-02002,1,2026-07-28,2026-07-28,EMP-0061,Profesional / Analista / Consultor,0
+P-02003,1,2026-07-28,2026-07-28,EMP-0051,Otro,0
+P-02004,1,2026-07-28,2026-07-28,EMP-0051,Otro,0
+P-02005,1,2026-07-28,2026-07-28,EMP-0064,Alta dirección (C-level / VP),1
+P-02006,1,2026-07-28,2026-07-28,EMP-0064,Dirección / Gerencia,0
+P-02007,1,2026-07-28,2026-07-28,EMP-0064,Jefatura / Coordinación,0
+P-02008,1,2026-07-28,2026-07-28,EMP-0066,Dirección / Gerencia,0
+P-02009,1,2026-07-28,2026-07-28,EMP-0977,Alta dirección (C-level / VP),0
+P-02010,1,2026-07-28,2026-07-28,EMP-0093,Dirección / Gerencia,0
+P-02011,1,2026-07-28,2026-07-28,EMP-0118,Profesional / Analista / Consultor,0
+P-02012,1,2026-07-28,2026-07-28,EMP-0853,Dirección / Gerencia,0
+P-02013,1,2026-07-28,2026-07-28,EMP-0122,Dirección / Gerencia,0
+P-02014,1,2026-07-28,2026-07-28,EMP-0122,Dirección / Gerencia,0
+P-02015,1,2026-07-28,2026-07-28,EMP-0130,Jefatura / Coordinación,0
+P-02016,1,2026-07-28,2026-07-28,EMP-0132,Profesional / Analista / Consultor,0
+P-02017,1,2026-07-28,2026-07-28,EMP-0855,Dirección / Gerencia,0
+P-02018,1,2026-07-28,2026-07-28,EMP-0978,Jefatura / Coordinación,0
+P-02019,1,2026-07-28,2026-07-28,EMP-1643,Dirección / Gerencia,0
+P-02020,1,2026-07-28,2026-07-28,EMP-0156,Alta dirección (C-level / VP),3
+P-02021,1,2026-07-28,2026-07-28,EMP-0156,Jefatura / Coordinación,0
+P-02022,1,2026-07-28,2026-07-28,EMP-0782,Jefatura / Coordinación,0
+P-02023,1,2026-07-28,2026-07-28,EMP-0157,Profesional / Analista / Consultor,0
+P-02024,1,2026-07-28,2026-07-28,EMP-0157,Jefatura / Coordinación,0
+P-02025,1,2026-07-28,2026-07-28,EMP-0091,Jefatura / Coordinación,0
+P-02026,1,2026-07-28,2026-07-28,EMP-0091,Profesional / Analista / Consultor,0
+P-02027,1,2026-07-28,2026-07-28,EMP-0091,Profesional / Analista / Consultor,0
+P-02028,1,2026-07-28,2026-07-28,EMP-0091,Profesional / Analista / Consultor,0
+P-02029,1,2026-07-28,2026-07-28,EMP-0091,Profesional / Analista / Consultor,0
+P-02030,1,2026-07-28,2026-07-28,EMP-0042,Profesional / Analista / Consultor,0
+P-02031,2,2026-07-28,2026-10-27,EMP-0168,Profesional / Analista / Consultor,0
+P-02032,1,2026-07-28,2026-07-28,EMP-0867,Dirección / Gerencia,0
+P-02033,1,2026-07-28,2026-07-28,EMP-0496,Jefatura / Coordinación,0
+P-02034,1,2026-07-28,2026-07-28,EMP-1439,Profesional / Analista / Consultor,0
+P-02035,1,2026-07-28,2026-07-28,EMP-0179,Profesional / Analista / Consultor,0
+P-02036,1,2026-07-28,2026-07-28,EMP-0179,Profesional / Analista / Consultor,0
+P-02037,1,2026-07-28,2026-07-28,EMP-1645,Alta dirección (C-level / VP),0
+P-02038,1,2026-07-28,2026-07-28,EMP-0180,Dirección / Gerencia,0
+P-02039,1,2026-07-28,2026-07-28,EMP-0181,Dirección / Gerencia,0
+P-02040,1,2026-07-28,2026-07-28,EMP-1646,Dirección / Gerencia,0
+P-02041,1,2026-07-28,2026-07-28,EMP-1647,Dirección / Gerencia,0
+P-02042,1,2026-07-28,2026-07-28,EMP-0190,Dirección / Gerencia,0
+P-02043,1,2026-07-28,2026-07-28,EMP-0190,Dirección / Gerencia,0
+P-02044,1,2026-07-28,2026-07-28,EMP-0190,Dirección / Gerencia,0
+P-02045,1,2026-07-28,2026-07-28,EMP-0190,Alta dirección (C-level / VP),0
+P-02046,1,2026-07-28,2026-07-28,EMP-0201,Dirección / Gerencia,0
+P-02047,1,2026-07-28,2026-07-28,EMP-0201,Profesional / Analista / Consultor,0
+P-02048,1,2026-07-28,2026-07-28,EMP-1648,Alta dirección (C-level / VP),0
+P-02049,1,2026-07-28,2026-07-28,EMP-0206,Profesional / Analista / Consultor,0
+P-02050,1,2026-07-28,2026-07-28,EMP-0611,Jefatura / Coordinación,0
+P-02051,1,2026-07-28,2026-07-28,EMP-0220,Dirección / Gerencia,0
+P-02052,1,2026-07-28,2026-07-28,EMP-0233,Jefatura / Coordinación,0
+P-02053,1,2026-07-28,2026-07-28,EMP-0237,Dirección / Gerencia,1
+P-02054,1,2026-07-28,2026-07-28,EMP-1440,Dirección / Gerencia,0
+P-02055,1,2026-07-28,2026-07-28,EMP-0261,Dirección / Gerencia,0
+P-02056,1,2026-07-28,2026-07-28,EMP-1650,Alta dirección (C-level / VP),0
+P-02057,1,2026-07-28,2026-07-28,EMP-0278,Profesional / Analista / Consultor,0
+P-02058,2,2026-07-28,2026-08-27,EMP-0278,Profesional / Analista / Consultor,0
+P-02059,1,2026-07-28,2026-07-28,EMP-0278,Alta dirección (C-level / VP),0
+P-02060,1,2026-07-28,2026-07-28,EMP-0854,Jefatura / Coordinación,0
+P-02061,1,2026-07-28,2026-07-28,EMP-0292,Dirección / Gerencia,0
+P-02062,1,2026-07-28,2026-07-28,EMP-0294,Profesional / Analista / Consultor,0
+P-02063,1,2026-07-28,2026-07-28,EMP-0294,Dirección / Gerencia,0
+P-02064,1,2026-07-28,2026-07-28,EMP-0294,Jefatura / Coordinación,0
+P-02065,1,2026-07-28,2026-07-28,EMP-0295,Profesional / Analista / Consultor,0
+P-02066,1,2026-07-28,2026-07-28,EMP-0295,Dirección / Gerencia,0
+P-02067,1,2026-07-28,2026-07-28,EMP-1651,Profesional / Analista / Consultor,0
+P-02068,1,2026-07-28,2026-07-28,EMP-0613,Sin dato,0
+P-02069,1,2026-07-28,2026-07-28,EMP-0613,Profesional / Analista / Consultor,0
+P-02070,1,2026-07-28,2026-07-28,EMP-0951,Alta dirección (C-level / VP),0
+P-02071,1,2026-07-28,2026-07-28,EMP-0613,Sin dato,0
+P-02072,1,2026-07-28,2026-07-28,EMP-0613,Profesional / Analista / Consultor,0
+P-02073,1,2026-07-28,2026-07-28,EMP-0613,Profesional / Analista / Consultor,0
+P-02074,1,2026-07-28,2026-07-28,EMP-0640,Profesional / Analista / Consultor,0
+P-02075,1,2026-07-28,2026-07-28,EMP-0328,Dirección / Gerencia,0
+P-02076,1,2026-07-28,2026-07-28,EMP-0342,Dirección / Gerencia,0
+P-02077,1,2026-07-28,2026-07-28,EMP-0155,Jefatura / Coordinación,0
+P-02078,1,2026-07-28,2026-07-28,EMP-0155,Otro,0
+P-02079,1,2026-07-28,2026-07-28,EMP-0619,Profesional / Analista / Consultor,0
+P-02080,1,2026-07-28,2026-07-28,EMP-0352,Dirección / Gerencia,0
+P-02081,1,2026-07-28,2026-07-28,EMP-0352,Profesional / Analista / Consultor,0
+P-02082,1,2026-07-28,2026-07-28,EMP-0355,Alta dirección (C-level / VP),0
+P-02083,1,2026-07-28,2026-07-28,EMP-0355,Alta dirección (C-level / VP),0
+P-02084,1,2026-07-28,2026-07-28,EMP-0355,Jefatura / Coordinación,1
+P-02085,1,2026-07-28,2026-07-28,EMP-1652,Jefatura / Coordinación,0
+P-02086,2,2026-07-28,2026-09-29,EMP-1473,Dirección / Gerencia,0
+P-02087,1,2026-07-28,2026-07-28,EMP-0358,Dirección / Gerencia,0
+P-02088,1,2026-07-28,2026-07-28,EMP-0372,Jefatura / Coordinación,0
+P-02089,1,2026-07-28,2026-07-28,EMP-0377,Dirección / Gerencia,0
+P-02090,1,2026-07-28,2026-07-28,EMP-0379,Otro,0
+P-02091,1,2026-07-28,2026-07-28,EMP-0379,Otro,0
+P-02092,1,2026-07-28,2026-07-28,EMP-1654,Jefatura / Coordinación,0
+P-02093,1,2026-07-28,2026-07-28,EMP-1608,Profesional / Analista / Consultor,0
+P-02094,1,2026-07-28,2026-07-28,EMP-0550,Dirección / Gerencia,0
+P-02095,1,2026-07-28,2026-07-28,EMP-0550,Dirección / Gerencia,0
+P-02096,1,2026-07-28,2026-07-28,EMP-0396,Profesional / Analista / Consultor,0
+P-02097,1,2026-07-28,2026-07-28,EMP-0397,Jefatura / Coordinación,0
+P-02098,1,2026-07-28,2026-07-28,EMP-1656,Dirección / Gerencia,0
+P-02099,1,2026-07-28,2026-07-28,EMP-0409,Profesional / Analista / Consultor,0
+P-02100,1,2026-07-28,2026-07-28,EMP-1657,Dirección / Gerencia,0
+P-02101,1,2026-07-28,2026-07-28,EMP-0681,Alta dirección (C-level / VP),0
+P-02102,1,2026-07-28,2026-07-28,EMP-0415,Jefatura / Coordinación,0
+P-02103,1,2026-07-28,2026-07-28,EMP-0415,Dirección / Gerencia,0
+P-02104,1,2026-07-28,2026-07-28,EMP-1623,Dirección / Gerencia,0
+P-02105,2,2026-07-28,2026-08-27,EMP-1497,Profesional / Analista / Consultor,0
+P-02106,1,2026-07-28,2026-07-28,EMP-0279,Profesional / Analista / Consultor,0
+P-02107,1,2026-07-28,2026-07-28,EMP-1658,Jefatura / Coordinación,0
+P-02108,1,2026-07-28,2026-07-28,EMP-0440,Dirección / Gerencia,0
+P-02109,1,2026-07-28,2026-07-28,EMP-0440,Dirección / Gerencia,0
+P-02110,1,2026-07-28,2026-07-28,EMP-0440,Profesional / Analista / Consultor,0
+P-02111,1,2026-07-28,2026-07-28,EMP-0441,Jefatura / Coordinación,1
+P-02112,1,2026-07-28,2026-07-28,EMP-0445,Jefatura / Coordinación,0
+P-02113,1,2026-07-28,2026-07-28,EMP-0453,Dirección / Gerencia,0
+P-02114,1,2026-07-28,2026-07-28,EMP-0453,Dirección / Gerencia,0
+P-02115,1,2026-07-28,2026-07-28,EMP-0453,Dirección / Gerencia,0
+P-02116,1,2026-07-28,2026-07-28,EMP-0453,Jefatura / Coordinación,0
+P-02117,1,2026-07-28,2026-07-28,EMP-0459,Dirección / Gerencia,0
+P-02118,1,2026-07-28,2026-07-28,EMP-0459,Jefatura / Coordinación,0
+P-02119,1,2026-07-28,2026-07-28,EMP-0476,Profesional / Analista / Consultor,0
+P-02120,1,2026-07-28,2026-07-28,EMP-0476,Profesional / Analista / Consultor,0
+P-02121,1,2026-07-28,2026-07-28,EMP-0476,Dirección / Gerencia,0
+P-02122,1,2026-07-28,2026-07-28,EMP-0476,Jefatura / Coordinación,0
+P-02123,1,2026-07-28,2026-07-28,EMP-0483,Profesional / Analista / Consultor,0
+P-02124,1,2026-07-28,2026-07-28,EMP-0484,Dirección / Gerencia,0
+P-02125,1,2026-07-28,2026-07-28,EMP-0971,Dirección / Gerencia,0
+P-02126,1,2026-07-28,2026-07-28,EMP-0525,Jefatura / Coordinación,0
+P-02127,1,2026-07-28,2026-07-28,EMP-0489,Jefatura / Coordinación,0
+P-02128,1,2026-07-28,2026-07-28,EMP-0489,Jefatura / Coordinación,0
+P-02129,1,2026-07-28,2026-07-28,EMP-0489,Jefatura / Coordinación,1
+P-02130,1,2026-07-28,2026-07-28,EMP-0489,Jefatura / Coordinación,0
+P-02131,1,2026-07-28,2026-07-28,EMP-0496,Alta dirección (C-level / VP),0
+P-02132,1,2026-07-28,2026-07-28,EMP-0501,Profesional / Analista / Consultor,0
+P-02133,1,2026-07-28,2026-07-28,EMP-0501,Jefatura / Coordinación,0
+P-02134,1,2026-07-28,2026-07-28,EMP-0504,Dirección / Gerencia,0
+P-02135,1,2026-07-28,2026-07-28,EMP-0504,Jefatura / Coordinación,0
+P-02136,1,2026-07-28,2026-07-28,EMP-0828,Jefatura / Coordinación,0
+P-02137,1,2026-07-28,2026-07-28,EMP-0738,Profesional / Analista / Consultor,0
+P-02138,1,2026-07-28,2026-07-28,EMP-0519,Dirección / Gerencia,0
+P-02139,2,2026-07-28,2026-08-27,EMP-0519,Dirección / Gerencia,0
+P-02140,2,2026-07-28,2026-09-02,EMP-0519,Jefatura / Coordinación,1
+P-02141,1,2026-07-28,2026-07-28,EMP-0519,Jefatura / Coordinación,0
+P-02142,1,2026-07-28,2026-07-28,EMP-0523,Jefatura / Coordinación,0
+P-02143,1,2026-07-28,2026-07-28,EMP-0523,Jefatura / Coordinación,0
+P-02144,1,2026-07-28,2026-07-28,EMP-0876,Dirección / Gerencia,1
+P-02145,1,2026-07-28,2026-07-28,EMP-1023,Profesional / Analista / Consultor,0
+P-02146,2,2026-07-28,2026-08-27,EMP-0530,Otro,0
+P-02147,1,2026-07-28,2026-07-28,EMP-0532,Jefatura / Coordinación,0
+P-02148,1,2026-07-28,2026-07-28,EMP-0532,Jefatura / Coordinación,0
+P-02149,1,2026-07-28,2026-07-28,EMP-0862,Dirección / Gerencia,0
+P-02150,1,2026-07-28,2026-07-28,EMP-0862,Dirección / Gerencia,0
+P-02151,1,2026-07-28,2026-07-28,EMP-1659,Dirección / Gerencia,0
+P-02152,1,2026-07-28,2026-07-28,EMP-1660,Profesional / Analista / Consultor,0
+P-02153,1,2026-07-28,2026-07-28,EMP-0560,Profesional / Analista / Consultor,0
+P-02154,1,2026-07-28,2026-07-28,EMP-0561,Profesional / Analista / Consultor,0
+P-02155,1,2026-07-28,2026-07-28,EMP-0561,Dirección / Gerencia,0
+P-02156,2,2026-07-28,2026-08-18,EMP-0562,Dirección / Gerencia,0
+P-02157,1,2026-07-28,2026-07-28,EMP-0567,Dirección / Gerencia,0
+P-02158,1,2026-07-28,2026-07-28,EMP-0832,Profesional / Analista / Consultor,1
+P-02159,1,2026-07-28,2026-07-28,EMP-1661,Dirección / Gerencia,0
+P-02160,1,2026-07-28,2026-07-28,EMP-0578,Dirección / Gerencia,0
+P-02161,1,2026-07-28,2026-07-28,SIN-EMPRESA,Sin dato,0
+P-02162,1,2026-07-28,2026-07-28,SIN-EMPRESA,Sin dato,0
+P-02163,2,2026-07-28,2026-08-19,EMP-1662,Profesional / Analista / Consultor,1
+P-02164,1,2026-07-28,2026-07-28,EMP-1662,Otro,0
+P-02165,1,2026-07-28,2026-07-28,EMP-1663,Dirección / Gerencia,0
+P-02166,1,2026-07-28,2026-07-28,EMP-1664,Dirección / Gerencia,0
+P-02167,1,2026-07-28,2026-07-28,EMP-1011,Profesional / Analista / Consultor,0
+P-02168,1,2026-07-28,2026-07-28,EMP-0411,Dirección / Gerencia,0
+P-02169,1,2026-07-28,2026-07-28,EMP-1665,Dirección / Gerencia,0
+P-02170,1,2026-07-28,2026-07-28,EMP-1666,Jefatura / Coordinación,0
+P-02171,1,2026-07-28,2026-07-28,EMP-1666,Profesional / Analista / Consultor,0
+P-02172,1,2026-07-28,2026-07-28,EMP-1666,Profesional / Analista / Consultor,0
+P-02173,1,2026-07-28,2026-07-28,EMP-1666,Profesional / Analista / Consultor,0
+P-02174,1,2026-07-28,2026-07-28,EMP-1552,Otro,0
+P-02175,1,2026-07-28,2026-07-28,EMP-1020,Profesional / Analista / Consultor,0
+P-02176,1,2026-08-18,2026-08-18,EMP-0044,Profesional / Analista / Consultor,0
+P-02177,1,2026-08-18,2026-08-18,EMP-0259,Jefatura / Coordinación,0
+P-02178,1,2026-08-18,2026-08-18,EMP-0066,Dirección / Gerencia,0
+P-02179,1,2026-08-18,2026-08-18,EMP-0246,Alta dirección (C-level / VP),0
+P-02180,1,2026-08-18,2026-08-18,EMP-0484,Profesional / Analista / Consultor,0
+P-02181,1,2026-08-18,2026-08-18,EMP-0031,Dirección / Gerencia,0
+P-02182,1,2026-08-18,2026-08-18,EMP-0556,Profesional / Analista / Consultor,0
+P-02183,1,2026-08-18,2026-08-18,EMP-0247,Dirección / Gerencia,0
+P-02184,1,2026-08-18,2026-08-18,EMP-0107,Profesional / Analista / Consultor,0
+P-02185,1,2026-08-18,2026-08-18,EMP-0055,Sin dato,0
+P-02186,1,2026-08-18,2026-08-18,EMP-0574,Profesional / Analista / Consultor,0
+P-02187,1,2026-08-18,2026-08-18,EMP-0464,Jefatura / Coordinación,0
+P-02188,1,2026-08-18,2026-08-18,EMP-0120,Jefatura / Coordinación,0
+P-02189,1,2026-08-18,2026-08-18,EMP-0807,Dirección / Gerencia,0
+P-02190,3,2026-08-18,2026-08-27,EMP-0450,Dirección / Gerencia,1
+P-02191,1,2026-08-18,2026-08-18,EMP-1667,Jefatura / Coordinación,0
+P-02192,1,2026-08-18,2026-08-18,EMP-1668,Profesional / Analista / Consultor,0
+P-02193,1,2026-08-18,2026-08-18,EMP-1669,Jefatura / Coordinación,0
+P-02194,1,2026-08-18,2026-08-18,EMP-1670,Jefatura / Coordinación,0
+P-02195,1,2026-08-18,2026-08-18,EMP-1671,Profesional / Analista / Consultor,0
+P-02196,1,2026-08-18,2026-08-18,EMP-1672,Dirección / Gerencia,1
+P-02197,1,2026-08-18,2026-08-18,EMP-1552,Jefatura / Coordinación,1
+P-02198,1,2026-08-18,2026-08-18,EMP-1673,Jefatura / Coordinación,0
+P-02199,1,2026-08-18,2026-08-18,EMP-1515,Jefatura / Coordinación,0
+P-02200,1,2026-08-18,2026-08-18,EMP-1668,Jefatura / Coordinación,0
+P-02201,1,2026-08-18,2026-08-18,EMP-1667,Jefatura / Coordinación,0
+P-02202,1,2026-08-18,2026-08-18,EMP-0450,Profesional / Analista / Consultor,0
+P-02203,1,2026-08-18,2026-08-18,EMP-1674,Sin dato,0
+P-02204,1,2026-08-18,2026-08-18,EMP-1675,Sin dato,0
+P-02205,1,2026-08-18,2026-08-18,EMP-1676,Profesional / Analista / Consultor,0
+P-02206,2,2026-08-18,2026-08-19,EMP-1677,Profesional / Analista / Consultor,0
+P-02207,1,2026-08-18,2026-08-18,EMP-0613,Dirección / Gerencia,0
+P-02208,1,2026-08-18,2026-08-18,EMP-1667,Estudiante / Practicante,0
+P-02209,1,2026-08-18,2026-08-18,EMP-1678,Profesional / Analista / Consultor,0
+P-02210,1,2026-08-18,2026-08-18,EMP-1282,Jefatura / Coordinación,0
+P-02211,1,2026-08-18,2026-08-18,EMP-0531,Sin dato,0
+P-02212,1,2026-08-18,2026-08-18,EMP-0454,Jefatura / Coordinación,0
+P-02213,1,2026-08-18,2026-08-18,EMP-1679,Jefatura / Coordinación,0
+P-02214,1,2026-08-18,2026-08-18,EMP-0384,Jefatura / Coordinación,0
+P-02215,1,2026-08-18,2026-08-18,EMP-1680,Profesional / Analista / Consultor,1
+P-02216,1,2026-08-18,2026-08-18,EMP-1672,Jefatura / Coordinación,0
+P-02217,2,2026-08-18,2026-08-19,EMP-0574,Jefatura / Coordinación,0
+P-02218,1,2026-08-18,2026-08-18,EMP-1681,Jefatura / Coordinación,0
+P-02219,1,2026-08-18,2026-08-18,EMP-1682,Otro,0
+P-02220,1,2026-08-18,2026-08-18,EMP-1218,Jefatura / Coordinación,0
+P-02221,2,2026-08-18,2026-08-19,EMP-1683,Profesional / Analista / Consultor,0
+P-02222,1,2026-08-18,2026-08-18,EMP-1684,Jefatura / Coordinación,0
+P-02223,1,2026-08-18,2026-08-18,EMP-1285,Sin dato,0
+P-02224,1,2026-08-18,2026-08-18,EMP-1685,Jefatura / Coordinación,0
+P-02225,1,2026-08-18,2026-08-18,EMP-1686,Profesional / Analista / Consultor,0
+P-02226,1,2026-08-18,2026-08-18,EMP-0613,Otro,0
+P-02227,1,2026-08-18,2026-08-18,EMP-1687,Profesional / Analista / Consultor,0
+P-02228,1,2026-08-18,2026-08-18,EMP-0044,Profesional / Analista / Consultor,0
+P-02229,1,2026-08-18,2026-08-18,EMP-1670,Jefatura / Coordinación,0
+P-02230,1,2026-08-18,2026-08-18,EMP-1670,Jefatura / Coordinación,0
+P-02231,2,2026-08-18,2026-08-27,EMP-0066,Dirección / Gerencia,1
+P-02232,1,2026-08-18,2026-08-18,EMP-1688,Otro,0
+P-02233,1,2026-08-18,2026-08-18,EMP-1682,Jefatura / Coordinación,0
+P-02234,2,2026-08-18,2026-08-19,EMP-1669,Profesional / Analista / Consultor,0
+P-02235,1,2026-08-18,2026-08-18,EMP-0044,Profesional / Analista / Consultor,0
+P-02236,1,2026-08-18,2026-08-18,EMP-1682,Jefatura / Coordinación,0
+P-02237,1,2026-08-18,2026-08-18,EMP-1682,Profesional / Analista / Consultor,0
+P-02238,1,2026-08-18,2026-08-18,EMP-1682,Sin dato,0
+P-02239,1,2026-08-19,2026-08-19,EMP-0047,Jefatura / Coordinación,0
+P-02240,2,2026-08-19,2026-08-27,EMP-0259,Dirección / Gerencia,1
+P-02241,1,2026-08-19,2026-08-19,EMP-0123,Profesional / Analista / Consultor,1
+P-02242,1,2026-08-19,2026-08-19,EMP-0438,Dirección / Gerencia,0
+P-02243,1,2026-08-19,2026-08-19,EMP-0397,Jefatura / Coordinación,1
+P-02244,1,2026-08-19,2026-08-19,EMP-0044,Jefatura / Coordinación,0
+P-02245,1,2026-08-19,2026-08-19,EMP-1676,Profesional / Analista / Consultor,0
+P-02246,2,2026-08-19,2026-08-27,EMP-1689,Sin dato,0
+P-02247,1,2026-08-19,2026-08-19,EMP-1288,Jefatura / Coordinación,0
+P-02248,1,2026-08-19,2026-08-19,EMP-1691,Jefatura / Coordinación,0
+P-02249,1,2026-08-19,2026-08-19,EMP-1692,Dirección / Gerencia,0
+P-02250,1,2026-08-19,2026-08-19,EMP-1116,Profesional / Analista / Consultor,0
+P-02251,1,2026-08-19,2026-08-19,EMP-1171,Sin dato,0
+P-02252,1,2026-08-19,2026-08-19,EMP-1693,Jefatura / Coordinación,0
+P-02253,1,2026-08-19,2026-08-19,EMP-0531,Jefatura / Coordinación,0
+P-02254,1,2026-08-19,2026-08-19,EMP-1694,Profesional / Analista / Consultor,1
+P-02255,1,2026-08-19,2026-08-19,EMP-1695,Jefatura / Coordinación,0
+P-02256,1,2026-08-19,2026-08-19,EMP-0613,Dirección / Gerencia,0
+P-02257,1,2026-08-19,2026-08-19,EMP-0613,Sin dato,0
+P-02258,1,2026-08-19,2026-08-19,EMP-1696,Dirección / Gerencia,0
+P-02259,1,2026-08-19,2026-08-19,EMP-1104,Jefatura / Coordinación,0
+P-02260,2,2026-08-19,2026-08-27,EMP-1508,Sin dato,0
+P-02261,1,2026-08-19,2026-08-19,EMP-1697,Otro,0
+P-02262,1,2026-08-19,2026-08-19,EMP-1698,Jefatura / Coordinación,0
+P-02263,1,2026-08-19,2026-08-19,EMP-1699,Dirección / Gerencia,1
+P-02264,1,2026-08-19,2026-08-19,EMP-1700,Jefatura / Coordinación,0
+P-02265,1,2026-08-19,2026-08-19,EMP-1702,Sin dato,0
+P-02266,2,2026-08-19,2026-08-27,EMP-1703,Alta dirección (C-level / VP),0
+P-02267,1,2026-08-19,2026-08-19,EMP-1704,Dirección / Gerencia,0
+P-02268,1,2026-08-19,2026-08-19,EMP-1116,Profesional / Analista / Consultor,0
+P-02269,1,2026-08-19,2026-08-19,EMP-1676,Profesional / Analista / Consultor,0
+P-02270,1,2026-08-19,2026-08-19,EMP-1698,Jefatura / Coordinación,0
+P-02271,1,2026-08-19,2026-08-19,EMP-0124,Jefatura / Coordinación,0
+P-02272,1,2026-08-19,2026-08-19,EMP-0397,Jefatura / Coordinación,0
+P-02273,1,2026-08-27,2026-08-27,EMP-0243,Sin dato,0
+P-02274,1,2026-08-27,2026-08-27,EMP-0355,Jefatura / Coordinación,0
+P-02275,1,2026-08-27,2026-08-27,EMP-0027,Dirección / Gerencia,0
+P-02276,1,2026-08-27,2026-08-27,EMP-0155,Jefatura / Coordinación,0
+P-02277,1,2026-08-27,2026-08-27,EMP-1705,Otro,0
+P-02278,1,2026-08-27,2026-08-27,EMP-1706,Sin dato,0
+P-02279,1,2026-08-27,2026-08-27,EMP-1464,Dirección / Gerencia,0
+P-02280,1,2026-08-27,2026-08-27,EMP-1707,Otro,0
+P-02281,1,2026-08-27,2026-08-27,EMP-0056,Sin dato,0
+P-02282,1,2026-08-27,2026-08-27,EMP-1708,Profesional / Analista / Consultor,0
+P-02283,1,2026-08-27,2026-08-27,EMP-0088,Otro,0
+P-02284,1,2026-08-27,2026-08-27,EMP-1709,Profesional / Analista / Consultor,0
+P-02285,1,2026-08-27,2026-08-27,EMP-0519,Dirección / Gerencia,0
+P-02286,1,2026-08-27,2026-08-27,EMP-0901,Profesional / Analista / Consultor,1
+P-02287,1,2026-08-27,2026-08-27,EMP-0495,Profesional / Analista / Consultor,0
+P-02288,1,2026-08-27,2026-08-27,EMP-0460,Sin dato,0
+P-02289,1,2026-08-27,2026-08-27,EMP-1064,Alta dirección (C-level / VP),0
+P-02290,1,2026-08-27,2026-08-27,EMP-0460,Jefatura / Coordinación,0
+P-02291,1,2026-08-27,2026-08-27,EMP-0181,Dirección / Gerencia,1
+P-02292,1,2026-08-27,2026-08-27,EMP-1711,Dirección / Gerencia,0
+P-02293,1,2026-08-27,2026-08-27,EMP-1316,Profesional / Analista / Consultor,0
+P-02294,1,2026-08-27,2026-08-27,EMP-0054,Sin dato,0
+P-02295,1,2026-08-27,2026-08-27,EMP-0277,Sin dato,0
+P-02296,1,2026-08-27,2026-08-27,EMP-0277,Sin dato,0
+P-02297,1,2026-08-27,2026-08-27,EMP-1602,Jefatura / Coordinación,0
+P-02298,1,2026-08-27,2026-08-27,EMP-0723,Dirección / Gerencia,0
+P-02299,1,2026-08-27,2026-08-27,EMP-1713,Sin dato,0
+P-02300,1,2026-08-27,2026-08-27,EMP-0138,Jefatura / Coordinación,0
+P-02301,1,2026-08-27,2026-08-27,EMP-0432,Sin dato,0
+P-02302,1,2026-08-27,2026-08-27,SIN-EMPRESA,Profesional / Analista / Consultor,0
+P-02303,1,2026-08-27,2026-08-27,EMP-0127,Dirección / Gerencia,0
+P-02304,1,2026-08-27,2026-08-27,EMP-0578,Sin dato,0
+P-02305,1,2026-08-27,2026-08-27,EMP-0634,Sin dato,0
+P-02306,1,2026-08-27,2026-08-27,EMP-0912,Alta dirección (C-level / VP),0
+P-02307,1,2026-08-27,2026-08-27,EMP-0509,Dirección / Gerencia,0
+P-02308,2,2026-08-27,2026-09-29,EMP-0853,Profesional / Analista / Consultor,1
+P-02309,1,2026-08-27,2026-08-27,EMP-0050,Sin dato,0
+P-02310,1,2026-08-27,2026-08-27,EMP-1714,Dirección / Gerencia,0
+P-02311,1,2026-08-27,2026-08-27,EMP-1715,Otro,0
+P-02312,1,2026-08-27,2026-08-27,EMP-0097,Sin dato,0
+P-02313,1,2026-08-27,2026-08-27,EMP-1716,Sin dato,0
+P-02314,1,2026-08-27,2026-08-27,EMP-1717,Profesional / Analista / Consultor,0
+P-02315,1,2026-08-27,2026-08-27,EMP-1718,Profesional / Analista / Consultor,0
+P-02316,1,2026-08-27,2026-08-27,EMP-0315,Otro,0
+P-02317,1,2026-08-27,2026-08-27,EMP-0525,Profesional / Analista / Consultor,0
+P-02318,1,2026-08-27,2026-08-27,EMP-1719,Profesional / Analista / Consultor,0
+P-02319,1,2026-08-27,2026-08-27,EMP-1360,Sin dato,0
+P-02320,1,2026-08-27,2026-08-27,EMP-1720,Sin dato,0
+P-02321,1,2026-08-27,2026-08-27,EMP-1721,Profesional / Analista / Consultor,0
+P-02322,1,2026-08-27,2026-08-27,SIN-EMPRESA,Sin dato,0
+P-02323,1,2026-08-27,2026-08-27,EMP-1722,Sin dato,0
+P-02324,1,2026-08-27,2026-08-27,EMP-0044,Profesional / Analista / Consultor,0
+P-02325,1,2026-08-27,2026-08-27,EMP-1028,Jefatura / Coordinación,0
+P-02326,1,2026-08-27,2026-08-27,EMP-1723,Profesional / Analista / Consultor,0
+P-02327,1,2026-08-27,2026-08-27,EMP-1724,Estudiante / Practicante,0
+P-02328,1,2026-08-27,2026-08-27,EMP-1725,Dirección / Gerencia,0
+P-02329,1,2026-08-27,2026-08-27,EMP-0277,Profesional / Analista / Consultor,0
+P-02330,1,2026-08-27,2026-08-27,EMP-1726,Sin dato,0
+P-02331,1,2026-08-27,2026-08-27,EMP-1727,Sin dato,0
+P-02332,1,2026-08-27,2026-08-27,EMP-0613,Sin dato,0
+P-02333,1,2026-08-27,2026-08-27,EMP-1728,Dirección / Gerencia,0
+P-02334,1,2026-08-27,2026-08-27,EMP-0613,Dirección / Gerencia,0
+P-02335,1,2026-08-27,2026-08-27,EMP-0901,Alta dirección (C-level / VP),0
+P-02336,1,2026-08-27,2026-08-27,EMP-1729,Dirección / Gerencia,0
+P-02337,1,2026-08-27,2026-08-27,EMP-1730,Jefatura / Coordinación,0
+P-02338,1,2026-08-27,2026-08-27,EMP-0613,Profesional / Analista / Consultor,1
+P-02339,1,2026-08-27,2026-08-27,EMP-1731,Profesional / Analista / Consultor,0
+P-02340,1,2026-08-27,2026-08-27,EMP-0058,Otro,0
+P-02341,1,2026-08-27,2026-08-27,EMP-1608,Profesional / Analista / Consultor,0
+P-02342,1,2026-08-27,2026-08-27,EMP-1288,Jefatura / Coordinación,0
+P-02343,1,2026-08-27,2026-08-27,EMP-1288,Profesional / Analista / Consultor,0
+P-02344,1,2026-08-27,2026-08-27,EMP-0991,Sin dato,0
+P-02345,1,2026-08-27,2026-08-27,EMP-0277,Dirección / Gerencia,0
+P-02346,1,2026-08-27,2026-08-27,EMP-1732,Sin dato,0
+P-02347,1,2026-08-27,2026-08-27,EMP-1733,Sin dato,0
+P-02348,1,2026-08-27,2026-08-27,EMP-1734,Profesional / Analista / Consultor,0
+P-02349,1,2026-08-27,2026-08-27,EMP-1734,Profesional / Analista / Consultor,0
+P-02350,1,2026-08-27,2026-08-27,SIN-EMPRESA,Sin dato,0
+P-02351,1,2026-08-27,2026-08-27,EMP-0613,Profesional / Analista / Consultor,0
+P-02352,1,2026-08-27,2026-08-27,EMP-0613,Profesional / Analista / Consultor,0
+P-02353,1,2026-08-27,2026-08-27,EMP-1735,Otro,0
+P-02354,1,2026-08-27,2026-08-27,EMP-0168,Jefatura / Coordinación,0
+P-02355,1,2026-08-27,2026-08-27,EMP-0155,Dirección / Gerencia,0
+P-02356,1,2026-08-27,2026-08-27,EMP-1602,Alta dirección (C-level / VP),0
+P-02357,1,2026-08-27,2026-08-27,EMP-0055,Dirección / Gerencia,0
+P-02358,1,2026-08-27,2026-08-27,EMP-0322,Profesional / Analista / Consultor,0
+P-02359,1,2026-08-27,2026-08-27,EMP-1736,Dirección / Gerencia,0
+P-02360,1,2026-08-27,2026-08-27,SIN-EMPRESA,Jefatura / Coordinación,0
+P-02361,1,2026-08-27,2026-08-27,EMP-1737,Dirección / Gerencia,0
+P-02362,1,2026-08-27,2026-08-27,EMP-0613,Sin dato,0
+P-02363,1,2026-08-27,2026-08-27,EMP-1738,Profesional / Analista / Consultor,0
+P-02364,1,2026-08-27,2026-08-27,EMP-1739,Jefatura / Coordinación,0
+P-02365,1,2026-08-27,2026-08-27,EMP-1740,Dirección / Gerencia,0
+P-02366,1,2026-08-27,2026-08-27,EMP-0138,Sin dato,0
+P-02367,1,2026-08-27,2026-08-27,EMP-1742,Jefatura / Coordinación,0
+P-02368,1,2026-08-27,2026-08-27,EMP-0106,Jefatura / Coordinación,0
+P-02369,1,2026-08-27,2026-08-27,EMP-1744,Otro,0
+P-02370,1,2026-08-27,2026-08-27,EMP-1745,Dirección / Gerencia,0
+P-02371,1,2026-08-27,2026-08-27,EMP-0052,Dirección / Gerencia,0
+P-02372,1,2026-08-27,2026-08-27,EMP-0210,Jefatura / Coordinación,0
+P-02373,1,2026-08-27,2026-08-27,EMP-1575,Otro,0
+P-02374,1,2026-08-27,2026-08-27,EMP-1746,Profesional / Analista / Consultor,0
+P-02375,1,2026-08-27,2026-08-27,EMP-1747,Jefatura / Coordinación,0
+P-02376,1,2026-08-27,2026-08-27,EMP-0613,Profesional / Analista / Consultor,0
+P-02377,1,2026-08-27,2026-08-27,EMP-1748,Dirección / Gerencia,0
+P-02378,1,2026-08-27,2026-08-27,SIN-EMPRESA,Dirección / Gerencia,0
+P-02379,1,2026-08-27,2026-08-27,EMP-1749,Dirección / Gerencia,0
+P-02380,1,2026-08-27,2026-08-27,EMP-1750,Sin dato,0
+P-02381,1,2026-08-27,2026-08-27,EMP-0504,Sin dato,0
+P-02382,1,2026-08-27,2026-08-27,EMP-0504,Jefatura / Coordinación,0
+P-02383,1,2026-08-27,2026-08-27,EMP-1045,Dirección / Gerencia,0
+P-02384,1,2026-08-27,2026-08-27,EMP-1751,Profesional / Analista / Consultor,0
+P-02385,1,2026-08-27,2026-08-27,EMP-0296,Otro,0
+P-02386,1,2026-08-27,2026-08-27,EMP-1752,Dirección / Gerencia,0
+P-02387,1,2026-08-27,2026-08-27,EMP-0296,Jefatura / Coordinación,0
+P-02388,1,2026-08-27,2026-08-27,EMP-1753,Dirección / Gerencia,0
+P-02389,1,2026-08-27,2026-08-27,EMP-0109,Sin dato,0
+P-02390,1,2026-08-27,2026-08-27,EMP-0047,Dirección / Gerencia,0
+P-02391,1,2026-08-27,2026-08-27,EMP-1754,Jefatura / Coordinación,0
+P-02392,1,2026-08-27,2026-08-27,EMP-0109,Alta dirección (C-level / VP),0
+P-02393,1,2026-08-27,2026-08-27,EMP-1755,Sin dato,0
+P-02394,1,2026-08-27,2026-08-27,EMP-1756,Alta dirección (C-level / VP),0
+P-02395,1,2026-08-27,2026-08-27,EMP-0196,Profesional / Analista / Consultor,0
+P-02396,1,2026-08-27,2026-08-27,EMP-1859,Profesional / Analista / Consultor,0
+P-02397,1,2026-08-27,2026-08-27,EMP-0355,Profesional / Analista / Consultor,0
+P-02398,1,2026-08-27,2026-08-27,EMP-0153,Sin dato,1
+P-02399,1,2026-08-27,2026-08-27,EMP-0550,Jefatura / Coordinación,0
+P-02400,1,2026-08-27,2026-08-27,EMP-0243,Sin dato,0
+P-02401,1,2026-08-27,2026-08-27,EMP-0027,Sin dato,0
+P-02402,1,2026-08-27,2026-08-27,EMP-0355,Jefatura / Coordinación,0
+P-02403,1,2026-08-27,2026-08-27,EMP-1758,Otro,0
+P-02404,1,2026-08-27,2026-08-27,EMP-0165,Profesional / Analista / Consultor,0
+P-02405,1,2026-08-27,2026-08-27,EMP-1552,Profesional / Analista / Consultor,0
+P-02406,1,2026-08-27,2026-08-27,EMP-0260,Profesional / Analista / Consultor,0
+P-02407,1,2026-08-27,2026-08-27,EMP-0155,Jefatura / Coordinación,0
+P-02408,1,2026-08-27,2026-08-27,EMP-0178,Profesional / Analista / Consultor,0
+P-02409,1,2026-08-27,2026-08-27,EMP-0408,Dirección / Gerencia,0
+P-02410,1,2026-08-27,2026-08-27,EMP-0459,Dirección / Gerencia,0
+P-02411,1,2026-08-27,2026-08-27,EMP-1759,Dirección / Gerencia,0
+P-02412,1,2026-08-27,2026-08-27,EMP-1760,Jefatura / Coordinación,0
+P-02413,1,2026-08-27,2026-08-27,EMP-1761,Profesional / Analista / Consultor,0
+P-02414,1,2026-08-27,2026-08-27,EMP-0411,Sin dato,0
+P-02415,1,2026-08-27,2026-08-27,EMP-0920,Profesional / Analista / Consultor,0
+P-02416,1,2026-08-27,2026-08-27,EMP-0613,Jefatura / Coordinación,0
+P-02417,1,2026-08-27,2026-08-27,EMP-0148,Jefatura / Coordinación,0
+P-02418,1,2026-08-27,2026-08-27,EMP-0109,Jefatura / Coordinación,1
+P-02419,1,2026-08-27,2026-08-27,EMP-1701,Profesional / Analista / Consultor,2
+P-02420,1,2026-08-27,2026-08-27,EMP-0578,Jefatura / Coordinación,0
+P-02421,1,2026-08-27,2026-08-27,EMP-0675,Profesional / Analista / Consultor,0
+P-02422,1,2026-09-02,2026-09-02,EMP-0369,Jefatura / Coordinación,0
+P-02423,1,2026-09-02,2026-09-02,EMP-1005,Jefatura / Coordinación,0
+P-02424,2,2026-09-02,2026-09-16,EMP-0875,Dirección / Gerencia,1
+P-02425,2,2026-09-02,2026-09-25,EMP-0559,Profesional / Analista / Consultor,0
+P-02426,1,2026-09-02,2026-09-02,EMP-0853,Jefatura / Coordinación,1
+P-02427,1,2026-09-02,2026-09-02,EMP-0277,Dirección / Gerencia,0
+P-02428,1,2026-09-02,2026-09-02,EMP-0531,Profesional / Analista / Consultor,0
+P-02429,1,2026-09-02,2026-09-02,EMP-0487,Profesional / Analista / Consultor,0
+P-02430,1,2026-09-02,2026-09-02,EMP-0769,Jefatura / Coordinación,0
+P-02431,1,2026-09-02,2026-09-02,EMP-0991,Profesional / Analista / Consultor,0
+P-02432,1,2026-09-02,2026-09-02,EMP-0678,Jefatura / Coordinación,0
+P-02433,1,2026-09-02,2026-09-02,EMP-0360,Profesional / Analista / Consultor,0
+P-02434,1,2026-09-02,2026-09-02,EMP-0055,Jefatura / Coordinación,0
+P-02435,1,2026-09-02,2026-09-02,EMP-1762,Profesional / Analista / Consultor,0
+P-02436,1,2026-09-02,2026-09-02,EMP-1763,Jefatura / Coordinación,0
+P-02437,2,2026-09-02,2026-09-23,EMP-1025,Jefatura / Coordinación,1
+P-02438,1,2026-09-02,2026-09-02,EMP-0197,Profesional / Analista / Consultor,0
+P-02439,1,2026-09-02,2026-09-02,EMP-1763,Profesional / Analista / Consultor,0
+P-02440,1,2026-09-02,2026-09-02,EMP-1763,Dirección / Gerencia,0
+P-02441,1,2026-09-02,2026-09-02,EMP-1763,Jefatura / Coordinación,0
+P-02442,1,2026-09-02,2026-09-02,EMP-0369,Jefatura / Coordinación,0
+P-02443,1,2026-09-02,2026-09-02,EMP-1763,Jefatura / Coordinación,0
+P-02444,1,2026-09-02,2026-09-02,EMP-1763,Jefatura / Coordinación,0
+P-02445,1,2026-09-02,2026-09-02,EMP-1025,Jefatura / Coordinación,0
+P-02446,1,2026-09-02,2026-09-02,EMP-1763,Jefatura / Coordinación,0
+P-02447,1,2026-09-02,2026-09-02,EMP-0115,Jefatura / Coordinación,0
+P-02448,1,2026-09-02,2026-09-02,EMP-0055,Jefatura / Coordinación,0
+P-02449,1,2026-09-02,2026-09-02,EMP-1763,Dirección / Gerencia,0
+P-02450,1,2026-09-02,2026-09-02,EMP-0579,Jefatura / Coordinación,0
+P-02451,1,2026-09-02,2026-09-02,EMP-0487,Profesional / Analista / Consultor,0
+P-02452,1,2026-09-16,2026-09-16,EMP-0281,Sin dato,1
+P-02453,1,2026-09-16,2026-09-16,EMP-0206,Sin dato,1
+P-02454,1,2026-09-16,2026-09-16,EMP-1012,Profesional / Analista / Consultor,0
+P-02455,1,2026-09-16,2026-09-16,EMP-0476,Profesional / Analista / Consultor,1
+P-02456,1,2026-09-16,2026-09-16,EMP-0676,Dirección / Gerencia,1
+P-02457,1,2026-09-16,2026-09-16,EMP-0420,Jefatura / Coordinación,0
+P-02458,1,2026-09-16,2026-09-16,EMP-0404,Profesional / Analista / Consultor,1
+P-02459,1,2026-09-16,2026-09-16,EMP-0240,Profesional / Analista / Consultor,1
+P-02460,1,2026-09-16,2026-09-16,EMP-0338,Profesional / Analista / Consultor,0
+P-02461,1,2026-09-16,2026-09-16,EMP-0822,Alta dirección (C-level / VP),1
+P-02462,1,2026-09-16,2026-09-16,EMP-1765,Alta dirección (C-level / VP),0
+P-02463,1,2026-09-16,2026-09-16,EMP-0226,Profesional / Analista / Consultor,1
+P-02464,1,2026-09-16,2026-09-16,EMP-0476,Profesional / Analista / Consultor,1
+P-02465,1,2026-09-16,2026-09-16,EMP-0206,Profesional / Analista / Consultor,1
+P-02466,1,2026-09-16,2026-09-16,EMP-0206,Profesional / Analista / Consultor,0
+P-02467,1,2026-09-16,2026-09-16,EMP-0206,Profesional / Analista / Consultor,0
+P-02468,1,2026-09-16,2026-09-16,EMP-0206,Profesional / Analista / Consultor,0
+P-02469,1,2026-09-16,2026-09-16,EMP-0519,Jefatura / Coordinación,0
+P-02470,1,2026-09-16,2026-09-16,EMP-0240,Profesional / Analista / Consultor,1
+P-02471,1,2026-09-23,2026-09-23,EMP-0031,Jefatura / Coordinación,1
+P-02472,1,2026-09-23,2026-09-23,EMP-0289,Profesional / Analista / Consultor,1
+P-02473,1,2026-09-23,2026-09-23,EMP-0360,Otro,1
+P-02474,1,2026-09-23,2026-09-23,EMP-0080,Otro,1
+P-02475,1,2026-09-23,2026-09-23,EMP-0206,Profesional / Analista / Consultor,0
+P-02476,1,2026-09-23,2026-09-23,EMP-0180,Dirección / Gerencia,2
+P-02477,1,2026-09-23,2026-09-23,EMP-0338,Profesional / Analista / Consultor,1
+P-02478,1,2026-09-23,2026-09-23,EMP-0204,Jefatura / Coordinación,0
+P-02479,1,2026-09-23,2026-09-23,EMP-0206,Profesional / Analista / Consultor,1
+P-02480,1,2026-09-23,2026-09-23,EMP-0206,Profesional / Analista / Consultor,1
+P-02481,1,2026-09-23,2026-09-23,EMP-0206,Profesional / Analista / Consultor,0
+P-02482,1,2026-09-23,2026-09-23,EMP-0206,Profesional / Analista / Consultor,0
+P-02483,1,2026-09-23,2026-09-23,EMP-0091,Dirección / Gerencia,1
+P-02484,1,2026-09-23,2026-09-23,EMP-0091,Dirección / Gerencia,0
+P-02485,1,2026-09-23,2026-09-23,EMP-0091,Dirección / Gerencia,0
+P-02486,1,2026-09-25,2026-09-25,EMP-0091,Jefatura / Coordinación,0
+P-02487,1,2026-09-25,2026-09-25,EMP-0206,Profesional / Analista / Consultor,1
+P-02488,1,2026-09-25,2026-09-25,EMP-0495,Jefatura / Coordinación,0
+P-02489,1,2026-09-25,2026-09-25,EMP-0828,Profesional / Analista / Consultor,0
+P-02490,1,2026-09-25,2026-09-25,EMP-1766,Dirección / Gerencia,0
+P-02491,1,2026-09-25,2026-09-25,EMP-1658,Profesional / Analista / Consultor,0
+P-02492,1,2026-09-25,2026-09-25,EMP-1767,Dirección / Gerencia,0
+P-02493,1,2026-09-25,2026-09-25,EMP-1069,Profesional / Analista / Consultor,0
+P-02494,1,2026-09-25,2026-09-25,EMP-1768,Jefatura / Coordinación,1
+P-02495,1,2026-09-25,2026-09-25,EMP-1769,Dirección / Gerencia,1
+P-02496,1,2026-09-25,2026-09-25,EMP-1770,Dirección / Gerencia,0
+P-02497,1,2026-09-25,2026-09-25,EMP-1006,Dirección / Gerencia,0
+P-02498,1,2026-09-25,2026-09-25,EMP-0206,Profesional / Analista / Consultor,0
+P-02499,1,2026-09-25,2026-09-25,EMP-0206,Profesional / Analista / Consultor,0
+P-02500,1,2026-09-25,2026-09-25,EMP-1766,Dirección / Gerencia,0
+P-02501,1,2026-09-25,2026-09-25,EMP-1069,Jefatura / Coordinación,1
+P-02502,1,2026-09-29,2026-09-29,EMP-0521,Profesional / Analista / Consultor,0
+P-02503,1,2026-09-29,2026-09-29,EMP-0093,Jefatura / Coordinación,0
+P-02504,1,2026-09-29,2026-09-29,EMP-0396,Jefatura / Coordinación,0
+P-02505,1,2026-09-29,2026-09-29,EMP-0470,Profesional / Analista / Consultor,0
+P-02506,1,2026-09-29,2026-09-29,EMP-0218,Profesional / Analista / Consultor,0
+P-02507,2,2026-09-29,2026-10-27,EMP-0407,Jefatura / Coordinación,2
+P-02508,1,2026-09-29,2026-09-29,EMP-0217,Profesional / Analista / Consultor,1
+P-02509,1,2026-09-29,2026-09-29,EMP-0058,Profesional / Analista / Consultor,0
+P-02510,1,2026-09-29,2026-09-29,EMP-0150,Profesional / Analista / Consultor,0
+P-02511,1,2026-09-29,2026-09-29,EMP-0360,Jefatura / Coordinación,2
+P-02512,1,2026-09-29,2026-09-29,EMP-1019,Dirección / Gerencia,0
+P-02513,1,2026-09-29,2026-09-29,EMP-0141,Jefatura / Coordinación,0
+P-02514,1,2026-09-29,2026-09-29,EMP-0521,Profesional / Analista / Consultor,0
+P-02515,1,2026-09-29,2026-09-29,EMP-0521,Profesional / Analista / Consultor,0
+P-02516,1,2026-09-29,2026-09-29,EMP-0521,Profesional / Analista / Consultor,1
+P-02517,1,2026-09-29,2026-09-29,EMP-0218,Profesional / Analista / Consultor,1
+P-02518,1,2026-09-29,2026-09-29,EMP-0093,Profesional / Analista / Consultor,0
+P-02519,1,2026-09-29,2026-09-29,EMP-0407,Profesional / Analista / Consultor,1
+P-02520,2,2026-09-29,2026-10-27,EMP-0407,Jefatura / Coordinación,2
+P-02521,1,2026-09-29,2026-09-29,EMP-0217,Profesional / Analista / Consultor,1
+P-02522,1,2026-09-29,2026-09-29,EMP-0058,Profesional / Analista / Consultor,0
+P-02523,1,2026-09-29,2026-09-29,EMP-0108,Jefatura / Coordinación,0
+P-02524,1,2026-09-29,2026-09-29,EMP-0217,Profesional / Analista / Consultor,0
+P-02525,1,2026-09-29,2026-09-29,EMP-0217,Dirección / Gerencia,0
+P-02526,1,2026-09-29,2026-09-29,EMP-0521,Jefatura / Coordinación,0
+P-02527,1,2026-09-29,2026-09-29,EMP-0150,Dirección / Gerencia,1
+P-02528,1,2026-09-29,2026-09-29,EMP-0217,Jefatura / Coordinación,0
+P-02529,1,2026-10-27,2026-10-27,EMP-0156,Profesional / Analista / Consultor,0
+P-02530,1,2026-10-27,2026-10-27,EMP-0160,Jefatura / Coordinación,0
+P-02531,1,2026-10-27,2026-10-27,EMP-0604,Jefatura / Coordinación,1
+P-02532,1,2026-10-27,2026-10-27,EMP-0640,Profesional / Analista / Consultor,0
+P-02533,1,2026-10-27,2026-10-27,EMP-1771,Jefatura / Coordinación,0
+P-02534,1,2026-10-27,2026-10-27,EMP-0484,Otro,0
+P-02535,1,2026-10-27,2026-10-27,EMP-0619,Jefatura / Coordinación,0
+P-02536,1,2026-10-27,2026-10-27,EMP-0022,Estudiante / Practicante,1
+P-02537,1,2026-10-27,2026-10-27,EMP-0218,Profesional / Analista / Consultor,2
+P-02538,1,2026-10-27,2026-10-27,EMP-0360,Dirección / Gerencia,1
+P-02539,1,2026-10-27,2026-10-27,EMP-0345,Dirección / Gerencia,0
+P-02540,1,2026-10-27,2026-10-27,EMP-0824,Dirección / Gerencia,0
+P-02541,1,2026-10-27,2026-10-27,EMP-0816,Jefatura / Coordinación,0
+P-02542,1,2026-10-27,2026-10-27,EMP-1772,Profesional / Analista / Consultor,0
+P-02543,1,2026-10-27,2026-10-27,EMP-1773,Jefatura / Coordinación,0
+P-02544,1,2026-10-27,2026-10-27,EMP-1050,Profesional / Analista / Consultor,0
+P-02545,1,2026-10-27,2026-10-27,EMP-0156,Profesional / Analista / Consultor,1
+P-02546,1,2026-10-27,2026-10-27,EMP-0090,Otro,1
+P-02547,1,2026-10-27,2026-10-27,EMP-0160,Jefatura / Coordinación,0
+P-02548,1,2026-10-27,2026-10-27,EMP-0156,Otro,0
+P-02549,1,2026-10-27,2026-10-27,EMP-0484,Otro,0
+P-02550,1,2026-10-27,2026-10-27,EMP-0619,Jefatura / Coordinación,0
+P-02551,1,2026-10-27,2026-10-27,EMP-0619,Jefatura / Coordinación,0
+P-02552,1,2026-10-27,2026-10-27,EMP-0217,Profesional / Analista / Consultor,2
+P-02553,1,2026-10-27,2026-10-27,EMP-0218,Jefatura / Coordinación,1
+P-02554,1,2026-10-27,2026-10-27,EMP-0345,Dirección / Gerencia,0
+P-02555,1,2026-10-27,2026-10-27,EMP-0345,Dirección / Gerencia,0
+P-02556,1,2026-10-27,2026-10-27,EMP-1050,Profesional / Analista / Consultor,0
+P-02557,1,2026-10-27,2026-10-27,EMP-0816,Dirección / Gerencia,0
+P-02558,1,2026-10-27,2026-10-27,EMP-0217,Profesional / Analista / Consultor,1
+P-02559,1,2026-10-27,2026-10-27,EMP-0217,Profesional / Analista / Consultor,0
+P-02560,1,2026-10-27,2026-10-27,EMP-0181,Profesional / Analista / Consultor,1
+P-02561,1,2026-10-27,2026-10-27,EMP-0993,Profesional / Analista / Consultor,0
+P-02562,1,2026-10-27,2026-10-27,EMP-0118,Jefatura / Coordinación,0
+P-02563,1,2026-10-27,2026-10-27,EMP-0299,Profesional / Analista / Consultor,1
+P-02564,1,2026-10-27,2026-10-27,EMP-0524,Sin dato,0
+P-02565,1,2026-10-27,2026-10-27,EMP-0277,Profesional / Analista / Consultor,1
+P-02566,1,2026-10-27,2026-10-27,EMP-0204,Profesional / Analista / Consultor,1
+P-02567,1,2026-10-27,2026-10-27,EMP-0204,Profesional / Analista / Consultor,1
+P-02568,1,2026-10-27,2026-10-27,EMP-0181,Profesional / Analista / Consultor,1
+P-02569,1,2026-10-27,2026-10-27,EMP-0118,Profesional / Analista / Consultor,2
+P-02570,1,2026-10-27,2026-10-27,EMP-0204,Profesional / Analista / Consultor,2
+P-02571,1,2026-10-27,2026-10-27,EMP-0204,Profesional / Analista / Consultor,0
+P-02572,1,2026-10-27,2026-10-27,EMP-0204,Profesional / Analista / Consultor,1
+P-02573,1,2026-10-27,2026-10-27,EMP-0204,Profesional / Analista / Consultor,1
+P-02574,0,,,EMP-0269,Sin dato,1
+P-02575,0,,,EMP-0221,Sin dato,1
+P-02576,0,,,EMP-0221,Sin dato,1
+P-02577,0,,,EMP-0260,Sin dato,2
+P-02578,0,,,EMP-1776,Sin dato,1
+P-02579,0,,,EMP-0091,Sin dato,1
+P-02580,0,,,EMP-0041,Sin dato,1
+P-02581,0,,,EMP-0091,Sin dato,1
+P-02582,0,,,EMP-0206,Sin dato,1
+P-02583,0,,,EMP-1777,Sin dato,1
+P-02584,0,,,EMP-0489,Sin dato,1
+P-02585,0,,,EMP-0331,Sin dato,1
+P-02586,0,,,EMP-0132,Sin dato,1
+P-02587,0,,,EMP-1778,Sin dato,1
+P-02588,0,,,EMP-0613,Sin dato,1
+P-02589,0,,,EMP-0455,Sin dato,1
+P-02590,0,,,EMP-0155,Sin dato,1
+P-02591,0,,,EMP-1779,Sin dato,1
+P-02592,0,,,EMP-1068,Sin dato,1
+P-02593,0,,,EMP-1779,Sin dato,1
+P-02594,0,,,EMP-0535,Sin dato,1
+P-02595,0,,,EMP-0026,Sin dato,2
+P-02596,0,,,EMP-0037,Sin dato,1
+P-02597,0,,,EMP-1780,Sin dato,1
+P-02598,0,,,EMP-1780,Sin dato,1
+P-02599,0,,,EMP-0270,Sin dato,1
+P-02600,0,,,EMP-0416,Sin dato,1
+P-02601,0,,,EMP-1072,Sin dato,1
+P-02602,0,,,EMP-0311,Sin dato,2
+P-02603,0,,,EMP-0275,Sin dato,1
+P-02604,0,,,EMP-0129,Sin dato,1
+P-02605,0,,,EMP-0498,Sin dato,1
+P-02606,0,,,EMP-0311,Sin dato,1
+P-02607,0,,,EMP-1781,Sin dato,1
+P-02608,0,,,EMP-0279,Sin dato,2
+P-02609,0,,,EMP-0260,Sin dato,1
+P-02610,0,,,EMP-1782,Sin dato,2
+P-02611,0,,,EMP-0511,Sin dato,1
+P-02612,0,,,EMP-0120,Sin dato,1
+P-02613,0,,,EMP-0565,Sin dato,1
+P-02614,0,,,EMP-0152,Sin dato,1
+P-02615,0,,,EMP-0465,Sin dato,1
+P-02616,0,,,EMP-0085,Sin dato,1
+P-02617,0,,,EMP-1783,Sin dato,1
+P-02618,0,,,EMP-0085,Sin dato,1
+P-02619,0,,,EMP-0604,Sin dato,1
+P-02620,0,,,EMP-0311,Sin dato,2
+P-02621,0,,,EMP-0613,Sin dato,1
+P-02622,0,,,EMP-0054,Sin dato,1
+P-02623,0,,,EMP-0091,Sin dato,1
+P-02624,0,,,EMP-0503,Sin dato,1
+P-02625,0,,,EMP-0063,Sin dato,2
+P-02626,0,,,EMP-0563,Sin dato,1
+P-02627,0,,,EMP-0569,Sin dato,1
+P-02628,0,,,EMP-0563,Sin dato,1
+P-02629,0,,,EMP-0563,Sin dato,1
+P-02630,0,,,EMP-0180,Sin dato,1
+P-02631,0,,,EMP-1784,Sin dato,1
+P-02632,0,,,EMP-1785,Sin dato,1
+P-02633,0,,,EMP-0019,Sin dato,1
+P-02634,0,,,EMP-0331,Sin dato,1
+P-02635,0,,,EMP-0157,Sin dato,1
+P-02636,0,,,EMP-0223,Sin dato,1
+P-02637,0,,,EMP-0245,Sin dato,1
+P-02638,0,,,EMP-0245,Sin dato,1
+P-02639,0,,,EMP-0019,Sin dato,1
+P-02640,0,,,EMP-0289,Sin dato,1
+P-02641,0,,,SIN-EMPRESA,Sin dato,1
+P-02642,0,,,EMP-0091,Sin dato,1
+P-02643,0,,,EMP-0091,Sin dato,1
+P-02644,0,,,EMP-0489,Sin dato,1
+P-02645,0,,,EMP-0277,Sin dato,1
+P-02646,0,,,EMP-0277,Sin dato,1
+P-02647,0,,,EMP-0911,Sin dato,1
+P-02648,0,,,EMP-0166,Sin dato,1
+P-02649,0,,,EMP-1786,Sin dato,1
+P-02650,0,,,EMP-0437,Sin dato,1
+P-02651,0,,,EMP-0962,Sin dato,1
+P-02652,0,,,EMP-0091,Sin dato,1
+P-02653,0,,,EMP-0647,Sin dato,1
+P-02654,0,,,EMP-1787,Sin dato,1
+P-02655,0,,,EMP-0556,Sin dato,1
+P-02656,0,,,EMP-0274,Sin dato,1
+P-02657,0,,,EMP-0489,Sin dato,1
+P-02658,0,,,EMP-0096,Sin dato,1
+P-02659,0,,,EMP-0478,Sin dato,1
+P-02660,0,,,EMP-1789,Sin dato,1
+P-02661,0,,,EMP-0115,Sin dato,1
+P-02662,0,,,EMP-0085,Sin dato,1
+P-02663,0,,,EMP-1783,Sin dato,1
+P-02664,0,,,EMP-0058,Sin dato,1
+P-02665,0,,,EMP-1790,Sin dato,1
+P-02666,0,,,EMP-0085,Sin dato,1
+P-02667,0,,,EMP-0521,Sin dato,1
+P-02668,0,,,EMP-0643,Sin dato,1
+P-02669,0,,,EMP-0360,Sin dato,1
+P-02670,0,,,EMP-0156,Sin dato,1
+P-02671,0,,,EMP-0360,Sin dato,1
+P-02672,0,,,EMP-0085,Sin dato,1
+P-02673,0,,,EMP-0581,Sin dato,1
+P-02674,0,,,EMP-0090,Sin dato,1
+P-02675,0,,,EMP-0511,Sin dato,1
+P-02676,0,,,EMP-0633,Sin dato,4
+P-02677,0,,,EMP-0381,Sin dato,1
+P-02678,0,,,EMP-0026,Sin dato,1
+P-02679,0,,,EMP-0058,Sin dato,1
+P-02680,0,,,EMP-0619,Sin dato,1
+P-02681,0,,,EMP-1791,Sin dato,1
+P-02682,0,,,EMP-0152,Sin dato,1
+P-02683,0,,,EMP-0636,Sin dato,1
+P-02684,0,,,EMP-1435,Sin dato,1
+P-02685,0,,,EMP-0164,Sin dato,1
+P-02686,0,,,EMP-0556,Sin dato,1
+P-02687,0,,,EMP-0063,Sin dato,1
+P-02688,0,,,EMP-0269,Sin dato,1
+P-02689,0,,,EMP-0323,Sin dato,1
+P-02690,0,,,EMP-0310,Sin dato,1
+P-02691,0,,,EMP-0318,Sin dato,1
+P-02692,0,,,EMP-0611,Sin dato,1
+P-02693,0,,,EMP-0440,Sin dato,1
+P-02694,0,,,EMP-0637,Sin dato,1
+P-02695,0,,,EMP-1792,Sin dato,1
+P-02696,0,,,EMP-0609,Sin dato,1
+P-02697,0,,,EMP-0090,Sin dato,1
+P-02698,0,,,EMP-0090,Sin dato,1
+P-02699,0,,,EMP-0474,Sin dato,1
+P-02700,0,,,EMP-1793,Sin dato,1
+P-02701,0,,,EMP-0338,Sin dato,1
+P-02702,0,,,EMP-0773,Sin dato,1
+P-02703,0,,,EMP-0581,Sin dato,1
+P-02704,0,,,EMP-0636,Sin dato,1
+P-02705,0,,,EMP-1794,Sin dato,1
+P-02706,0,,,EMP-0636,Sin dato,1
+P-02707,0,,,EMP-0087,Sin dato,1
+P-02708,0,,,EMP-1795,Sin dato,1
+P-02709,0,,,EMP-1590,Sin dato,1
+P-02710,0,,,EMP-0206,Sin dato,1
+P-02711,0,,,EMP-0360,Sin dato,1
+P-02712,0,,,EMP-0194,Sin dato,1
+P-02713,0,,,EMP-0026,Sin dato,1
+P-02714,0,,,EMP-0091,Sin dato,1
+P-02715,0,,,EMP-0277,Sin dato,1
+P-02716,0,,,EMP-0277,Sin dato,2
+P-02717,0,,,EMP-0507,Sin dato,1
+P-02718,0,,,EMP-0047,Sin dato,1
+P-02719,0,,,EMP-0358,Sin dato,1
+P-02720,0,,,EMP-0278,Sin dato,1
+P-02721,0,,,EMP-0153,Sin dato,1
+P-02722,0,,,EMP-0818,Sin dato,1
+P-02723,0,,,EMP-0358,Sin dato,1
+P-02724,0,,,EMP-1607,Sin dato,1
+P-02725,0,,,EMP-1796,Sin dato,1
+P-02726,0,,,EMP-0521,Sin dato,1
+P-02727,0,,,EMP-0465,Sin dato,1
+P-02728,0,,,EMP-0876,Sin dato,1
+P-02729,0,,,EMP-0338,Sin dato,1
+P-02730,0,,,EMP-0822,Sin dato,1
+P-02731,0,,,EMP-1797,Sin dato,1
+P-02732,0,,,EMP-0832,Sin dato,1
+P-02733,0,,,EMP-0206,Sin dato,1
+P-02734,0,,,SIN-EMPRESA,Sin dato,1
+P-02735,0,,,EMP-0760,Sin dato,1
+P-02736,0,,,EMP-0091,Sin dato,1
+P-02737,0,,,EMP-0299,Sin dato,1
+P-02738,0,,,EMP-1025,Sin dato,1
+P-02739,0,,,EMP-0206,Sin dato,1
+P-02740,0,,,EMP-0091,Sin dato,1
+P-02741,0,,,EMP-0206,Sin dato,1
+P-02742,0,,,EMP-1798,Sin dato,1
+P-02743,0,,,EMP-0206,Sin dato,3
+P-02744,0,,,SIN-EMPRESA,Sin dato,1
+P-02745,0,,,EMP-0828,Sin dato,1
+P-02746,0,,,EMP-0559,Sin dato,1
+P-02747,0,,,EMP-0470,Sin dato,1
+P-02748,0,,,EMP-1431,Sin dato,1
+P-02749,0,,,EMP-1799,Sin dato,1
+P-02750,0,,,EMP-0150,Sin dato,1
+P-02751,0,,,EMP-1800,Sin dato,1
+P-02752,0,,,EMP-0243,Sin dato,1
+P-02753,0,,,EMP-1801,Sin dato,1
+P-02754,0,,,EMP-1802,Sin dato,1
+P-02755,0,,,EMP-0206,Sin dato,1
+P-02756,0,,,EMP-1803,Sin dato,1
+P-02757,0,,,EMP-0487,Sin dato,1
+P-02758,0,,,EMP-0204,Sin dato,1
+P-02759,0,,,EMP-1803,Sin dato,1
+P-02760,0,,,EMP-1041,Sin dato,1
+P-02761,0,,,EMP-0096,Sin dato,1
+P-02762,0,,,EMP-1036,Sin dato,1
+P-02763,0,,,EMP-0708,Sin dato,1
+P-02764,0,,,EMP-0629,Sin dato,1
+P-02765,0,,,EMP-0495,Sin dato,1
+P-02766,0,,,EMP-0510,Sin dato,1
+P-02767,0,,,EMP-1041,Sin dato,1
+P-02768,0,,,EMP-0083,Sin dato,1
+P-02769,0,,,EMP-0020,Sin dato,1
+P-02770,0,,,EMP-0178,Sin dato,1
+P-02771,0,,,EMP-0485,Sin dato,1
+P-02772,0,,,EMP-0178,Sin dato,1
+P-02773,0,,,EMP-0096,Sin dato,1
+P-02774,0,,,EMP-1240,Sin dato,1
+P-02775,0,,,EMP-0156,Sin dato,1
+P-02776,0,,,EMP-1804,Sin dato,1
+P-02777,0,,,EMP-1805,Sin dato,1
+P-02778,0,,,EMP-0567,Sin dato,1
+P-02779,0,,,EMP-1806,Sin dato,1
+P-02780,0,,,EMP-0613,Sin dato,1
+P-02781,0,,,EMP-0567,Sin dato,1
+P-02782,0,,,EMP-1807,Sin dato,1
+P-02783,0,,,EMP-0567,Sin dato,1
+P-02784,0,,,EMP-0567,Sin dato,1
+P-02785,0,,,EMP-0567,Sin dato,1
+P-02786,0,,,EMP-1808,Sin dato,1
+P-02787,0,,,EMP-0523,Sin dato,1
+P-02788,0,,,EMP-0834,Sin dato,1
+P-02789,0,,,EMP-1809,Sin dato,1
+P-02790,0,,,EMP-0206,Sin dato,1
+P-02791,0,,,EMP-1810,Sin dato,1
+P-02792,0,,,EMP-0567,Sin dato,1
+P-02793,0,,,EMP-1811,Sin dato,1
+P-02794,0,,,EMP-1812,Sin dato,1
+P-02795,0,,,EMP-0481,Sin dato,1
+P-02796,0,,,EMP-0206,Sin dato,1
+P-02797,0,,,EMP-0206,Sin dato,1
+P-02798,0,,,EMP-1813,Sin dato,1
+P-02799,0,,,EMP-1814,Sin dato,1
+P-02800,0,,,EMP-1815,Sin dato,1
+P-02801,0,,,EMP-1816,Sin dato,1
+P-02802,0,,,EMP-0461,Sin dato,1
+P-02803,0,,,EMP-1817,Sin dato,1
+P-02804,0,,,EMP-1818,Sin dato,1
+P-02805,0,,,EMP-1819,Sin dato,1
+P-02806,0,,,EMP-1820,Sin dato,1
+P-02807,0,,,EMP-1821,Sin dato,1
+P-02808,0,,,EMP-1822,Sin dato,1
+P-02809,0,,,EMP-1823,Sin dato,1
+P-02810,0,,,EMP-0650,Sin dato,1
+P-02811,0,,,EMP-1814,Sin dato,1
+P-02812,0,,,EMP-0299,Sin dato,1
+P-02813,0,,,EMP-1824,Sin dato,1
+P-02814,0,,,EMP-1825,Sin dato,1
+P-02815,0,,,EMP-0111,Sin dato,1
+P-02816,0,,,EMP-1826,Sin dato,1
+P-02817,0,,,EMP-1827,Sin dato,1
+P-02818,0,,,EMP-0107,Sin dato,1
+P-02819,0,,,EMP-1828,Sin dato,1
+P-02820,0,,,EMP-1829,Sin dato,1
+P-02821,0,,,EMP-1076,Sin dato,1
+P-02822,0,,,EMP-1824,Sin dato,1
+P-02823,0,,,EMP-0613,Sin dato,1
+P-02824,0,,,EMP-0436,Sin dato,1
+P-02825,0,,,EMP-1830,Sin dato,1
+P-02826,0,,,EMP-1831,Sin dato,1
+P-02827,0,,,EMP-0368,Sin dato,1
+P-02828,0,,,EMP-1832,Sin dato,1
+P-02829,0,,,EMP-0461,Sin dato,1
+P-02830,0,,,EMP-1833,Sin dato,1
+P-02831,0,,,EMP-1834,Sin dato,1
+P-02832,0,,,EMP-0126,Sin dato,1
+P-02833,0,,,EMP-1835,Sin dato,1
+P-02834,0,,,EMP-0613,Sin dato,1
+P-02835,0,,,EMP-1800,Sin dato,1
+P-02836,0,,,EMP-1832,Sin dato,1
+P-02837,0,,,EMP-1836,Sin dato,1
+P-02838,0,,,EMP-1837,Sin dato,1
+P-02839,0,,,EMP-1067,Sin dato,1
+P-02840,0,,,EMP-0561,Sin dato,1
+P-02841,0,,,EMP-1838,Sin dato,1
+P-02842,0,,,EMP-0465,Sin dato,1
+P-02843,0,,,EMP-0567,Sin dato,1
+P-02844,0,,,EMP-1839,Sin dato,1
+P-02845,0,,,EMP-0164,Sin dato,1
+P-02846,0,,,EMP-0993,Sin dato,1
+P-02847,0,,,EMP-0404,Sin dato,1
+P-02848,0,,,EMP-0157,Sin dato,1
+P-02849,0,,,EMP-0532,Sin dato,1
+P-02850,0,,,EMP-1840,Sin dato,1
+P-02851,0,,,EMP-0286,Sin dato,1
+P-02852,0,,,EMP-1841,Sin dato,1
+P-02853,0,,,EMP-0587,Sin dato,1
+P-02854,0,,,EMP-0338,Sin dato,1
+P-02855,0,,,EMP-1842,Sin dato,1
+P-02856,0,,,EMP-1843,Sin dato,1
+P-02857,0,,,EMP-0157,Sin dato,1
+P-02858,0,,,EMP-0157,Sin dato,1
+P-02859,0,,,EMP-1844,Sin dato,1
+P-02860,0,,,EMP-0408,Sin dato,1
+P-02861,0,,,EMP-1435,Sin dato,1
+P-02862,0,,,EMP-0290,Sin dato,1
+P-02863,0,,,EMP-0210,Sin dato,1
+P-02864,0,,,EMP-1845,Sin dato,1
+P-02865,0,,,EMP-1846,Sin dato,1
+P-02866,0,,,EMP-1847,Sin dato,1
+P-02867,0,,,EMP-1553,Sin dato,1
+P-02868,0,,,EMP-1543,Sin dato,1
+P-02869,0,,,EMP-0578,Sin dato,1
+P-02870,0,,,EMP-1522,Sin dato,1
+P-02871,0,,,EMP-1523,Sin dato,1
+P-02872,0,,,EMP-0269,Sin dato,1
+P-02873,0,,,EMP-0286,Sin dato,1
+P-02874,0,,,EMP-0109,Sin dato,1
+P-02875,0,,,EMP-1282,Sin dato,1
+P-02876,0,,,EMP-1526,Sin dato,1
+P-02877,0,,,EMP-1848,Sin dato,1
+P-02878,0,,,EMP-1837,Sin dato,1
+P-02879,0,,,EMP-0120,Sin dato,1
+P-02880,0,,,EMP-1689,Sin dato,1
+P-02881,0,,,EMP-1849,Sin dato,1
+P-02882,0,,,SIN-EMPRESA,Sin dato,1
+P-02883,0,,,EMP-1850,Sin dato,1
+P-02884,0,,,EMP-0613,Sin dato,1
+P-02885,0,,,EMP-1038,Alta dirección (C-level / VP),1
+P-02886,0,,,EMP-1038,Alta dirección (C-level / VP),1
+P-02887,0,,,EMP-0484,Otro,1
+P-02888,0,,,EMP-0090,Jefatura / Coordinación,1
+P-02889,0,,,EMP-1038,Otro,1
+P-02890,0,,,EMP-0619,Jefatura / Coordinación,1
+P-02891,0,,,EMP-1851,Profesional / Analista / Consultor,1
+P-02892,0,,,EMP-0524,Profesional / Analista / Consultor,1
+P-02893,0,,,EMP-0168,Profesional / Analista / Consultor,1
+P-02894,0,,,EMP-1038,Jefatura / Coordinación,1
+P-02895,0,,,EMP-1852,Jefatura / Coordinación,1
+P-02896,0,,,EMP-1852,Profesional / Analista / Consultor,1
+P-02897,0,,,EMP-0816,Profesional / Analista / Consultor,1
+P-02898,0,,,EMP-0345,Profesional / Analista / Consultor,1
+P-02899,0,,,EMP-0908,Jefatura / Coordinación,1
+P-02900,0,,,EMP-0299,Jefatura / Coordinación,1

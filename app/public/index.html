@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ACTHO 360</title>
+  <meta name="description" content="Tablero de afiliados de ACTHO: afiliación, participación, satisfacción y riesgo de no renovación.">
+  <meta name="theme-color" content="#5100bb">
+  <link rel="icon" type="image/png" href="/img/logo_color.png">
+  <link rel="preload" href="/fuentes/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fuentes/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/app.css">
+  <script src="/vendor/d3.min.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <!-- Ingreso -->
+  <main id="ingreso" class="ingreso" hidden>
+    <section class="ingreso-marca">
+      <img class="ingreso-logo" src="/img/logo_blanco.png" alt="ACTHO, Asociación Colombiana de Talento Humano y Organizacional" width="611" height="155">
+      <div class="ingreso-texto">
+        <p class="pildora pildora-cian">ACTHO 360 · Tablero de afiliados</p>
+        <h1 class="ingreso-titulo">Del dato <span>al acto</span></h1>
+        <p class="ingreso-lema">Quién está con nosotros, cómo participa, qué tan satisfecho queda y a quién podemos perder, a tiempo para llamarlo.</p>
+      </div>
+      <svg class="ingreso-trazo" viewBox="0 0 420 90" aria-hidden="true" focusable="false">
+        <path d="M4 60 C 60 60, 70 18, 110 22 C 150 26, 128 76, 104 64 C 82 52, 120 14, 168 30 C 212 45, 220 70, 262 62 C 300 55, 296 22, 330 24 C 362 26, 352 66, 332 60 C 312 54, 344 20, 416 34" fill="none" stroke="#00f9ff" stroke-width="7" stroke-linecap="round"/>
+      </svg>
+    </section>
+    <section class="ingreso-panel">
+      <form id="form-ingreso" class="form-ingreso" novalidate>
+        <h2>Ingresar</h2>
+        <label for="usuario">Usuario</label>
+        <input id="usuario" name="usuario" autocomplete="username" required>
+        <label for="clave">Contraseña</label>
+        <input id="clave" name="clave" type="password" autocomplete="current-password" required>
+        <p id="ingreso-error" class="error" role="alert" hidden></p>
+        <button class="boton boton-primario" type="submit">Entrar</button>
+      </form>
+      <div id="demo" class="demo" hidden>
+        <p class="demo-titulo">Entrar como…</p>
+        <p class="demo-nota">Usuarios de demostración, contraseña <code>Actho360-Demo</code>. Cada área ve una versión distinta del tablero.</p>
+        <div id="demo-lista" class="demo-lista"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Aplicación -->
+  <div id="app" class="app" hidden>
+    <aside class="lateral">
+      <a class="lateral-marca" href="#resumen" aria-label="Inicio">
+        <img src="/img/logo_blanco.png" alt="ACTHO" width="611" height="155">
+        <span class="sello">360</span>
+      </a>
+      <nav id="nav" class="nav" aria-label="Secciones"></nav>
+      <div class="lateral-pie">
+        <div id="estado-datos" class="estado-datos" role="status">
+          <span class="estado-punto"></span>
+          <span><b id="estado-titulo">Datos</b><small id="estado-detalle">—</small></span>
+        </div>
+        <div class="usuario">
+          <span class="usuario-inicial" id="u-inicial" aria-hidden="true">·</span>
+          <span class="usuario-datos"><b id="u-nombre">—</b><small id="u-rol">—</small></span>
+          <button id="salir" class="salir" type="button" title="Cerrar sesión" aria-label="Cerrar sesión">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3M10 17l5-5-5-5M15 12H3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+        <p id="u-nota" class="usuario-nota"></p>
+      </div>
+    </aside>
+
+    <div class="principal">
+      <div id="filtros" class="filtros" role="search" aria-label="Filtros"></div>
+      <main id="vista" class="vista" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div id="tip" class="tip" hidden></div>
+  <div id="aviso" class="aviso" role="status" hidden></div>
+</body>
+</html>

@@ -1,0 +1,3139 @@
+﻿id_respuesta,aspecto,calificacion,modalidad_aspecto
+PE-0002,Expositor(es),5.0,Virtual
+PE-0002,Contenido,5.0,Virtual
+PE-0002,Recepción,5.0,Virtual
+PE-0002,Espacio,5.0,Virtual
+PE-0002,Manejo del tiempo,5.0,Virtual
+PE-0003,Expositor(es),4.0,Virtual
+PE-0003,Contenido,4.0,Virtual
+PE-0003,Recepción,4.0,Virtual
+PE-0003,Espacio,4.0,Virtual
+PE-0003,Manejo del tiempo,4.0,Virtual
+PE-0004,Expositor(es),5.0,Presencial
+PE-0004,Contenido,5.0,Presencial
+PE-0004,Recepción,4.0,Presencial
+PE-0004,Espacio,5.0,Presencial
+PE-0004,Alimentación,5.0,Presencial
+PE-0004,Manejo del tiempo,5.0,Presencial
+PE-0005,Expositor(es),5.0,Presencial
+PE-0005,Contenido,5.0,Presencial
+PE-0005,Recepción,5.0,Presencial
+PE-0005,Espacio,5.0,Presencial
+PE-0005,Alimentación,5.0,Presencial
+PE-0005,Manejo del tiempo,5.0,Presencial
+PE-0006,Expositor(es),4.0,Presencial
+PE-0006,Contenido,5.0,Presencial
+PE-0006,Manejo del tiempo,5.0,Presencial
+PE-0007,Expositor(es),5.0,Presencial
+PE-0007,Contenido,5.0,Presencial
+PE-0007,Recepción,5.0,Presencial
+PE-0007,Espacio,5.0,Presencial
+PE-0007,Alimentación,5.0,Presencial
+PE-0007,Manejo del tiempo,5.0,Presencial
+PE-0008,Expositor(es),5.0,Presencial
+PE-0008,Contenido,5.0,Presencial
+PE-0008,Recepción,5.0,Presencial
+PE-0008,Espacio,5.0,Presencial
+PE-0008,Alimentación,5.0,Presencial
+PE-0008,Manejo del tiempo,5.0,Presencial
+PE-0009,Expositor(es),5.0,Presencial
+PE-0009,Contenido,5.0,Presencial
+PE-0009,Recepción,5.0,Presencial
+PE-0009,Espacio,5.0,Presencial
+PE-0009,Alimentación,5.0,Presencial
+PE-0009,Manejo del tiempo,5.0,Presencial
+PE-0011,Expositor(es),5.0,Presencial
+PE-0011,Contenido,5.0,Presencial
+PE-0011,Recepción,5.0,Presencial
+PE-0011,Espacio,5.0,Presencial
+PE-0011,Alimentación,5.0,Presencial
+PE-0011,Manejo del tiempo,5.0,Presencial
+PE-0013,Expositor(es),5.0,Presencial
+PE-0013,Contenido,5.0,Presencial
+PE-0013,Recepción,5.0,Presencial
+PE-0013,Espacio,5.0,Presencial
+PE-0013,Alimentación,5.0,Presencial
+PE-0013,Manejo del tiempo,5.0,Presencial
+PE-0015,Expositor(es),5.0,Presencial
+PE-0015,Contenido,5.0,Presencial
+PE-0015,Recepción,5.0,Presencial
+PE-0015,Espacio,5.0,Presencial
+PE-0015,Alimentación,5.0,Presencial
+PE-0015,Manejo del tiempo,5.0,Presencial
+PE-0016,Expositor(es),5.0,Presencial
+PE-0016,Contenido,5.0,Presencial
+PE-0016,Recepción,4.0,Presencial
+PE-0016,Espacio,5.0,Presencial
+PE-0016,Alimentación,5.0,Presencial
+PE-0016,Manejo del tiempo,5.0,Presencial
+PE-0018,Expositor(es),5.0,Presencial
+PE-0018,Contenido,5.0,Presencial
+PE-0018,Recepción,5.0,Presencial
+PE-0018,Espacio,5.0,Presencial
+PE-0018,Alimentación,5.0,Presencial
+PE-0018,Manejo del tiempo,5.0,Presencial
+PE-0019,Expositor(es),5.0,Presencial
+PE-0019,Contenido,4.0,Presencial
+PE-0019,Recepción,5.0,Presencial
+PE-0019,Espacio,5.0,Presencial
+PE-0019,Alimentación,5.0,Presencial
+PE-0019,Manejo del tiempo,5.0,Presencial
+PE-0022,Expositor(es),5.0,Presencial
+PE-0022,Contenido,4.0,Presencial
+PE-0022,Recepción,5.0,Presencial
+PE-0022,Espacio,5.0,Presencial
+PE-0022,Alimentación,5.0,Presencial
+PE-0022,Manejo del tiempo,4.0,Presencial
+PE-0023,Expositor(es),5.0,Presencial
+PE-0023,Contenido,5.0,Presencial
+PE-0023,Recepción,5.0,Presencial
+PE-0023,Espacio,5.0,Presencial
+PE-0023,Alimentación,5.0,Presencial
+PE-0023,Manejo del tiempo,5.0,Presencial
+PE-0024,Expositor(es),5.0,Presencial
+PE-0024,Contenido,5.0,Presencial
+PE-0024,Recepción,3.0,Presencial
+PE-0024,Espacio,5.0,Presencial
+PE-0024,Alimentación,5.0,Presencial
+PE-0024,Manejo del tiempo,5.0,Presencial
+PE-0025,Expositor(es),5.0,Presencial
+PE-0025,Contenido,5.0,Presencial
+PE-0025,Recepción,5.0,Presencial
+PE-0025,Espacio,5.0,Presencial
+PE-0025,Alimentación,5.0,Presencial
+PE-0025,Manejo del tiempo,5.0,Presencial
+PE-0026,Expositor(es),5.0,Presencial
+PE-0026,Contenido,5.0,Presencial
+PE-0026,Recepción,5.0,Presencial
+PE-0026,Espacio,5.0,Presencial
+PE-0026,Alimentación,5.0,Presencial
+PE-0026,Manejo del tiempo,5.0,Presencial
+PE-0027,Expositor(es),5.0,Presencial
+PE-0027,Contenido,5.0,Presencial
+PE-0027,Recepción,5.0,Presencial
+PE-0027,Espacio,5.0,Presencial
+PE-0027,Alimentación,5.0,Presencial
+PE-0027,Manejo del tiempo,5.0,Presencial
+PE-0029,Expositor(es),5.0,Presencial
+PE-0029,Contenido,5.0,Presencial
+PE-0029,Recepción,5.0,Presencial
+PE-0029,Espacio,5.0,Presencial
+PE-0029,Alimentación,5.0,Presencial
+PE-0029,Manejo del tiempo,5.0,Presencial
+PE-0030,Expositor(es),5.0,Presencial
+PE-0030,Contenido,5.0,Presencial
+PE-0030,Recepción,5.0,Presencial
+PE-0030,Espacio,5.0,Presencial
+PE-0030,Alimentación,5.0,Presencial
+PE-0030,Manejo del tiempo,5.0,Presencial
+PE-0031,Expositor(es),5.0,Presencial
+PE-0031,Contenido,5.0,Presencial
+PE-0031,Recepción,5.0,Presencial
+PE-0031,Espacio,5.0,Presencial
+PE-0031,Alimentación,5.0,Presencial
+PE-0031,Manejo del tiempo,5.0,Presencial
+PE-0032,Expositor(es),4.0,Presencial
+PE-0032,Contenido,4.0,Presencial
+PE-0032,Recepción,4.0,Presencial
+PE-0032,Espacio,4.0,Presencial
+PE-0032,Alimentación,4.0,Presencial
+PE-0032,Manejo del tiempo,4.0,Presencial
+PE-0033,Expositor(es),5.0,Presencial
+PE-0033,Contenido,5.0,Presencial
+PE-0033,Recepción,5.0,Presencial
+PE-0033,Espacio,5.0,Presencial
+PE-0033,Alimentación,5.0,Presencial
+PE-0033,Manejo del tiempo,5.0,Presencial
+PE-0034,Expositor(es),5.0,Presencial
+PE-0034,Contenido,5.0,Presencial
+PE-0034,Recepción,5.0,Presencial
+PE-0034,Espacio,5.0,Presencial
+PE-0034,Alimentación,5.0,Presencial
+PE-0034,Manejo del tiempo,5.0,Presencial
+PE-0035,Expositor(es),5.0,Presencial
+PE-0035,Contenido,5.0,Presencial
+PE-0035,Recepción,5.0,Presencial
+PE-0035,Espacio,4.0,Presencial
+PE-0035,Alimentación,4.0,Presencial
+PE-0035,Manejo del tiempo,5.0,Presencial
+PE-0036,Expositor(es),5.0,Presencial
+PE-0036,Contenido,5.0,Presencial
+PE-0036,Recepción,5.0,Presencial
+PE-0036,Espacio,5.0,Presencial
+PE-0036,Alimentación,5.0,Presencial
+PE-0036,Manejo del tiempo,5.0,Presencial
+PE-0037,Expositor(es),5.0,Presencial
+PE-0037,Contenido,5.0,Presencial
+PE-0037,Recepción,5.0,Presencial
+PE-0037,Espacio,5.0,Presencial
+PE-0037,Alimentación,5.0,Presencial
+PE-0037,Manejo del tiempo,5.0,Presencial
+PE-0038,Expositor(es),5.0,Presencial
+PE-0038,Contenido,4.0,Presencial
+PE-0038,Recepción,5.0,Presencial
+PE-0038,Espacio,5.0,Presencial
+PE-0038,Alimentación,5.0,Presencial
+PE-0038,Manejo del tiempo,4.0,Presencial
+PE-0039,Expositor(es),4.0,Presencial
+PE-0039,Contenido,5.0,Presencial
+PE-0039,Recepción,5.0,Presencial
+PE-0039,Espacio,4.0,Presencial
+PE-0039,Alimentación,4.0,Presencial
+PE-0039,Manejo del tiempo,4.0,Presencial
+PE-0040,Expositor(es),5.0,Presencial
+PE-0040,Contenido,5.0,Presencial
+PE-0040,Recepción,5.0,Presencial
+PE-0040,Espacio,5.0,Presencial
+PE-0040,Alimentación,5.0,Presencial
+PE-0040,Manejo del tiempo,5.0,Presencial
+PE-0041,Expositor(es),5.0,Presencial
+PE-0041,Contenido,5.0,Presencial
+PE-0041,Recepción,5.0,Presencial
+PE-0041,Espacio,5.0,Presencial
+PE-0041,Alimentación,5.0,Presencial
+PE-0041,Manejo del tiempo,5.0,Presencial
+PE-0042,Expositor(es),5.0,Presencial
+PE-0042,Contenido,5.0,Presencial
+PE-0042,Recepción,5.0,Presencial
+PE-0042,Espacio,5.0,Presencial
+PE-0042,Alimentación,5.0,Presencial
+PE-0042,Manejo del tiempo,5.0,Presencial
+PE-0043,Expositor(es),4.0,Presencial
+PE-0043,Contenido,4.0,Presencial
+PE-0043,Recepción,5.0,Presencial
+PE-0043,Espacio,4.0,Presencial
+PE-0043,Alimentación,5.0,Presencial
+PE-0043,Manejo del tiempo,4.0,Presencial
+PE-0044,Expositor(es),5.0,Presencial
+PE-0044,Contenido,5.0,Presencial
+PE-0044,Recepción,5.0,Presencial
+PE-0044,Espacio,5.0,Presencial
+PE-0044,Alimentación,5.0,Presencial
+PE-0044,Manejo del tiempo,5.0,Presencial
+PE-0045,Expositor(es),5.0,Presencial
+PE-0045,Contenido,5.0,Presencial
+PE-0045,Recepción,5.0,Presencial
+PE-0045,Espacio,5.0,Presencial
+PE-0045,Alimentación,5.0,Presencial
+PE-0045,Manejo del tiempo,5.0,Presencial
+PE-0046,Expositor(es),5.0,Presencial
+PE-0046,Contenido,5.0,Presencial
+PE-0046,Recepción,5.0,Presencial
+PE-0046,Espacio,5.0,Presencial
+PE-0046,Alimentación,5.0,Presencial
+PE-0046,Manejo del tiempo,5.0,Presencial
+PE-0049,Expositor(es),5.0,Virtual
+PE-0049,Contenido,5.0,Virtual
+PE-0049,Recepción,5.0,Virtual
+PE-0049,Espacio,5.0,Virtual
+PE-0049,Manejo del tiempo,5.0,Virtual
+PE-0050,Expositor(es),4.0,Virtual
+PE-0050,Contenido,5.0,Virtual
+PE-0050,Recepción,4.0,Virtual
+PE-0050,Espacio,5.0,Virtual
+PE-0050,Manejo del tiempo,4.0,Virtual
+PE-0051,Expositor(es),5.0,Virtual
+PE-0051,Contenido,5.0,Virtual
+PE-0051,Recepción,5.0,Virtual
+PE-0051,Espacio,5.0,Virtual
+PE-0051,Manejo del tiempo,5.0,Virtual
+EP-0001,Locación,5.0,Presencial
+EP-0001,Convocatoria,5.0,Presencial
+EP-0001,Conferencistas,5.0,Presencial
+EP-0001,Relevancia de los temas,5.0,Presencial
+EP-0002,Locación,5.0,Presencial
+EP-0002,Convocatoria,5.0,Presencial
+EP-0002,Conferencistas,5.0,Presencial
+EP-0002,Relevancia de los temas,5.0,Presencial
+EP-0003,Locación,5.0,Presencial
+EP-0003,Convocatoria,5.0,Presencial
+EP-0003,Conferencistas,5.0,Presencial
+EP-0003,Relevancia de los temas,5.0,Presencial
+EP-0004,Locación,5.0,Presencial
+EP-0004,Convocatoria,5.0,Presencial
+EP-0004,Conferencistas,5.0,Presencial
+EP-0004,Relevancia de los temas,5.0,Presencial
+EP-0005,Locación,4.0,Presencial
+EP-0005,Convocatoria,5.0,Presencial
+EP-0005,Conferencistas,4.0,Presencial
+EP-0005,Relevancia de los temas,4.0,Presencial
+EP-0006,Locación,5.0,Presencial
+EP-0006,Convocatoria,5.0,Presencial
+EP-0006,Conferencistas,5.0,Presencial
+EP-0006,Relevancia de los temas,5.0,Presencial
+EP-0007,Locación,4.0,Presencial
+EP-0007,Convocatoria,5.0,Presencial
+EP-0007,Conferencistas,5.0,Presencial
+EP-0007,Relevancia de los temas,5.0,Presencial
+EP-0008,Locación,5.0,Presencial
+EP-0008,Convocatoria,5.0,Presencial
+EP-0008,Conferencistas,5.0,Presencial
+EP-0008,Relevancia de los temas,5.0,Presencial
+EP-0009,Locación,5.0,Presencial
+EP-0009,Convocatoria,5.0,Presencial
+EP-0009,Conferencistas,5.0,Presencial
+EP-0009,Relevancia de los temas,5.0,Presencial
+EP-0010,Locación,5.0,Presencial
+EP-0010,Convocatoria,5.0,Presencial
+EP-0010,Conferencistas,5.0,Presencial
+EP-0010,Relevancia de los temas,5.0,Presencial
+EP-0011,Locación,4.0,Presencial
+EP-0011,Convocatoria,3.0,Presencial
+EP-0011,Conferencistas,4.0,Presencial
+EP-0011,Relevancia de los temas,4.0,Presencial
+EP-0012,Locación,4.0,Presencial
+EP-0012,Convocatoria,4.0,Presencial
+EP-0012,Conferencistas,4.0,Presencial
+EP-0012,Relevancia de los temas,5.0,Presencial
+EP-0013,Locación,4.0,Presencial
+EP-0013,Convocatoria,4.0,Presencial
+EP-0013,Conferencistas,5.0,Presencial
+EP-0013,Relevancia de los temas,5.0,Presencial
+EP-0014,Locación,4.0,Presencial
+EP-0014,Convocatoria,4.0,Presencial
+EP-0014,Conferencistas,5.0,Presencial
+EP-0014,Relevancia de los temas,5.0,Presencial
+EP-0015,Locación,4.0,Presencial
+EP-0015,Convocatoria,5.0,Presencial
+EP-0015,Conferencistas,5.0,Presencial
+EP-0015,Relevancia de los temas,5.0,Presencial
+EP-0016,Locación,3.0,Presencial
+EP-0016,Convocatoria,4.0,Presencial
+EP-0016,Conferencistas,5.0,Presencial
+EP-0016,Relevancia de los temas,5.0,Presencial
+EP-0017,Locación,5.0,Presencial
+EP-0017,Convocatoria,4.0,Presencial
+EP-0017,Conferencistas,5.0,Presencial
+EP-0017,Relevancia de los temas,5.0,Presencial
+EP-0018,Locación,5.0,Presencial
+EP-0018,Convocatoria,5.0,Presencial
+EP-0018,Conferencistas,5.0,Presencial
+EP-0018,Relevancia de los temas,5.0,Presencial
+EP-0019,Locación,5.0,Presencial
+EP-0019,Convocatoria,5.0,Presencial
+EP-0019,Conferencistas,5.0,Presencial
+EP-0019,Relevancia de los temas,5.0,Presencial
+EP-0020,Locación,4.0,Presencial
+EP-0020,Convocatoria,4.0,Presencial
+EP-0020,Conferencistas,4.0,Presencial
+EP-0020,Relevancia de los temas,4.0,Presencial
+EP-0021,Locación,5.0,Presencial
+EP-0021,Convocatoria,4.0,Presencial
+EP-0021,Conferencistas,5.0,Presencial
+EP-0021,Relevancia de los temas,5.0,Presencial
+EP-0022,Locación,5.0,Presencial
+EP-0022,Convocatoria,5.0,Presencial
+EP-0022,Conferencistas,5.0,Presencial
+EP-0022,Relevancia de los temas,5.0,Presencial
+EP-0023,Locación,5.0,Presencial
+EP-0023,Convocatoria,5.0,Presencial
+EP-0023,Conferencistas,5.0,Presencial
+EP-0023,Relevancia de los temas,5.0,Presencial
+EP-0024,Locación,5.0,Presencial
+EP-0024,Convocatoria,5.0,Presencial
+EP-0024,Conferencistas,5.0,Presencial
+EP-0024,Relevancia de los temas,5.0,Presencial
+EP-0025,Locación,5.0,Presencial
+EP-0025,Convocatoria,5.0,Presencial
+EP-0025,Conferencistas,5.0,Presencial
+EP-0025,Relevancia de los temas,5.0,Presencial
+EP-0026,Locación,5.0,Presencial
+EP-0026,Convocatoria,5.0,Presencial
+EP-0026,Conferencistas,5.0,Presencial
+EP-0026,Relevancia de los temas,5.0,Presencial
+EP-0027,Locación,4.0,Presencial
+EP-0027,Convocatoria,5.0,Presencial
+EP-0027,Conferencistas,4.0,Presencial
+EP-0027,Relevancia de los temas,4.0,Presencial
+EP-0028,Locación,5.0,Presencial
+EP-0028,Convocatoria,5.0,Presencial
+EP-0028,Conferencistas,5.0,Presencial
+EP-0028,Relevancia de los temas,5.0,Presencial
+EP-0029,Locación,4.0,Presencial
+EP-0029,Convocatoria,4.0,Presencial
+EP-0029,Conferencistas,5.0,Presencial
+EP-0029,Relevancia de los temas,5.0,Presencial
+EP-0030,Locación,5.0,Presencial
+EP-0030,Convocatoria,5.0,Presencial
+EP-0030,Conferencistas,5.0,Presencial
+EP-0030,Relevancia de los temas,5.0,Presencial
+EP-0031,Locación,5.0,Presencial
+EP-0031,Convocatoria,5.0,Presencial
+EP-0031,Conferencistas,5.0,Presencial
+EP-0031,Relevancia de los temas,5.0,Presencial
+EP-0032,Locación,5.0,Presencial
+EP-0032,Convocatoria,5.0,Presencial
+EP-0032,Conferencistas,5.0,Presencial
+EP-0032,Relevancia de los temas,5.0,Presencial
+EP-0033,Locación,5.0,Presencial
+EP-0033,Convocatoria,5.0,Presencial
+EP-0033,Conferencistas,5.0,Presencial
+EP-0033,Relevancia de los temas,5.0,Presencial
+EP-0034,Locación,5.0,Presencial
+EP-0034,Convocatoria,4.0,Presencial
+EP-0034,Conferencistas,5.0,Presencial
+EP-0034,Relevancia de los temas,5.0,Presencial
+EP-0035,Locación,4.0,Presencial
+EP-0035,Convocatoria,5.0,Presencial
+EP-0035,Conferencistas,5.0,Presencial
+EP-0035,Relevancia de los temas,5.0,Presencial
+EP-0036,Locación,5.0,Presencial
+EP-0036,Convocatoria,5.0,Presencial
+EP-0036,Conferencistas,5.0,Presencial
+EP-0036,Relevancia de los temas,5.0,Presencial
+EP-0037,Locación,5.0,Presencial
+EP-0037,Convocatoria,5.0,Presencial
+EP-0037,Conferencistas,5.0,Presencial
+EP-0037,Relevancia de los temas,5.0,Presencial
+EP-0038,Locación,5.0,Presencial
+EP-0038,Convocatoria,5.0,Presencial
+EP-0038,Conferencistas,5.0,Presencial
+EP-0038,Relevancia de los temas,5.0,Presencial
+EP-0039,Locación,5.0,Presencial
+EP-0039,Convocatoria,5.0,Presencial
+EP-0039,Conferencistas,5.0,Presencial
+EP-0039,Relevancia de los temas,5.0,Presencial
+EP-0040,Locación,5.0,Presencial
+EP-0040,Convocatoria,5.0,Presencial
+EP-0040,Conferencistas,5.0,Presencial
+EP-0040,Relevancia de los temas,5.0,Presencial
+EP-0041,Locación,5.0,Presencial
+EP-0041,Convocatoria,5.0,Presencial
+EP-0041,Conferencistas,5.0,Presencial
+EP-0041,Relevancia de los temas,5.0,Presencial
+EP-0042,Locación,5.0,Presencial
+EP-0042,Convocatoria,5.0,Presencial
+EP-0042,Conferencistas,5.0,Presencial
+EP-0042,Relevancia de los temas,5.0,Presencial
+EP-0043,Locación,5.0,Presencial
+EP-0043,Convocatoria,5.0,Presencial
+EP-0043,Conferencistas,5.0,Presencial
+EP-0043,Relevancia de los temas,5.0,Presencial
+EP-0044,Locación,5.0,Presencial
+EP-0044,Convocatoria,5.0,Presencial
+EP-0044,Conferencistas,5.0,Presencial
+EP-0044,Relevancia de los temas,5.0,Presencial
+EP-0045,Locación,5.0,Presencial
+EP-0045,Convocatoria,5.0,Presencial
+EP-0045,Conferencistas,5.0,Presencial
+EP-0045,Relevancia de los temas,5.0,Presencial
+EP-0046,Locación,5.0,Presencial
+EP-0046,Convocatoria,4.0,Presencial
+EP-0046,Conferencistas,5.0,Presencial
+EP-0046,Relevancia de los temas,5.0,Presencial
+EP-0047,Locación,5.0,Presencial
+EP-0047,Convocatoria,5.0,Presencial
+EP-0047,Conferencistas,3.0,Presencial
+EP-0047,Relevancia de los temas,4.0,Presencial
+EP-0048,Locación,5.0,Presencial
+EP-0048,Convocatoria,5.0,Presencial
+EP-0048,Conferencistas,5.0,Presencial
+EP-0048,Relevancia de los temas,5.0,Presencial
+EP-0049,Locación,5.0,Presencial
+EP-0049,Convocatoria,5.0,Presencial
+EP-0049,Conferencistas,5.0,Presencial
+EP-0049,Relevancia de los temas,2.0,Presencial
+EP-0050,Locación,5.0,Presencial
+EP-0050,Convocatoria,5.0,Presencial
+EP-0050,Conferencistas,3.0,Presencial
+EP-0050,Relevancia de los temas,4.0,Presencial
+EP-0051,Locación,5.0,Presencial
+EP-0051,Convocatoria,5.0,Presencial
+EP-0051,Conferencistas,5.0,Presencial
+EP-0051,Relevancia de los temas,5.0,Presencial
+EP-0052,Locación,5.0,Presencial
+EP-0052,Convocatoria,5.0,Presencial
+EP-0052,Conferencistas,5.0,Presencial
+EP-0052,Relevancia de los temas,5.0,Presencial
+EP-0053,Locación,5.0,Presencial
+EP-0053,Convocatoria,5.0,Presencial
+EP-0053,Conferencistas,5.0,Presencial
+EP-0053,Relevancia de los temas,5.0,Presencial
+EP-0054,Locación,5.0,Presencial
+EP-0054,Convocatoria,5.0,Presencial
+EP-0054,Conferencistas,5.0,Presencial
+EP-0054,Relevancia de los temas,5.0,Presencial
+EP-0055,Locación,5.0,Presencial
+EP-0055,Convocatoria,5.0,Presencial
+EP-0055,Conferencistas,5.0,Presencial
+EP-0055,Relevancia de los temas,5.0,Presencial
+EP-0056,Locación,4.0,Presencial
+EP-0056,Convocatoria,4.0,Presencial
+EP-0056,Conferencistas,5.0,Presencial
+EP-0056,Relevancia de los temas,4.0,Presencial
+EP-0057,Locación,4.0,Presencial
+EP-0057,Convocatoria,4.0,Presencial
+EP-0057,Conferencistas,5.0,Presencial
+EP-0057,Relevancia de los temas,4.0,Presencial
+EP-0058,Locación,3.0,Presencial
+EP-0058,Convocatoria,5.0,Presencial
+EP-0058,Conferencistas,5.0,Presencial
+EP-0058,Relevancia de los temas,5.0,Presencial
+EP-0059,Locación,5.0,Presencial
+EP-0059,Convocatoria,5.0,Presencial
+EP-0059,Conferencistas,4.0,Presencial
+EP-0059,Relevancia de los temas,4.0,Presencial
+EP-0060,Locación,5.0,Presencial
+EP-0060,Convocatoria,5.0,Presencial
+EP-0060,Conferencistas,5.0,Presencial
+EP-0060,Relevancia de los temas,5.0,Presencial
+EP-0061,Locación,5.0,Presencial
+EP-0061,Convocatoria,4.0,Presencial
+EP-0061,Conferencistas,5.0,Presencial
+EP-0061,Relevancia de los temas,5.0,Presencial
+EP-0062,Locación,5.0,Presencial
+EP-0062,Convocatoria,5.0,Presencial
+EP-0062,Conferencistas,3.0,Presencial
+EP-0062,Relevancia de los temas,3.0,Presencial
+EP-0063,Locación,5.0,Presencial
+EP-0063,Convocatoria,5.0,Presencial
+EP-0063,Conferencistas,4.0,Presencial
+EP-0063,Relevancia de los temas,4.0,Presencial
+EP-0064,Locación,5.0,Presencial
+EP-0064,Convocatoria,4.0,Presencial
+EP-0064,Conferencistas,4.0,Presencial
+EP-0064,Relevancia de los temas,4.0,Presencial
+EP-0065,Locación,4.0,Presencial
+EP-0065,Convocatoria,5.0,Presencial
+EP-0065,Conferencistas,5.0,Presencial
+EP-0065,Relevancia de los temas,5.0,Presencial
+EP-0066,Locación,5.0,Presencial
+EP-0066,Convocatoria,3.0,Presencial
+EP-0066,Conferencistas,4.0,Presencial
+EP-0066,Relevancia de los temas,5.0,Presencial
+EP-0067,Locación,5.0,Presencial
+EP-0067,Convocatoria,5.0,Presencial
+EP-0067,Conferencistas,5.0,Presencial
+EP-0067,Relevancia de los temas,5.0,Presencial
+EP-0068,Locación,5.0,Presencial
+EP-0068,Convocatoria,5.0,Presencial
+EP-0068,Conferencistas,5.0,Presencial
+EP-0068,Relevancia de los temas,5.0,Presencial
+EP-0069,Locación,5.0,Presencial
+EP-0069,Convocatoria,4.0,Presencial
+EP-0069,Conferencistas,4.0,Presencial
+EP-0069,Relevancia de los temas,4.0,Presencial
+EP-0070,Locación,5.0,Presencial
+EP-0070,Convocatoria,5.0,Presencial
+EP-0070,Conferencistas,5.0,Presencial
+EP-0070,Relevancia de los temas,5.0,Presencial
+EP-0071,Locación,5.0,Presencial
+EP-0071,Convocatoria,5.0,Presencial
+EP-0071,Conferencistas,5.0,Presencial
+EP-0071,Relevancia de los temas,5.0,Presencial
+EP-0072,Locación,3.0,Presencial
+EP-0072,Convocatoria,3.0,Presencial
+EP-0072,Conferencistas,4.0,Presencial
+EP-0072,Relevancia de los temas,3.0,Presencial
+EP-0073,Locación,5.0,Presencial
+EP-0073,Convocatoria,5.0,Presencial
+EP-0073,Conferencistas,4.0,Presencial
+EP-0073,Relevancia de los temas,5.0,Presencial
+EP-0074,Locación,5.0,Presencial
+EP-0074,Convocatoria,5.0,Presencial
+EP-0074,Conferencistas,5.0,Presencial
+EP-0074,Relevancia de los temas,5.0,Presencial
+EP-0075,Locación,4.0,Presencial
+EP-0075,Convocatoria,5.0,Presencial
+EP-0075,Conferencistas,5.0,Presencial
+EP-0075,Relevancia de los temas,4.0,Presencial
+EP-0076,Locación,5.0,Presencial
+EP-0076,Convocatoria,3.0,Presencial
+EP-0076,Conferencistas,5.0,Presencial
+EP-0076,Relevancia de los temas,5.0,Presencial
+EP-0077,Locación,5.0,Presencial
+EP-0077,Convocatoria,5.0,Presencial
+EP-0077,Conferencistas,5.0,Presencial
+EP-0077,Relevancia de los temas,5.0,Presencial
+EP-0078,Locación,5.0,Presencial
+EP-0078,Convocatoria,5.0,Presencial
+EP-0078,Conferencistas,5.0,Presencial
+EP-0078,Relevancia de los temas,5.0,Presencial
+EP-0079,Locación,5.0,Presencial
+EP-0079,Convocatoria,5.0,Presencial
+EP-0079,Conferencistas,5.0,Presencial
+EP-0079,Relevancia de los temas,5.0,Presencial
+EP-0080,Locación,5.0,Presencial
+EP-0080,Convocatoria,5.0,Presencial
+EP-0080,Conferencistas,5.0,Presencial
+EP-0080,Relevancia de los temas,5.0,Presencial
+EP-0081,Locación,5.0,Presencial
+EP-0081,Convocatoria,5.0,Presencial
+EP-0081,Conferencistas,5.0,Presencial
+EP-0081,Relevancia de los temas,5.0,Presencial
+EP-0082,Locación,5.0,Presencial
+EP-0082,Convocatoria,4.0,Presencial
+EP-0082,Conferencistas,5.0,Presencial
+EP-0082,Relevancia de los temas,5.0,Presencial
+EP-0083,Locación,5.0,Presencial
+EP-0083,Convocatoria,4.0,Presencial
+EP-0083,Conferencistas,5.0,Presencial
+EP-0083,Relevancia de los temas,5.0,Presencial
+EP-0084,Locación,4.0,Presencial
+EP-0084,Convocatoria,4.0,Presencial
+EP-0084,Conferencistas,4.0,Presencial
+EP-0084,Relevancia de los temas,4.0,Presencial
+EP-0085,Locación,5.0,Presencial
+EP-0085,Convocatoria,5.0,Presencial
+EP-0085,Conferencistas,4.0,Presencial
+EP-0085,Relevancia de los temas,5.0,Presencial
+EP-0086,Locación,5.0,Presencial
+EP-0086,Convocatoria,5.0,Presencial
+EP-0086,Conferencistas,5.0,Presencial
+EP-0086,Relevancia de los temas,5.0,Presencial
+EP-0087,Locación,5.0,Presencial
+EP-0087,Convocatoria,4.0,Presencial
+EP-0087,Conferencistas,5.0,Presencial
+EP-0087,Relevancia de los temas,5.0,Presencial
+EP-0088,Locación,5.0,Presencial
+EP-0088,Convocatoria,5.0,Presencial
+EP-0088,Conferencistas,5.0,Presencial
+EP-0088,Relevancia de los temas,5.0,Presencial
+EP-0089,Locación,5.0,Presencial
+EP-0089,Convocatoria,5.0,Presencial
+EP-0089,Conferencistas,5.0,Presencial
+EP-0089,Relevancia de los temas,5.0,Presencial
+EP-0090,Locación,5.0,Presencial
+EP-0090,Convocatoria,5.0,Presencial
+EP-0090,Conferencistas,5.0,Presencial
+EP-0090,Relevancia de los temas,5.0,Presencial
+EP-0091,Locación,5.0,Presencial
+EP-0091,Convocatoria,5.0,Presencial
+EP-0091,Conferencistas,5.0,Presencial
+EP-0091,Relevancia de los temas,5.0,Presencial
+EP-0092,Locación,5.0,Presencial
+EP-0092,Convocatoria,4.0,Presencial
+EP-0092,Conferencistas,4.0,Presencial
+EP-0092,Relevancia de los temas,5.0,Presencial
+EP-0093,Locación,5.0,Presencial
+EP-0093,Convocatoria,5.0,Presencial
+EP-0093,Conferencistas,5.0,Presencial
+EP-0093,Relevancia de los temas,5.0,Presencial
+EP-0094,Locación,5.0,Presencial
+EP-0094,Convocatoria,5.0,Presencial
+EP-0094,Conferencistas,5.0,Presencial
+EP-0094,Relevancia de los temas,5.0,Presencial
+EP-0095,Locación,5.0,Presencial
+EP-0095,Convocatoria,5.0,Presencial
+EP-0095,Conferencistas,5.0,Presencial
+EP-0095,Relevancia de los temas,5.0,Presencial
+EP-0096,Locación,5.0,Presencial
+EP-0096,Convocatoria,5.0,Presencial
+EP-0096,Conferencistas,5.0,Presencial
+EP-0096,Relevancia de los temas,5.0,Presencial
+EP-0097,Locación,5.0,Presencial
+EP-0097,Convocatoria,5.0,Presencial
+EP-0097,Conferencistas,4.0,Presencial
+EP-0097,Relevancia de los temas,4.0,Presencial
+EP-0098,Locación,5.0,Presencial
+EP-0098,Convocatoria,5.0,Presencial
+EP-0098,Conferencistas,5.0,Presencial
+EP-0098,Relevancia de los temas,5.0,Presencial
+EP-0099,Locación,5.0,Presencial
+EP-0099,Convocatoria,5.0,Presencial
+EP-0099,Conferencistas,5.0,Presencial
+EP-0099,Relevancia de los temas,5.0,Presencial
+EP-0100,Locación,5.0,Presencial
+EP-0100,Convocatoria,5.0,Presencial
+EP-0100,Conferencistas,5.0,Presencial
+EP-0100,Relevancia de los temas,5.0,Presencial
+EP-0101,Locación,5.0,Presencial
+EP-0101,Convocatoria,5.0,Presencial
+EP-0101,Conferencistas,5.0,Presencial
+EP-0101,Relevancia de los temas,5.0,Presencial
+EP-0102,Locación,5.0,Presencial
+EP-0102,Convocatoria,5.0,Presencial
+EP-0102,Conferencistas,5.0,Presencial
+EP-0102,Relevancia de los temas,4.0,Presencial
+EP-0103,Locación,4.0,Presencial
+EP-0103,Convocatoria,4.0,Presencial
+EP-0103,Conferencistas,4.0,Presencial
+EP-0103,Relevancia de los temas,4.0,Presencial
+EP-0104,Locación,5.0,Presencial
+EP-0104,Convocatoria,5.0,Presencial
+EP-0104,Conferencistas,5.0,Presencial
+EP-0104,Relevancia de los temas,5.0,Presencial
+EP-0105,Locación,4.0,Presencial
+EP-0105,Convocatoria,5.0,Presencial
+EP-0105,Conferencistas,5.0,Presencial
+EP-0105,Relevancia de los temas,5.0,Presencial
+EP-0106,Locación,5.0,Presencial
+EP-0106,Convocatoria,5.0,Presencial
+EP-0106,Conferencistas,5.0,Presencial
+EP-0106,Relevancia de los temas,5.0,Presencial
+EP-0107,Locación,5.0,Presencial
+EP-0107,Convocatoria,4.0,Presencial
+EP-0107,Conferencistas,4.0,Presencial
+EP-0107,Relevancia de los temas,5.0,Presencial
+EP-0108,Locación,5.0,Presencial
+EP-0108,Convocatoria,5.0,Presencial
+EP-0108,Conferencistas,5.0,Presencial
+EP-0108,Relevancia de los temas,5.0,Presencial
+EP-0109,Locación,5.0,Presencial
+EP-0109,Convocatoria,5.0,Presencial
+EP-0109,Conferencistas,5.0,Presencial
+EP-0109,Relevancia de los temas,5.0,Presencial
+EP-0110,Locación,5.0,Presencial
+EP-0110,Convocatoria,4.0,Presencial
+EP-0110,Conferencistas,5.0,Presencial
+EP-0110,Relevancia de los temas,5.0,Presencial
+EP-0111,Locación,5.0,Presencial
+EP-0111,Convocatoria,5.0,Presencial
+EP-0111,Conferencistas,5.0,Presencial
+EP-0111,Relevancia de los temas,5.0,Presencial
+EP-0112,Locación,5.0,Presencial
+EP-0112,Convocatoria,5.0,Presencial
+EP-0112,Conferencistas,5.0,Presencial
+EP-0112,Relevancia de los temas,5.0,Presencial
+EP-0113,Locación,5.0,Presencial
+EP-0113,Convocatoria,5.0,Presencial
+EP-0113,Conferencistas,5.0,Presencial
+EP-0113,Relevancia de los temas,5.0,Presencial
+EP-0114,Locación,5.0,Presencial
+EP-0114,Convocatoria,5.0,Presencial
+EP-0114,Conferencistas,5.0,Presencial
+EP-0114,Relevancia de los temas,5.0,Presencial
+EP-0115,Locación,5.0,Presencial
+EP-0115,Convocatoria,5.0,Presencial
+EP-0115,Conferencistas,5.0,Presencial
+EP-0115,Relevancia de los temas,5.0,Presencial
+EP-0116,Locación,5.0,Presencial
+EP-0116,Convocatoria,5.0,Presencial
+EP-0116,Conferencistas,5.0,Presencial
+EP-0116,Relevancia de los temas,5.0,Presencial
+EP-0117,Locación,5.0,Presencial
+EP-0117,Convocatoria,5.0,Presencial
+EP-0117,Conferencistas,4.0,Presencial
+EP-0117,Relevancia de los temas,5.0,Presencial
+EP-0118,Locación,5.0,Presencial
+EP-0118,Convocatoria,5.0,Presencial
+EP-0118,Conferencistas,5.0,Presencial
+EP-0118,Relevancia de los temas,5.0,Presencial
+EP-0119,Locación,5.0,Presencial
+EP-0119,Convocatoria,5.0,Presencial
+EP-0119,Conferencistas,5.0,Presencial
+EP-0119,Relevancia de los temas,5.0,Presencial
+EP-0120,Locación,5.0,Presencial
+EP-0120,Convocatoria,4.0,Presencial
+EP-0120,Conferencistas,5.0,Presencial
+EP-0120,Relevancia de los temas,4.0,Presencial
+EP-0121,Locación,5.0,Presencial
+EP-0121,Convocatoria,5.0,Presencial
+EP-0121,Conferencistas,5.0,Presencial
+EP-0121,Relevancia de los temas,5.0,Presencial
+EP-0122,Locación,4.0,Presencial
+EP-0122,Convocatoria,3.0,Presencial
+EP-0122,Conferencistas,4.0,Presencial
+EP-0122,Relevancia de los temas,3.0,Presencial
+EP-0123,Locación,5.0,Presencial
+EP-0123,Convocatoria,5.0,Presencial
+EP-0123,Conferencistas,5.0,Presencial
+EP-0123,Relevancia de los temas,5.0,Presencial
+EP-0124,Locación,5.0,Presencial
+EP-0124,Convocatoria,4.0,Presencial
+EP-0124,Conferencistas,5.0,Presencial
+EP-0124,Relevancia de los temas,4.0,Presencial
+EP-0125,Locación,4.0,Presencial
+EP-0125,Convocatoria,4.0,Presencial
+EP-0125,Conferencistas,4.0,Presencial
+EP-0125,Relevancia de los temas,5.0,Presencial
+EP-0126,Locación,5.0,Presencial
+EP-0126,Convocatoria,5.0,Presencial
+EP-0126,Conferencistas,5.0,Presencial
+EP-0126,Relevancia de los temas,5.0,Presencial
+EP-0127,Locación,5.0,Presencial
+EP-0127,Convocatoria,5.0,Presencial
+EP-0127,Conferencistas,5.0,Presencial
+EP-0127,Relevancia de los temas,5.0,Presencial
+EP-0128,Locación,5.0,Presencial
+EP-0128,Convocatoria,5.0,Presencial
+EP-0128,Conferencistas,5.0,Presencial
+EP-0128,Relevancia de los temas,5.0,Presencial
+EP-0129,Locación,5.0,Presencial
+EP-0129,Convocatoria,5.0,Presencial
+EP-0129,Conferencistas,4.0,Presencial
+EP-0129,Relevancia de los temas,5.0,Presencial
+EP-0130,Locación,4.0,Presencial
+EP-0130,Convocatoria,4.0,Presencial
+EP-0130,Conferencistas,5.0,Presencial
+EP-0130,Relevancia de los temas,4.0,Presencial
+EP-0131,Locación,5.0,Presencial
+EP-0131,Convocatoria,5.0,Presencial
+EP-0131,Conferencistas,5.0,Presencial
+EP-0131,Relevancia de los temas,5.0,Presencial
+EP-0132,Locación,4.0,Presencial
+EP-0132,Convocatoria,4.0,Presencial
+EP-0132,Conferencistas,4.0,Presencial
+EP-0132,Relevancia de los temas,5.0,Presencial
+EP-0133,Locación,5.0,Presencial
+EP-0133,Convocatoria,5.0,Presencial
+EP-0133,Conferencistas,5.0,Presencial
+EP-0133,Relevancia de los temas,5.0,Presencial
+EP-0134,Locación,5.0,Presencial
+EP-0134,Convocatoria,5.0,Presencial
+EP-0134,Conferencistas,5.0,Presencial
+EP-0134,Relevancia de los temas,5.0,Presencial
+EP-0135,Locación,4.0,Presencial
+EP-0135,Convocatoria,5.0,Presencial
+EP-0135,Conferencistas,5.0,Presencial
+EP-0135,Relevancia de los temas,5.0,Presencial
+EP-0136,Locación,5.0,Presencial
+EP-0136,Convocatoria,5.0,Presencial
+EP-0136,Conferencistas,5.0,Presencial
+EP-0136,Relevancia de los temas,5.0,Presencial
+EP-0137,Locación,5.0,Presencial
+EP-0137,Convocatoria,5.0,Presencial
+EP-0137,Conferencistas,5.0,Presencial
+EP-0137,Relevancia de los temas,5.0,Presencial
+EP-0138,Locación,5.0,Presencial
+EP-0138,Convocatoria,5.0,Presencial
+EP-0138,Conferencistas,4.0,Presencial
+EP-0138,Relevancia de los temas,4.0,Presencial
+EP-0139,Locación,4.0,Presencial
+EP-0139,Convocatoria,3.0,Presencial
+EP-0139,Conferencistas,3.0,Presencial
+EP-0139,Relevancia de los temas,4.0,Presencial
+EP-0140,Locación,5.0,Presencial
+EP-0140,Convocatoria,5.0,Presencial
+EP-0140,Conferencistas,5.0,Presencial
+EP-0140,Relevancia de los temas,5.0,Presencial
+EP-0141,Locación,4.0,Presencial
+EP-0141,Convocatoria,4.0,Presencial
+EP-0141,Conferencistas,4.0,Presencial
+EP-0141,Relevancia de los temas,4.0,Presencial
+EP-0142,Locación,5.0,Presencial
+EP-0142,Convocatoria,5.0,Presencial
+EP-0142,Conferencistas,5.0,Presencial
+EP-0142,Relevancia de los temas,5.0,Presencial
+EP-0143,Locación,4.0,Presencial
+EP-0143,Convocatoria,4.0,Presencial
+EP-0143,Conferencistas,3.0,Presencial
+EP-0143,Relevancia de los temas,3.0,Presencial
+EP-0144,Locación,5.0,Presencial
+EP-0144,Convocatoria,5.0,Presencial
+EP-0144,Conferencistas,5.0,Presencial
+EP-0144,Relevancia de los temas,5.0,Presencial
+EP-0145,Locación,5.0,Presencial
+EP-0145,Convocatoria,5.0,Presencial
+EP-0145,Conferencistas,5.0,Presencial
+EP-0145,Relevancia de los temas,5.0,Presencial
+EP-0146,Locación,5.0,Presencial
+EP-0146,Convocatoria,5.0,Presencial
+EP-0146,Conferencistas,5.0,Presencial
+EP-0146,Relevancia de los temas,5.0,Presencial
+EP-0147,Locación,5.0,Presencial
+EP-0147,Convocatoria,5.0,Presencial
+EP-0147,Conferencistas,5.0,Presencial
+EP-0147,Relevancia de los temas,5.0,Presencial
+EP-0148,Locación,3.0,Presencial
+EP-0148,Convocatoria,5.0,Presencial
+EP-0148,Conferencistas,5.0,Presencial
+EP-0148,Relevancia de los temas,5.0,Presencial
+EP-0149,Locación,5.0,Presencial
+EP-0149,Convocatoria,5.0,Presencial
+EP-0149,Conferencistas,5.0,Presencial
+EP-0149,Relevancia de los temas,5.0,Presencial
+EP-0150,Locación,5.0,Presencial
+EP-0150,Convocatoria,5.0,Presencial
+EP-0150,Conferencistas,5.0,Presencial
+EP-0150,Relevancia de los temas,5.0,Presencial
+EP-0151,Locación,5.0,Presencial
+EP-0151,Convocatoria,4.0,Presencial
+EP-0151,Conferencistas,4.0,Presencial
+EP-0151,Relevancia de los temas,5.0,Presencial
+EP-0152,Locación,5.0,Presencial
+EP-0152,Convocatoria,5.0,Presencial
+EP-0152,Conferencistas,5.0,Presencial
+EP-0152,Relevancia de los temas,5.0,Presencial
+EP-0153,Locación,5.0,Presencial
+EP-0153,Convocatoria,5.0,Presencial
+EP-0153,Conferencistas,5.0,Presencial
+EP-0153,Relevancia de los temas,5.0,Presencial
+EP-0154,Locación,5.0,Presencial
+EP-0154,Convocatoria,4.0,Presencial
+EP-0154,Conferencistas,5.0,Presencial
+EP-0154,Relevancia de los temas,5.0,Presencial
+EP-0155,Locación,5.0,Presencial
+EP-0155,Convocatoria,5.0,Presencial
+EP-0155,Conferencistas,5.0,Presencial
+EP-0155,Relevancia de los temas,5.0,Presencial
+EP-0156,Locación,5.0,Presencial
+EP-0156,Convocatoria,5.0,Presencial
+EP-0156,Conferencistas,5.0,Presencial
+EP-0156,Relevancia de los temas,5.0,Presencial
+EP-0157,Locación,5.0,Presencial
+EP-0157,Convocatoria,5.0,Presencial
+EP-0157,Conferencistas,5.0,Presencial
+EP-0157,Relevancia de los temas,5.0,Presencial
+EP-0158,Locación,5.0,Presencial
+EP-0158,Convocatoria,5.0,Presencial
+EP-0158,Conferencistas,5.0,Presencial
+EP-0158,Relevancia de los temas,5.0,Presencial
+EP-0159,Locación,5.0,Presencial
+EP-0159,Convocatoria,5.0,Presencial
+EP-0159,Conferencistas,4.0,Presencial
+EP-0159,Relevancia de los temas,5.0,Presencial
+EP-0160,Locación,5.0,Presencial
+EP-0160,Convocatoria,5.0,Presencial
+EP-0160,Conferencistas,5.0,Presencial
+EP-0160,Relevancia de los temas,4.0,Presencial
+EP-0161,Locación,5.0,Presencial
+EP-0161,Convocatoria,5.0,Presencial
+EP-0161,Conferencistas,5.0,Presencial
+EP-0161,Relevancia de los temas,5.0,Presencial
+EP-0162,Locación,4.0,Presencial
+EP-0162,Convocatoria,4.0,Presencial
+EP-0162,Conferencistas,5.0,Presencial
+EP-0162,Relevancia de los temas,5.0,Presencial
+EP-0163,Locación,5.0,Presencial
+EP-0163,Convocatoria,5.0,Presencial
+EP-0163,Conferencistas,5.0,Presencial
+EP-0163,Relevancia de los temas,5.0,Presencial
+EP-0164,Locación,5.0,Presencial
+EP-0164,Convocatoria,4.0,Presencial
+EP-0164,Conferencistas,4.0,Presencial
+EP-0164,Relevancia de los temas,4.0,Presencial
+EP-0165,Locación,5.0,Presencial
+EP-0165,Convocatoria,5.0,Presencial
+EP-0165,Conferencistas,5.0,Presencial
+EP-0165,Relevancia de los temas,5.0,Presencial
+EP-0166,Locación,5.0,Presencial
+EP-0166,Convocatoria,5.0,Presencial
+EP-0166,Conferencistas,5.0,Presencial
+EP-0166,Relevancia de los temas,5.0,Presencial
+EP-0167,Locación,4.0,Presencial
+EP-0167,Convocatoria,4.0,Presencial
+EP-0167,Conferencistas,4.0,Presencial
+EP-0167,Relevancia de los temas,4.0,Presencial
+EP-0168,Locación,5.0,Presencial
+EP-0168,Convocatoria,4.0,Presencial
+EP-0168,Conferencistas,5.0,Presencial
+EP-0168,Relevancia de los temas,5.0,Presencial
+EP-0169,Locación,5.0,Presencial
+EP-0169,Convocatoria,5.0,Presencial
+EP-0169,Conferencistas,5.0,Presencial
+EP-0169,Relevancia de los temas,5.0,Presencial
+EP-0170,Locación,5.0,Presencial
+EP-0170,Convocatoria,5.0,Presencial
+EP-0170,Conferencistas,5.0,Presencial
+EP-0170,Relevancia de los temas,5.0,Presencial
+EP-0171,Locación,5.0,Presencial
+EP-0171,Convocatoria,4.0,Presencial
+EP-0171,Conferencistas,5.0,Presencial
+EP-0171,Relevancia de los temas,5.0,Presencial
+EP-0172,Locación,5.0,Presencial
+EP-0172,Convocatoria,5.0,Presencial
+EP-0172,Conferencistas,5.0,Presencial
+EP-0172,Relevancia de los temas,5.0,Presencial
+EP-0173,Locación,5.0,Presencial
+EP-0173,Convocatoria,5.0,Presencial
+EP-0173,Conferencistas,5.0,Presencial
+EP-0173,Relevancia de los temas,5.0,Presencial
+EP-0174,Locación,5.0,Presencial
+EP-0174,Convocatoria,5.0,Presencial
+EP-0174,Conferencistas,4.0,Presencial
+EP-0174,Relevancia de los temas,3.0,Presencial
+EP-0175,Locación,5.0,Presencial
+EP-0175,Convocatoria,5.0,Presencial
+EP-0175,Conferencistas,5.0,Presencial
+EP-0175,Relevancia de los temas,5.0,Presencial
+EP-0176,Locación,5.0,Presencial
+EP-0176,Convocatoria,5.0,Presencial
+EP-0176,Conferencistas,5.0,Presencial
+EP-0176,Relevancia de los temas,4.0,Presencial
+EP-0177,Locación,5.0,Presencial
+EP-0177,Convocatoria,5.0,Presencial
+EP-0177,Conferencistas,5.0,Presencial
+EP-0177,Relevancia de los temas,5.0,Presencial
+EP-0178,Locación,5.0,Presencial
+EP-0178,Convocatoria,5.0,Presencial
+EP-0178,Conferencistas,4.0,Presencial
+EP-0178,Relevancia de los temas,4.0,Presencial
+EP-0179,Locación,5.0,Presencial
+EP-0179,Convocatoria,5.0,Presencial
+EP-0179,Conferencistas,5.0,Presencial
+EP-0179,Relevancia de los temas,5.0,Presencial
+EP-0180,Locación,5.0,Presencial
+EP-0180,Convocatoria,5.0,Presencial
+EP-0180,Conferencistas,5.0,Presencial
+EP-0180,Relevancia de los temas,5.0,Presencial
+EP-0181,Locación,5.0,Presencial
+EP-0181,Convocatoria,5.0,Presencial
+EP-0181,Conferencistas,5.0,Presencial
+EP-0181,Relevancia de los temas,3.0,Presencial
+EP-0182,Locación,5.0,Presencial
+EP-0182,Convocatoria,5.0,Presencial
+EP-0182,Conferencistas,5.0,Presencial
+EP-0182,Relevancia de los temas,5.0,Presencial
+EP-0183,Locación,5.0,Presencial
+EP-0183,Convocatoria,4.0,Presencial
+EP-0183,Conferencistas,5.0,Presencial
+EP-0183,Relevancia de los temas,5.0,Presencial
+EP-0184,Locación,5.0,Presencial
+EP-0184,Convocatoria,5.0,Presencial
+EP-0184,Conferencistas,5.0,Presencial
+EP-0184,Relevancia de los temas,5.0,Presencial
+EP-0185,Locación,5.0,Presencial
+EP-0185,Convocatoria,5.0,Presencial
+EP-0185,Conferencistas,5.0,Presencial
+EP-0185,Relevancia de los temas,5.0,Presencial
+EP-0186,Locación,5.0,Presencial
+EP-0186,Convocatoria,5.0,Presencial
+EP-0186,Conferencistas,5.0,Presencial
+EP-0186,Relevancia de los temas,5.0,Presencial
+EP-0187,Locación,5.0,Presencial
+EP-0187,Convocatoria,5.0,Presencial
+EP-0187,Conferencistas,5.0,Presencial
+EP-0187,Relevancia de los temas,5.0,Presencial
+EP-0188,Locación,5.0,Presencial
+EP-0188,Convocatoria,5.0,Presencial
+EP-0188,Conferencistas,5.0,Presencial
+EP-0188,Relevancia de los temas,5.0,Presencial
+EP-0189,Locación,5.0,Presencial
+EP-0189,Convocatoria,4.0,Presencial
+EP-0189,Conferencistas,5.0,Presencial
+EP-0189,Relevancia de los temas,5.0,Presencial
+EP-0190,Locación,5.0,Presencial
+EP-0190,Convocatoria,5.0,Presencial
+EP-0190,Conferencistas,5.0,Presencial
+EP-0190,Relevancia de los temas,5.0,Presencial
+EP-0191,Locación,4.0,Presencial
+EP-0191,Convocatoria,5.0,Presencial
+EP-0191,Conferencistas,5.0,Presencial
+EP-0191,Relevancia de los temas,5.0,Presencial
+EP-0192,Locación,5.0,Presencial
+EP-0192,Convocatoria,4.0,Presencial
+EP-0192,Conferencistas,5.0,Presencial
+EP-0192,Relevancia de los temas,5.0,Presencial
+EP-0193,Locación,4.0,Presencial
+EP-0193,Convocatoria,4.0,Presencial
+EP-0193,Conferencistas,5.0,Presencial
+EP-0193,Relevancia de los temas,5.0,Presencial
+EP-0194,Locación,5.0,Presencial
+EP-0194,Convocatoria,4.0,Presencial
+EP-0194,Conferencistas,4.0,Presencial
+EP-0194,Relevancia de los temas,4.0,Presencial
+EP-0195,Locación,5.0,Presencial
+EP-0195,Convocatoria,5.0,Presencial
+EP-0195,Conferencistas,5.0,Presencial
+EP-0195,Relevancia de los temas,5.0,Presencial
+EP-0196,Locación,5.0,Presencial
+EP-0196,Convocatoria,5.0,Presencial
+EP-0196,Conferencistas,5.0,Presencial
+EP-0196,Relevancia de los temas,5.0,Presencial
+EP-0197,Locación,4.0,Presencial
+EP-0197,Convocatoria,5.0,Presencial
+EP-0197,Conferencistas,4.0,Presencial
+EP-0197,Relevancia de los temas,4.0,Presencial
+EP-0198,Locación,4.0,Presencial
+EP-0198,Convocatoria,4.0,Presencial
+EP-0198,Conferencistas,4.0,Presencial
+EP-0198,Relevancia de los temas,4.0,Presencial
+EP-0199,Locación,5.0,Presencial
+EP-0199,Convocatoria,5.0,Presencial
+EP-0199,Conferencistas,5.0,Presencial
+EP-0199,Relevancia de los temas,5.0,Presencial
+EP-0200,Locación,5.0,Presencial
+EP-0200,Convocatoria,5.0,Presencial
+EP-0200,Conferencistas,5.0,Presencial
+EP-0200,Relevancia de los temas,5.0,Presencial
+EP-0201,Locación,5.0,Presencial
+EP-0201,Convocatoria,5.0,Presencial
+EP-0201,Conferencistas,5.0,Presencial
+EP-0201,Relevancia de los temas,5.0,Presencial
+EP-0202,Locación,5.0,Presencial
+EP-0202,Convocatoria,5.0,Presencial
+EP-0202,Conferencistas,5.0,Presencial
+EP-0202,Relevancia de los temas,5.0,Presencial
+EP-0203,Locación,5.0,Presencial
+EP-0203,Convocatoria,5.0,Presencial
+EP-0203,Conferencistas,5.0,Presencial
+EP-0203,Relevancia de los temas,5.0,Presencial
+EP-0204,Locación,5.0,Presencial
+EP-0204,Convocatoria,5.0,Presencial
+EP-0204,Conferencistas,5.0,Presencial
+EP-0204,Relevancia de los temas,5.0,Presencial
+EP-0205,Locación,5.0,Presencial
+EP-0205,Convocatoria,5.0,Presencial
+EP-0205,Conferencistas,5.0,Presencial
+EP-0205,Relevancia de los temas,5.0,Presencial
+EP-0206,Locación,5.0,Presencial
+EP-0206,Convocatoria,5.0,Presencial
+EP-0206,Conferencistas,5.0,Presencial
+EP-0206,Relevancia de los temas,5.0,Presencial
+EP-0207,Locación,5.0,Presencial
+EP-0207,Convocatoria,5.0,Presencial
+EP-0207,Conferencistas,5.0,Presencial
+EP-0207,Relevancia de los temas,5.0,Presencial
+EP-0208,Locación,5.0,Presencial
+EP-0208,Convocatoria,5.0,Presencial
+EP-0208,Conferencistas,5.0,Presencial
+EP-0208,Relevancia de los temas,5.0,Presencial
+EP-0209,Locación,5.0,Presencial
+EP-0209,Convocatoria,5.0,Presencial
+EP-0209,Conferencistas,5.0,Presencial
+EP-0209,Relevancia de los temas,5.0,Presencial
+EP-0210,Locación,5.0,Presencial
+EP-0210,Convocatoria,5.0,Presencial
+EP-0210,Conferencistas,5.0,Presencial
+EP-0210,Relevancia de los temas,5.0,Presencial
+EP-0211,Locación,5.0,Presencial
+EP-0211,Convocatoria,5.0,Presencial
+EP-0211,Conferencistas,5.0,Presencial
+EP-0211,Relevancia de los temas,5.0,Presencial
+EP-0212,Locación,5.0,Presencial
+EP-0212,Convocatoria,5.0,Presencial
+EP-0212,Conferencistas,5.0,Presencial
+EP-0212,Relevancia de los temas,5.0,Presencial
+EP-0213,Locación,5.0,Presencial
+EP-0213,Convocatoria,4.0,Presencial
+EP-0213,Conferencistas,5.0,Presencial
+EP-0213,Relevancia de los temas,5.0,Presencial
+EP-0214,Locación,5.0,Presencial
+EP-0214,Convocatoria,5.0,Presencial
+EP-0214,Conferencistas,5.0,Presencial
+EP-0214,Relevancia de los temas,5.0,Presencial
+EP-0215,Locación,4.0,Presencial
+EP-0215,Convocatoria,4.0,Presencial
+EP-0215,Conferencistas,4.0,Presencial
+EP-0215,Relevancia de los temas,4.0,Presencial
+EP-0216,Locación,5.0,Presencial
+EP-0216,Convocatoria,5.0,Presencial
+EP-0216,Conferencistas,5.0,Presencial
+EP-0216,Relevancia de los temas,5.0,Presencial
+EP-0217,Locación,5.0,Presencial
+EP-0217,Convocatoria,4.0,Presencial
+EP-0217,Conferencistas,5.0,Presencial
+EP-0217,Relevancia de los temas,5.0,Presencial
+EP-0218,Locación,5.0,Presencial
+EP-0218,Convocatoria,5.0,Presencial
+EP-0218,Conferencistas,5.0,Presencial
+EP-0218,Relevancia de los temas,5.0,Presencial
+EP-0219,Locación,5.0,Presencial
+EP-0219,Convocatoria,5.0,Presencial
+EP-0219,Conferencistas,5.0,Presencial
+EP-0219,Relevancia de los temas,4.0,Presencial
+EP-0220,Locación,5.0,Presencial
+EP-0220,Convocatoria,5.0,Presencial
+EP-0220,Conferencistas,5.0,Presencial
+EP-0220,Relevancia de los temas,5.0,Presencial
+EP-0221,Locación,5.0,Presencial
+EP-0221,Convocatoria,5.0,Presencial
+EP-0221,Conferencistas,5.0,Presencial
+EP-0221,Relevancia de los temas,5.0,Presencial
+EP-0222,Locación,5.0,Presencial
+EP-0222,Convocatoria,5.0,Presencial
+EP-0222,Conferencistas,5.0,Presencial
+EP-0222,Relevancia de los temas,5.0,Presencial
+EP-0223,Locación,4.0,Presencial
+EP-0223,Convocatoria,4.0,Presencial
+EP-0223,Conferencistas,5.0,Presencial
+EP-0223,Relevancia de los temas,4.0,Presencial
+EP-0224,Locación,5.0,Presencial
+EP-0224,Convocatoria,5.0,Presencial
+EP-0224,Conferencistas,5.0,Presencial
+EP-0224,Relevancia de los temas,5.0,Presencial
+EP-0225,Locación,5.0,Presencial
+EP-0225,Convocatoria,5.0,Presencial
+EP-0225,Conferencistas,5.0,Presencial
+EP-0225,Relevancia de los temas,5.0,Presencial
+EP-0226,Locación,5.0,Presencial
+EP-0226,Convocatoria,5.0,Presencial
+EP-0226,Conferencistas,3.0,Presencial
+EP-0226,Relevancia de los temas,4.0,Presencial
+EP-0227,Locación,5.0,Presencial
+EP-0227,Convocatoria,4.0,Presencial
+EP-0227,Conferencistas,5.0,Presencial
+EP-0227,Relevancia de los temas,5.0,Presencial
+EP-0228,Locación,5.0,Presencial
+EP-0228,Convocatoria,5.0,Presencial
+EP-0228,Conferencistas,5.0,Presencial
+EP-0228,Relevancia de los temas,5.0,Presencial
+EP-0229,Locación,5.0,Presencial
+EP-0229,Convocatoria,5.0,Presencial
+EP-0229,Conferencistas,5.0,Presencial
+EP-0229,Relevancia de los temas,5.0,Presencial
+EP-0230,Locación,4.0,Presencial
+EP-0230,Convocatoria,5.0,Presencial
+EP-0230,Conferencistas,5.0,Presencial
+EP-0230,Relevancia de los temas,5.0,Presencial
+EP-0231,Locación,5.0,Presencial
+EP-0231,Convocatoria,5.0,Presencial
+EP-0231,Conferencistas,5.0,Presencial
+EP-0231,Relevancia de los temas,5.0,Presencial
+EP-0232,Locación,5.0,Presencial
+EP-0232,Convocatoria,5.0,Presencial
+EP-0232,Conferencistas,5.0,Presencial
+EP-0232,Relevancia de los temas,5.0,Presencial
+EP-0233,Locación,5.0,Presencial
+EP-0233,Convocatoria,5.0,Presencial
+EP-0233,Conferencistas,5.0,Presencial
+EP-0233,Relevancia de los temas,5.0,Presencial
+EP-0234,Locación,5.0,Presencial
+EP-0234,Convocatoria,5.0,Presencial
+EP-0234,Conferencistas,5.0,Presencial
+EP-0234,Relevancia de los temas,5.0,Presencial
+EP-0235,Locación,5.0,Presencial
+EP-0235,Convocatoria,5.0,Presencial
+EP-0235,Conferencistas,5.0,Presencial
+EP-0235,Relevancia de los temas,5.0,Presencial
+EP-0236,Locación,5.0,Presencial
+EP-0236,Convocatoria,5.0,Presencial
+EP-0236,Conferencistas,5.0,Presencial
+EP-0236,Relevancia de los temas,5.0,Presencial
+EP-0237,Locación,5.0,Presencial
+EP-0237,Convocatoria,5.0,Presencial
+EP-0237,Conferencistas,5.0,Presencial
+EP-0237,Relevancia de los temas,5.0,Presencial
+EP-0238,Locación,5.0,Presencial
+EP-0238,Convocatoria,5.0,Presencial
+EP-0238,Conferencistas,5.0,Presencial
+EP-0238,Relevancia de los temas,5.0,Presencial
+EP-0239,Locación,5.0,Presencial
+EP-0239,Convocatoria,5.0,Presencial
+EP-0239,Conferencistas,5.0,Presencial
+EP-0239,Relevancia de los temas,5.0,Presencial
+EP-0240,Locación,5.0,Presencial
+EP-0240,Convocatoria,5.0,Presencial
+EP-0240,Conferencistas,5.0,Presencial
+EP-0240,Relevancia de los temas,5.0,Presencial
+EP-0241,Locación,5.0,Presencial
+EP-0241,Convocatoria,5.0,Presencial
+EP-0241,Conferencistas,5.0,Presencial
+EP-0241,Relevancia de los temas,5.0,Presencial
+EP-0242,Locación,5.0,Presencial
+EP-0242,Convocatoria,4.0,Presencial
+EP-0242,Conferencistas,5.0,Presencial
+EP-0242,Relevancia de los temas,5.0,Presencial
+EP-0243,Locación,5.0,Presencial
+EP-0243,Convocatoria,3.0,Presencial
+EP-0243,Conferencistas,5.0,Presencial
+EP-0243,Relevancia de los temas,5.0,Presencial
+EP-0244,Locación,5.0,Presencial
+EP-0244,Convocatoria,5.0,Presencial
+EP-0244,Conferencistas,5.0,Presencial
+EP-0244,Relevancia de los temas,5.0,Presencial
+EP-0245,Locación,5.0,Presencial
+EP-0245,Convocatoria,5.0,Presencial
+EP-0245,Conferencistas,5.0,Presencial
+EP-0245,Relevancia de los temas,5.0,Presencial
+EP-0246,Locación,5.0,Presencial
+EP-0246,Convocatoria,5.0,Presencial
+EP-0246,Conferencistas,5.0,Presencial
+EP-0246,Relevancia de los temas,5.0,Presencial
+EP-0247,Locación,4.0,Presencial
+EP-0247,Convocatoria,3.0,Presencial
+EP-0247,Conferencistas,4.0,Presencial
+EP-0247,Relevancia de los temas,4.0,Presencial
+EP-0248,Locación,5.0,Presencial
+EP-0248,Convocatoria,5.0,Presencial
+EP-0248,Conferencistas,5.0,Presencial
+EP-0248,Relevancia de los temas,5.0,Presencial
+EP-0249,Locación,5.0,Presencial
+EP-0249,Convocatoria,5.0,Presencial
+EP-0249,Conferencistas,5.0,Presencial
+EP-0249,Relevancia de los temas,5.0,Presencial
+EP-0250,Locación,5.0,Presencial
+EP-0250,Convocatoria,5.0,Presencial
+EP-0250,Conferencistas,5.0,Presencial
+EP-0250,Relevancia de los temas,5.0,Presencial
+EP-0251,Locación,5.0,Presencial
+EP-0251,Convocatoria,5.0,Presencial
+EP-0251,Conferencistas,5.0,Presencial
+EP-0251,Relevancia de los temas,5.0,Presencial
+EP-0252,Locación,4.0,Presencial
+EP-0252,Convocatoria,5.0,Presencial
+EP-0252,Conferencistas,5.0,Presencial
+EP-0252,Relevancia de los temas,5.0,Presencial
+EP-0253,Locación,5.0,Presencial
+EP-0253,Convocatoria,5.0,Presencial
+EP-0253,Conferencistas,5.0,Presencial
+EP-0253,Relevancia de los temas,5.0,Presencial
+EP-0254,Locación,5.0,Presencial
+EP-0254,Convocatoria,5.0,Presencial
+EP-0254,Conferencistas,5.0,Presencial
+EP-0254,Relevancia de los temas,5.0,Presencial
+EP-0255,Locación,5.0,Presencial
+EP-0255,Convocatoria,5.0,Presencial
+EP-0255,Conferencistas,5.0,Presencial
+EP-0255,Relevancia de los temas,5.0,Presencial
+EP-0256,Locación,5.0,Presencial
+EP-0256,Convocatoria,5.0,Presencial
+EP-0256,Conferencistas,5.0,Presencial
+EP-0256,Relevancia de los temas,5.0,Presencial
+EP-0257,Locación,5.0,Presencial
+EP-0257,Convocatoria,5.0,Presencial
+EP-0257,Conferencistas,5.0,Presencial
+EP-0257,Relevancia de los temas,5.0,Presencial
+EP-0258,Locación,5.0,Presencial
+EP-0258,Convocatoria,5.0,Presencial
+EP-0258,Conferencistas,5.0,Presencial
+EP-0258,Relevancia de los temas,5.0,Presencial
+EP-0259,Locación,5.0,Presencial
+EP-0259,Convocatoria,5.0,Presencial
+EP-0259,Conferencistas,5.0,Presencial
+EP-0259,Relevancia de los temas,5.0,Presencial
+EP-0260,Locación,5.0,Presencial
+EP-0260,Convocatoria,5.0,Presencial
+EP-0260,Conferencistas,5.0,Presencial
+EP-0260,Relevancia de los temas,5.0,Presencial
+EP-0261,Locación,4.0,Presencial
+EP-0261,Convocatoria,4.0,Presencial
+EP-0261,Conferencistas,5.0,Presencial
+EP-0261,Relevancia de los temas,4.0,Presencial
+EP-0262,Locación,5.0,Presencial
+EP-0262,Convocatoria,5.0,Presencial
+EP-0262,Conferencistas,5.0,Presencial
+EP-0262,Relevancia de los temas,5.0,Presencial
+EP-0263,Locación,5.0,Presencial
+EP-0263,Convocatoria,5.0,Presencial
+EP-0263,Conferencistas,5.0,Presencial
+EP-0263,Relevancia de los temas,5.0,Presencial
+EP-0264,Locación,5.0,Presencial
+EP-0264,Convocatoria,5.0,Presencial
+EP-0264,Conferencistas,5.0,Presencial
+EP-0264,Relevancia de los temas,5.0,Presencial
+EP-0265,Locación,5.0,Presencial
+EP-0265,Convocatoria,5.0,Presencial
+EP-0265,Conferencistas,5.0,Presencial
+EP-0265,Relevancia de los temas,5.0,Presencial
+EP-0266,Locación,5.0,Presencial
+EP-0266,Convocatoria,5.0,Presencial
+EP-0266,Conferencistas,5.0,Presencial
+EP-0266,Relevancia de los temas,5.0,Presencial
+EP-0267,Locación,4.0,Presencial
+EP-0267,Convocatoria,4.0,Presencial
+EP-0267,Conferencistas,4.0,Presencial
+EP-0267,Relevancia de los temas,4.0,Presencial
+EP-0268,Locación,4.0,Presencial
+EP-0268,Convocatoria,4.0,Presencial
+EP-0268,Conferencistas,4.0,Presencial
+EP-0268,Relevancia de los temas,4.0,Presencial
+EP-0269,Locación,4.0,Presencial
+EP-0269,Convocatoria,4.0,Presencial
+EP-0269,Conferencistas,5.0,Presencial
+EP-0269,Relevancia de los temas,4.0,Presencial
+EP-0270,Locación,5.0,Presencial
+EP-0270,Convocatoria,5.0,Presencial
+EP-0270,Conferencistas,5.0,Presencial
+EP-0270,Relevancia de los temas,5.0,Presencial
+EP-0271,Locación,5.0,Presencial
+EP-0271,Convocatoria,5.0,Presencial
+EP-0271,Conferencistas,5.0,Presencial
+EP-0271,Relevancia de los temas,5.0,Presencial
+EP-0272,Locación,5.0,Presencial
+EP-0272,Convocatoria,5.0,Presencial
+EP-0272,Conferencistas,5.0,Presencial
+EP-0272,Relevancia de los temas,5.0,Presencial
+EP-0273,Locación,5.0,Presencial
+EP-0273,Convocatoria,4.0,Presencial
+EP-0273,Conferencistas,4.0,Presencial
+EP-0273,Relevancia de los temas,4.0,Presencial
+EP-0274,Locación,5.0,Presencial
+EP-0274,Convocatoria,5.0,Presencial
+EP-0274,Conferencistas,5.0,Presencial
+EP-0274,Relevancia de los temas,5.0,Presencial
+EP-0275,Locación,5.0,Presencial
+EP-0275,Convocatoria,5.0,Presencial
+EP-0275,Conferencistas,5.0,Presencial
+EP-0275,Relevancia de los temas,5.0,Presencial
+EP-0276,Locación,5.0,Presencial
+EP-0276,Convocatoria,5.0,Presencial
+EP-0276,Conferencistas,5.0,Presencial
+EP-0276,Relevancia de los temas,5.0,Presencial
+EP-0277,Locación,4.0,Presencial
+EP-0277,Convocatoria,4.0,Presencial
+EP-0277,Conferencistas,5.0,Presencial
+EP-0277,Relevancia de los temas,4.0,Presencial
+EP-0278,Locación,5.0,Presencial
+EP-0278,Convocatoria,5.0,Presencial
+EP-0278,Conferencistas,5.0,Presencial
+EP-0278,Relevancia de los temas,5.0,Presencial
+EP-0279,Locación,4.0,Presencial
+EP-0279,Convocatoria,4.0,Presencial
+EP-0279,Conferencistas,5.0,Presencial
+EP-0279,Relevancia de los temas,5.0,Presencial
+EP-0280,Locación,5.0,Presencial
+EP-0280,Convocatoria,5.0,Presencial
+EP-0280,Conferencistas,5.0,Presencial
+EP-0280,Relevancia de los temas,5.0,Presencial
+EP-0281,Locación,5.0,Presencial
+EP-0281,Convocatoria,5.0,Presencial
+EP-0281,Conferencistas,5.0,Presencial
+EP-0281,Relevancia de los temas,5.0,Presencial
+EP-0282,Locación,5.0,Presencial
+EP-0282,Convocatoria,5.0,Presencial
+EP-0282,Conferencistas,5.0,Presencial
+EP-0282,Relevancia de los temas,5.0,Presencial
+EP-0283,Locación,5.0,Presencial
+EP-0283,Convocatoria,5.0,Presencial
+EP-0283,Conferencistas,5.0,Presencial
+EP-0283,Relevancia de los temas,5.0,Presencial
+EP-0284,Locación,4.0,Presencial
+EP-0284,Convocatoria,4.0,Presencial
+EP-0284,Conferencistas,4.0,Presencial
+EP-0284,Relevancia de los temas,4.0,Presencial
+EP-0285,Locación,4.0,Presencial
+EP-0285,Convocatoria,4.0,Presencial
+EP-0285,Conferencistas,5.0,Presencial
+EP-0285,Relevancia de los temas,5.0,Presencial
+EP-0286,Locación,4.0,Presencial
+EP-0286,Convocatoria,3.0,Presencial
+EP-0286,Conferencistas,4.0,Presencial
+EP-0286,Relevancia de los temas,4.0,Presencial
+EP-0287,Locación,5.0,Presencial
+EP-0287,Convocatoria,5.0,Presencial
+EP-0287,Conferencistas,5.0,Presencial
+EP-0287,Relevancia de los temas,5.0,Presencial
+EP-0288,Locación,5.0,Presencial
+EP-0288,Convocatoria,5.0,Presencial
+EP-0288,Conferencistas,5.0,Presencial
+EP-0288,Relevancia de los temas,5.0,Presencial
+EP-0289,Locación,5.0,Presencial
+EP-0289,Convocatoria,5.0,Presencial
+EP-0289,Conferencistas,5.0,Presencial
+EP-0289,Relevancia de los temas,5.0,Presencial
+EP-0290,Locación,4.0,Presencial
+EP-0290,Convocatoria,4.0,Presencial
+EP-0290,Conferencistas,4.0,Presencial
+EP-0290,Relevancia de los temas,4.0,Presencial
+EP-0291,Locación,5.0,Presencial
+EP-0291,Convocatoria,4.0,Presencial
+EP-0291,Conferencistas,4.0,Presencial
+EP-0291,Relevancia de los temas,4.0,Presencial
+EP-0292,Locación,5.0,Presencial
+EP-0292,Convocatoria,5.0,Presencial
+EP-0292,Conferencistas,5.0,Presencial
+EP-0292,Relevancia de los temas,5.0,Presencial
+EP-0293,Locación,4.0,Presencial
+EP-0293,Convocatoria,4.0,Presencial
+EP-0293,Conferencistas,5.0,Presencial
+EP-0293,Relevancia de los temas,4.0,Presencial
+EP-0294,Locación,4.0,Presencial
+EP-0294,Convocatoria,4.0,Presencial
+EP-0294,Conferencistas,5.0,Presencial
+EP-0294,Relevancia de los temas,5.0,Presencial
+EP-0295,Locación,4.0,Presencial
+EP-0295,Convocatoria,5.0,Presencial
+EP-0295,Conferencistas,5.0,Presencial
+EP-0295,Relevancia de los temas,5.0,Presencial
+EP-0296,Locación,4.0,Presencial
+EP-0296,Convocatoria,4.0,Presencial
+EP-0296,Conferencistas,5.0,Presencial
+EP-0296,Relevancia de los temas,4.0,Presencial
+EP-0297,Locación,3.0,Presencial
+EP-0297,Convocatoria,4.0,Presencial
+EP-0297,Conferencistas,5.0,Presencial
+EP-0297,Relevancia de los temas,5.0,Presencial
+EP-0298,Locación,4.0,Presencial
+EP-0298,Convocatoria,5.0,Presencial
+EP-0298,Conferencistas,5.0,Presencial
+EP-0298,Relevancia de los temas,5.0,Presencial
+EP-0299,Locación,4.0,Presencial
+EP-0299,Convocatoria,4.0,Presencial
+EP-0299,Conferencistas,4.0,Presencial
+EP-0299,Relevancia de los temas,5.0,Presencial
+EP-0300,Locación,5.0,Presencial
+EP-0300,Convocatoria,5.0,Presencial
+EP-0300,Conferencistas,5.0,Presencial
+EP-0300,Relevancia de los temas,5.0,Presencial
+EP-0301,Locación,5.0,Presencial
+EP-0301,Convocatoria,5.0,Presencial
+EP-0301,Conferencistas,5.0,Presencial
+EP-0301,Relevancia de los temas,5.0,Presencial
+EP-0302,Locación,5.0,Presencial
+EP-0302,Convocatoria,5.0,Presencial
+EP-0302,Conferencistas,4.0,Presencial
+EP-0302,Relevancia de los temas,4.0,Presencial
+EP-0303,Locación,4.0,Presencial
+EP-0303,Convocatoria,4.0,Presencial
+EP-0303,Conferencistas,4.0,Presencial
+EP-0303,Relevancia de los temas,5.0,Presencial
+EP-0304,Locación,5.0,Presencial
+EP-0304,Convocatoria,5.0,Presencial
+EP-0304,Conferencistas,5.0,Presencial
+EP-0304,Relevancia de los temas,5.0,Presencial
+EP-0305,Locación,5.0,Presencial
+EP-0305,Convocatoria,5.0,Presencial
+EP-0305,Conferencistas,5.0,Presencial
+EP-0305,Relevancia de los temas,5.0,Presencial
+EP-0306,Locación,4.0,Presencial
+EP-0306,Convocatoria,4.0,Presencial
+EP-0306,Conferencistas,5.0,Presencial
+EP-0306,Relevancia de los temas,4.0,Presencial
+EP-0307,Locación,4.0,Presencial
+EP-0307,Convocatoria,5.0,Presencial
+EP-0307,Conferencistas,5.0,Presencial
+EP-0307,Relevancia de los temas,5.0,Presencial
+EP-0308,Locación,5.0,Presencial
+EP-0308,Convocatoria,5.0,Presencial
+EP-0308,Conferencistas,5.0,Presencial
+EP-0308,Relevancia de los temas,5.0,Presencial
+EP-0309,Locación,4.0,Presencial
+EP-0309,Convocatoria,5.0,Presencial
+EP-0309,Conferencistas,5.0,Presencial
+EP-0309,Relevancia de los temas,5.0,Presencial
+EP-0310,Locación,3.0,Presencial
+EP-0310,Convocatoria,4.0,Presencial
+EP-0310,Conferencistas,5.0,Presencial
+EP-0310,Relevancia de los temas,5.0,Presencial
+EP-0311,Locación,5.0,Presencial
+EP-0311,Convocatoria,5.0,Presencial
+EP-0311,Conferencistas,5.0,Presencial
+EP-0311,Relevancia de los temas,5.0,Presencial
+EP-0312,Locación,4.0,Presencial
+EP-0312,Convocatoria,4.0,Presencial
+EP-0312,Conferencistas,4.0,Presencial
+EP-0312,Relevancia de los temas,4.0,Presencial
+EP-0313,Locación,5.0,Presencial
+EP-0313,Convocatoria,4.0,Presencial
+EP-0313,Conferencistas,5.0,Presencial
+EP-0313,Relevancia de los temas,5.0,Presencial
+EP-0314,Locación,3.0,Presencial
+EP-0314,Convocatoria,4.0,Presencial
+EP-0314,Conferencistas,4.0,Presencial
+EP-0314,Relevancia de los temas,5.0,Presencial
+EP-0315,Locación,5.0,Presencial
+EP-0315,Convocatoria,5.0,Presencial
+EP-0315,Conferencistas,5.0,Presencial
+EP-0315,Relevancia de los temas,5.0,Presencial
+EP-0316,Locación,4.0,Presencial
+EP-0316,Convocatoria,4.0,Presencial
+EP-0316,Conferencistas,4.0,Presencial
+EP-0316,Relevancia de los temas,5.0,Presencial
+EP-0317,Locación,4.0,Presencial
+EP-0317,Convocatoria,4.0,Presencial
+EP-0317,Conferencistas,5.0,Presencial
+EP-0317,Relevancia de los temas,5.0,Presencial
+EP-0318,Locación,5.0,Presencial
+EP-0318,Convocatoria,5.0,Presencial
+EP-0318,Conferencistas,5.0,Presencial
+EP-0318,Relevancia de los temas,5.0,Presencial
+EP-0319,Locación,5.0,Presencial
+EP-0319,Convocatoria,5.0,Presencial
+EP-0319,Conferencistas,5.0,Presencial
+EP-0319,Relevancia de los temas,5.0,Presencial
+EP-0320,Locación,4.0,Presencial
+EP-0320,Convocatoria,4.0,Presencial
+EP-0320,Conferencistas,5.0,Presencial
+EP-0320,Relevancia de los temas,5.0,Presencial
+EP-0321,Locación,5.0,Presencial
+EP-0321,Convocatoria,5.0,Presencial
+EP-0321,Conferencistas,5.0,Presencial
+EP-0321,Relevancia de los temas,5.0,Presencial
+EP-0322,Locación,5.0,Presencial
+EP-0322,Convocatoria,5.0,Presencial
+EP-0322,Conferencistas,5.0,Presencial
+EP-0322,Relevancia de los temas,5.0,Presencial
+EP-0323,Locación,5.0,Presencial
+EP-0323,Convocatoria,5.0,Presencial
+EP-0323,Conferencistas,5.0,Presencial
+EP-0323,Relevancia de los temas,5.0,Presencial
+EP-0324,Locación,5.0,Presencial
+EP-0324,Convocatoria,4.0,Presencial
+EP-0324,Conferencistas,4.0,Presencial
+EP-0324,Relevancia de los temas,3.0,Presencial
+EP-0325,Locación,5.0,Presencial
+EP-0325,Convocatoria,5.0,Presencial
+EP-0325,Conferencistas,5.0,Presencial
+EP-0325,Relevancia de los temas,5.0,Presencial
+EP-0326,Locación,5.0,Presencial
+EP-0326,Convocatoria,5.0,Presencial
+EP-0326,Conferencistas,5.0,Presencial
+EP-0326,Relevancia de los temas,5.0,Presencial
+EP-0327,Locación,5.0,Presencial
+EP-0327,Convocatoria,5.0,Presencial
+EP-0327,Conferencistas,5.0,Presencial
+EP-0327,Relevancia de los temas,5.0,Presencial
+EP-0328,Locación,5.0,Presencial
+EP-0328,Convocatoria,5.0,Presencial
+EP-0328,Conferencistas,5.0,Presencial
+EP-0328,Relevancia de los temas,5.0,Presencial
+EP-0329,Locación,5.0,Presencial
+EP-0329,Convocatoria,5.0,Presencial
+EP-0329,Conferencistas,5.0,Presencial
+EP-0329,Relevancia de los temas,5.0,Presencial
+EP-0330,Locación,4.0,Presencial
+EP-0330,Convocatoria,4.0,Presencial
+EP-0330,Conferencistas,5.0,Presencial
+EP-0330,Relevancia de los temas,4.0,Presencial
+EP-0331,Locación,5.0,Presencial
+EP-0331,Convocatoria,5.0,Presencial
+EP-0331,Conferencistas,5.0,Presencial
+EP-0331,Relevancia de los temas,5.0,Presencial
+EP-0332,Locación,5.0,Presencial
+EP-0332,Convocatoria,3.0,Presencial
+EP-0332,Conferencistas,5.0,Presencial
+EP-0332,Relevancia de los temas,5.0,Presencial
+EP-0333,Locación,5.0,Presencial
+EP-0333,Convocatoria,5.0,Presencial
+EP-0333,Conferencistas,5.0,Presencial
+EP-0333,Relevancia de los temas,5.0,Presencial
+EP-0334,Locación,5.0,Presencial
+EP-0334,Convocatoria,5.0,Presencial
+EP-0334,Conferencistas,5.0,Presencial
+EP-0334,Relevancia de los temas,5.0,Presencial
+EP-0335,Locación,5.0,Presencial
+EP-0335,Convocatoria,5.0,Presencial
+EP-0335,Conferencistas,5.0,Presencial
+EP-0335,Relevancia de los temas,5.0,Presencial
+EP-0336,Locación,4.0,Presencial
+EP-0336,Convocatoria,4.0,Presencial
+EP-0336,Conferencistas,4.0,Presencial
+EP-0336,Relevancia de los temas,4.0,Presencial
+EP-0337,Locación,5.0,Presencial
+EP-0337,Convocatoria,5.0,Presencial
+EP-0337,Conferencistas,5.0,Presencial
+EP-0337,Relevancia de los temas,5.0,Presencial
+EP-0338,Locación,5.0,Presencial
+EP-0338,Convocatoria,5.0,Presencial
+EP-0338,Conferencistas,4.0,Presencial
+EP-0338,Relevancia de los temas,4.0,Presencial
+EP-0339,Locación,5.0,Presencial
+EP-0339,Convocatoria,5.0,Presencial
+EP-0339,Conferencistas,4.0,Presencial
+EP-0339,Relevancia de los temas,3.0,Presencial
+EP-0340,Locación,5.0,Presencial
+EP-0340,Convocatoria,4.0,Presencial
+EP-0340,Conferencistas,4.0,Presencial
+EP-0340,Relevancia de los temas,3.0,Presencial
+EP-0341,Locación,5.0,Presencial
+EP-0341,Convocatoria,5.0,Presencial
+EP-0341,Conferencistas,5.0,Presencial
+EP-0341,Relevancia de los temas,5.0,Presencial
+EP-0342,Locación,5.0,Presencial
+EP-0342,Convocatoria,5.0,Presencial
+EP-0342,Conferencistas,5.0,Presencial
+EP-0342,Relevancia de los temas,5.0,Presencial
+EP-0343,Locación,5.0,Presencial
+EP-0343,Convocatoria,5.0,Presencial
+EP-0343,Conferencistas,5.0,Presencial
+EP-0343,Relevancia de los temas,5.0,Presencial
+EP-0344,Locación,5.0,Presencial
+EP-0344,Convocatoria,5.0,Presencial
+EP-0344,Conferencistas,5.0,Presencial
+EP-0344,Relevancia de los temas,5.0,Presencial
+EP-0345,Locación,5.0,Presencial
+EP-0345,Convocatoria,5.0,Presencial
+EP-0345,Conferencistas,5.0,Presencial
+EP-0345,Relevancia de los temas,5.0,Presencial
+EP-0346,Locación,5.0,Presencial
+EP-0346,Convocatoria,5.0,Presencial
+EP-0346,Conferencistas,5.0,Presencial
+EP-0346,Relevancia de los temas,5.0,Presencial
+EP-0347,Locación,5.0,Presencial
+EP-0347,Convocatoria,5.0,Presencial
+EP-0347,Conferencistas,5.0,Presencial
+EP-0347,Relevancia de los temas,5.0,Presencial
+EP-0348,Locación,5.0,Presencial
+EP-0348,Convocatoria,5.0,Presencial
+EP-0348,Conferencistas,5.0,Presencial
+EP-0348,Relevancia de los temas,5.0,Presencial
+EP-0349,Locación,5.0,Presencial
+EP-0349,Convocatoria,4.0,Presencial
+EP-0349,Conferencistas,5.0,Presencial
+EP-0349,Relevancia de los temas,4.0,Presencial
+EP-0350,Locación,5.0,Presencial
+EP-0350,Convocatoria,5.0,Presencial
+EP-0350,Conferencistas,5.0,Presencial
+EP-0350,Relevancia de los temas,4.0,Presencial
+EP-0351,Locación,5.0,Presencial
+EP-0351,Convocatoria,5.0,Presencial
+EP-0351,Conferencistas,5.0,Presencial
+EP-0351,Relevancia de los temas,5.0,Presencial
+EP-0352,Locación,4.0,Presencial
+EP-0352,Convocatoria,4.0,Presencial
+EP-0352,Conferencistas,5.0,Presencial
+EP-0352,Relevancia de los temas,4.0,Presencial
+EP-0353,Locación,5.0,Presencial
+EP-0353,Convocatoria,5.0,Presencial
+EP-0353,Conferencistas,5.0,Presencial
+EP-0353,Relevancia de los temas,5.0,Presencial
+EP-0354,Locación,5.0,Presencial
+EP-0354,Convocatoria,5.0,Presencial
+EP-0354,Conferencistas,5.0,Presencial
+EP-0354,Relevancia de los temas,5.0,Presencial
+EP-0355,Locación,4.0,Presencial
+EP-0355,Convocatoria,5.0,Presencial
+EP-0355,Conferencistas,5.0,Presencial
+EP-0355,Relevancia de los temas,5.0,Presencial
+EP-0356,Locación,4.0,Presencial
+EP-0356,Convocatoria,3.0,Presencial
+EP-0356,Conferencistas,4.0,Presencial
+EP-0356,Relevancia de los temas,4.0,Presencial
+EP-0357,Locación,5.0,Presencial
+EP-0357,Convocatoria,5.0,Presencial
+EP-0357,Conferencistas,5.0,Presencial
+EP-0357,Relevancia de los temas,5.0,Presencial
+EP-0358,Locación,5.0,Presencial
+EP-0358,Convocatoria,4.0,Presencial
+EP-0358,Conferencistas,5.0,Presencial
+EP-0358,Relevancia de los temas,4.0,Presencial
+EP-0359,Locación,5.0,Presencial
+EP-0359,Convocatoria,5.0,Presencial
+EP-0359,Conferencistas,5.0,Presencial
+EP-0359,Relevancia de los temas,5.0,Presencial
+EP-0360,Locación,4.0,Presencial
+EP-0360,Convocatoria,4.0,Presencial
+EP-0360,Conferencistas,4.0,Presencial
+EP-0360,Relevancia de los temas,4.0,Presencial
+EP-0361,Locación,5.0,Presencial
+EP-0361,Convocatoria,4.0,Presencial
+EP-0361,Conferencistas,4.0,Presencial
+EP-0361,Relevancia de los temas,4.0,Presencial
+EP-0362,Locación,5.0,Presencial
+EP-0362,Convocatoria,5.0,Presencial
+EP-0362,Conferencistas,5.0,Presencial
+EP-0362,Relevancia de los temas,5.0,Presencial
+EP-0363,Locación,5.0,Presencial
+EP-0363,Convocatoria,5.0,Presencial
+EP-0363,Conferencistas,5.0,Presencial
+EP-0363,Relevancia de los temas,5.0,Presencial
+EP-0364,Locación,4.0,Presencial
+EP-0364,Convocatoria,4.0,Presencial
+EP-0364,Conferencistas,4.0,Presencial
+EP-0364,Relevancia de los temas,4.0,Presencial
+EP-0365,Locación,4.0,Presencial
+EP-0365,Convocatoria,4.0,Presencial
+EP-0365,Conferencistas,5.0,Presencial
+EP-0365,Relevancia de los temas,4.0,Presencial
+EP-0366,Locación,5.0,Presencial
+EP-0366,Convocatoria,5.0,Presencial
+EP-0366,Conferencistas,5.0,Presencial
+EP-0366,Relevancia de los temas,5.0,Presencial
+EP-0367,Locación,5.0,Presencial
+EP-0367,Convocatoria,5.0,Presencial
+EP-0367,Conferencistas,5.0,Presencial
+EP-0367,Relevancia de los temas,5.0,Presencial
+EP-0368,Locación,5.0,Presencial
+EP-0368,Convocatoria,5.0,Presencial
+EP-0368,Conferencistas,4.0,Presencial
+EP-0368,Relevancia de los temas,5.0,Presencial
+EP-0369,Locación,3.0,Presencial
+EP-0369,Convocatoria,4.0,Presencial
+EP-0369,Conferencistas,4.0,Presencial
+EP-0369,Relevancia de los temas,4.0,Presencial
+EP-0370,Locación,5.0,Presencial
+EP-0370,Convocatoria,5.0,Presencial
+EP-0370,Conferencistas,5.0,Presencial
+EP-0370,Relevancia de los temas,5.0,Presencial
+EP-0371,Locación,5.0,Presencial
+EP-0371,Convocatoria,5.0,Presencial
+EP-0371,Conferencistas,5.0,Presencial
+EP-0371,Relevancia de los temas,5.0,Presencial
+EP-0372,Locación,5.0,Presencial
+EP-0372,Convocatoria,5.0,Presencial
+EP-0372,Conferencistas,5.0,Presencial
+EP-0372,Relevancia de los temas,5.0,Presencial
+EP-0373,Locación,5.0,Presencial
+EP-0373,Convocatoria,5.0,Presencial
+EP-0373,Conferencistas,5.0,Presencial
+EP-0373,Relevancia de los temas,5.0,Presencial
+EP-0374,Locación,5.0,Presencial
+EP-0374,Convocatoria,5.0,Presencial
+EP-0374,Conferencistas,5.0,Presencial
+EP-0374,Relevancia de los temas,5.0,Presencial
+EP-0375,Locación,5.0,Presencial
+EP-0375,Convocatoria,5.0,Presencial
+EP-0375,Conferencistas,5.0,Presencial
+EP-0375,Relevancia de los temas,5.0,Presencial
+EP-0376,Locación,5.0,Presencial
+EP-0376,Convocatoria,5.0,Presencial
+EP-0376,Conferencistas,5.0,Presencial
+EP-0376,Relevancia de los temas,5.0,Presencial
+EP-0377,Locación,5.0,Presencial
+EP-0377,Convocatoria,5.0,Presencial
+EP-0377,Conferencistas,5.0,Presencial
+EP-0377,Relevancia de los temas,5.0,Presencial
+EP-0378,Locación,5.0,Presencial
+EP-0378,Convocatoria,5.0,Presencial
+EP-0378,Conferencistas,5.0,Presencial
+EP-0378,Relevancia de los temas,5.0,Presencial
+EP-0379,Locación,5.0,Presencial
+EP-0379,Convocatoria,5.0,Presencial
+EP-0379,Conferencistas,5.0,Presencial
+EP-0379,Relevancia de los temas,5.0,Presencial
+EP-0380,Locación,4.0,Presencial
+EP-0380,Convocatoria,4.0,Presencial
+EP-0380,Conferencistas,4.0,Presencial
+EP-0380,Relevancia de los temas,4.0,Presencial
+EP-0381,Locación,5.0,Presencial
+EP-0381,Convocatoria,5.0,Presencial
+EP-0381,Conferencistas,5.0,Presencial
+EP-0381,Relevancia de los temas,5.0,Presencial
+EP-0382,Locación,5.0,Presencial
+EP-0382,Convocatoria,5.0,Presencial
+EP-0382,Conferencistas,5.0,Presencial
+EP-0382,Relevancia de los temas,5.0,Presencial
+EP-0383,Locación,5.0,Presencial
+EP-0383,Convocatoria,5.0,Presencial
+EP-0383,Conferencistas,5.0,Presencial
+EP-0383,Relevancia de los temas,5.0,Presencial
+EP-0384,Locación,5.0,Presencial
+EP-0384,Convocatoria,5.0,Presencial
+EP-0384,Conferencistas,5.0,Presencial
+EP-0384,Relevancia de los temas,5.0,Presencial
+EP-0385,Locación,4.0,Presencial
+EP-0385,Convocatoria,4.0,Presencial
+EP-0385,Conferencistas,4.0,Presencial
+EP-0385,Relevancia de los temas,4.0,Presencial
+EP-0386,Locación,5.0,Presencial
+EP-0386,Convocatoria,5.0,Presencial
+EP-0386,Conferencistas,5.0,Presencial
+EP-0386,Relevancia de los temas,5.0,Presencial
+EP-0387,Locación,5.0,Presencial
+EP-0387,Convocatoria,5.0,Presencial
+EP-0387,Conferencistas,5.0,Presencial
+EP-0387,Relevancia de los temas,5.0,Presencial
+EP-0388,Locación,5.0,Presencial
+EP-0388,Convocatoria,5.0,Presencial
+EP-0388,Conferencistas,5.0,Presencial
+EP-0388,Relevancia de los temas,5.0,Presencial
+EP-0389,Locación,5.0,Presencial
+EP-0389,Convocatoria,5.0,Presencial
+EP-0389,Conferencistas,5.0,Presencial
+EP-0389,Relevancia de los temas,4.0,Presencial
+EP-0390,Locación,5.0,Presencial
+EP-0390,Convocatoria,5.0,Presencial
+EP-0390,Conferencistas,5.0,Presencial
+EP-0390,Relevancia de los temas,5.0,Presencial
+EP-0391,Locación,5.0,Presencial
+EP-0391,Convocatoria,5.0,Presencial
+EP-0391,Conferencistas,5.0,Presencial
+EP-0391,Relevancia de los temas,5.0,Presencial
+EP-0392,Locación,5.0,Presencial
+EP-0392,Convocatoria,5.0,Presencial
+EP-0392,Conferencistas,5.0,Presencial
+EP-0392,Relevancia de los temas,5.0,Presencial
+EP-0393,Locación,5.0,Presencial
+EP-0393,Convocatoria,5.0,Presencial
+EP-0393,Conferencistas,4.0,Presencial
+EP-0393,Relevancia de los temas,4.0,Presencial
+EP-0394,Locación,5.0,Presencial
+EP-0394,Convocatoria,5.0,Presencial
+EP-0394,Conferencistas,5.0,Presencial
+EP-0394,Relevancia de los temas,5.0,Presencial
+EP-0395,Locación,5.0,Presencial
+EP-0395,Convocatoria,5.0,Presencial
+EP-0395,Conferencistas,5.0,Presencial
+EP-0395,Relevancia de los temas,5.0,Presencial
+EP-0396,Locación,5.0,Presencial
+EP-0396,Convocatoria,5.0,Presencial
+EP-0396,Conferencistas,5.0,Presencial
+EP-0396,Relevancia de los temas,5.0,Presencial
+EP-0397,Locación,5.0,Presencial
+EP-0397,Convocatoria,5.0,Presencial
+EP-0397,Conferencistas,5.0,Presencial
+EP-0397,Relevancia de los temas,5.0,Presencial
+EP-0398,Locación,4.0,Presencial
+EP-0398,Convocatoria,3.0,Presencial
+EP-0398,Conferencistas,5.0,Presencial
+EP-0398,Relevancia de los temas,5.0,Presencial
+EP-0399,Locación,4.0,Presencial
+EP-0399,Convocatoria,4.0,Presencial
+EP-0399,Conferencistas,4.0,Presencial
+EP-0399,Relevancia de los temas,5.0,Presencial
+EP-0400,Locación,5.0,Presencial
+EP-0400,Convocatoria,5.0,Presencial
+EP-0400,Conferencistas,5.0,Presencial
+EP-0400,Relevancia de los temas,5.0,Presencial
+EP-0401,Locación,5.0,Presencial
+EP-0401,Convocatoria,5.0,Presencial
+EP-0401,Conferencistas,5.0,Presencial
+EP-0401,Relevancia de los temas,5.0,Presencial
+EP-0402,Locación,5.0,Presencial
+EP-0402,Convocatoria,5.0,Presencial
+EP-0402,Conferencistas,5.0,Presencial
+EP-0402,Relevancia de los temas,5.0,Presencial
+EP-0403,Locación,5.0,Presencial
+EP-0403,Convocatoria,5.0,Presencial
+EP-0403,Conferencistas,5.0,Presencial
+EP-0403,Relevancia de los temas,5.0,Presencial
+EP-0404,Locación,5.0,Presencial
+EP-0404,Convocatoria,5.0,Presencial
+EP-0404,Conferencistas,5.0,Presencial
+EP-0404,Relevancia de los temas,5.0,Presencial
+EP-0405,Locación,5.0,Presencial
+EP-0405,Convocatoria,5.0,Presencial
+EP-0405,Conferencistas,5.0,Presencial
+EP-0405,Relevancia de los temas,5.0,Presencial
+EP-0406,Locación,5.0,Presencial
+EP-0406,Convocatoria,4.0,Presencial
+EP-0406,Conferencistas,5.0,Presencial
+EP-0406,Relevancia de los temas,5.0,Presencial
+EP-0407,Locación,5.0,Presencial
+EP-0407,Convocatoria,5.0,Presencial
+EP-0407,Conferencistas,5.0,Presencial
+EP-0407,Relevancia de los temas,5.0,Presencial
+EV-0001,Plataforma de conexión,4.0,Virtual
+EV-0001,Convocatoria,5.0,Virtual
+EV-0001,Conferencistas,5.0,Virtual
+EV-0001,Relevancia de los temas,5.0,Virtual
+EV-0002,Plataforma de conexión,5.0,Virtual
+EV-0002,Convocatoria,4.0,Virtual
+EV-0002,Conferencistas,5.0,Virtual
+EV-0002,Relevancia de los temas,5.0,Virtual
+EV-0003,Plataforma de conexión,4.0,Virtual
+EV-0003,Convocatoria,4.0,Virtual
+EV-0003,Conferencistas,4.0,Virtual
+EV-0003,Relevancia de los temas,4.0,Virtual
+EV-0004,Plataforma de conexión,5.0,Virtual
+EV-0004,Convocatoria,4.0,Virtual
+EV-0004,Conferencistas,4.0,Virtual
+EV-0004,Relevancia de los temas,4.0,Virtual
+EV-0005,Plataforma de conexión,5.0,Virtual
+EV-0005,Convocatoria,5.0,Virtual
+EV-0005,Conferencistas,5.0,Virtual
+EV-0005,Relevancia de los temas,5.0,Virtual
+EV-0006,Plataforma de conexión,4.0,Virtual
+EV-0006,Convocatoria,3.0,Virtual
+EV-0006,Conferencistas,4.0,Virtual
+EV-0006,Relevancia de los temas,4.0,Virtual
+EV-0007,Plataforma de conexión,5.0,Virtual
+EV-0007,Convocatoria,4.0,Virtual
+EV-0007,Conferencistas,5.0,Virtual
+EV-0007,Relevancia de los temas,5.0,Virtual
+EV-0008,Plataforma de conexión,5.0,Virtual
+EV-0008,Convocatoria,4.0,Virtual
+EV-0008,Conferencistas,4.0,Virtual
+EV-0008,Relevancia de los temas,4.0,Virtual
+EV-0009,Plataforma de conexión,5.0,Virtual
+EV-0009,Convocatoria,4.0,Virtual
+EV-0009,Conferencistas,4.0,Virtual
+EV-0009,Relevancia de los temas,5.0,Virtual
+EV-0010,Plataforma de conexión,5.0,Virtual
+EV-0010,Convocatoria,5.0,Virtual
+EV-0010,Conferencistas,5.0,Virtual
+EV-0010,Relevancia de los temas,5.0,Virtual
+EV-0011,Plataforma de conexión,4.0,Virtual
+EV-0011,Convocatoria,4.0,Virtual
+EV-0011,Conferencistas,5.0,Virtual
+EV-0011,Relevancia de los temas,4.0,Virtual
+EV-0012,Plataforma de conexión,5.0,Virtual
+EV-0012,Convocatoria,5.0,Virtual
+EV-0012,Conferencistas,5.0,Virtual
+EV-0012,Relevancia de los temas,5.0,Virtual
+EV-0013,Plataforma de conexión,5.0,Virtual
+EV-0013,Convocatoria,5.0,Virtual
+EV-0013,Conferencistas,5.0,Virtual
+EV-0013,Relevancia de los temas,5.0,Virtual
+EV-0014,Plataforma de conexión,4.0,Virtual
+EV-0014,Convocatoria,4.0,Virtual
+EV-0014,Conferencistas,4.0,Virtual
+EV-0014,Relevancia de los temas,5.0,Virtual
+EV-0015,Plataforma de conexión,5.0,Virtual
+EV-0015,Convocatoria,4.0,Virtual
+EV-0015,Conferencistas,5.0,Virtual
+EV-0015,Relevancia de los temas,4.0,Virtual
+EV-0016,Plataforma de conexión,5.0,Virtual
+EV-0016,Convocatoria,5.0,Virtual
+EV-0016,Conferencistas,5.0,Virtual
+EV-0016,Relevancia de los temas,5.0,Virtual
+EV-0017,Plataforma de conexión,4.0,Virtual
+EV-0017,Convocatoria,4.0,Virtual
+EV-0017,Conferencistas,3.0,Virtual
+EV-0017,Relevancia de los temas,3.0,Virtual
+EV-0018,Plataforma de conexión,5.0,Virtual
+EV-0018,Convocatoria,5.0,Virtual
+EV-0018,Conferencistas,5.0,Virtual
+EV-0018,Relevancia de los temas,5.0,Virtual
+EV-0019,Plataforma de conexión,5.0,Virtual
+EV-0019,Convocatoria,5.0,Virtual
+EV-0019,Conferencistas,5.0,Virtual
+EV-0019,Relevancia de los temas,5.0,Virtual
+EV-0020,Plataforma de conexión,5.0,Virtual
+EV-0020,Convocatoria,5.0,Virtual
+EV-0020,Conferencistas,5.0,Virtual
+EV-0020,Relevancia de los temas,5.0,Virtual
+EV-0021,Plataforma de conexión,5.0,Virtual
+EV-0021,Convocatoria,4.0,Virtual
+EV-0021,Conferencistas,4.0,Virtual
+EV-0021,Relevancia de los temas,5.0,Virtual
+EV-0022,Plataforma de conexión,5.0,Virtual
+EV-0022,Convocatoria,5.0,Virtual
+EV-0022,Conferencistas,5.0,Virtual
+EV-0022,Relevancia de los temas,5.0,Virtual
+EV-0023,Plataforma de conexión,5.0,Virtual
+EV-0023,Convocatoria,5.0,Virtual
+EV-0023,Conferencistas,5.0,Virtual
+EV-0023,Relevancia de los temas,5.0,Virtual
+EV-0024,Plataforma de conexión,5.0,Virtual
+EV-0024,Convocatoria,5.0,Virtual
+EV-0024,Conferencistas,5.0,Virtual
+EV-0024,Relevancia de los temas,5.0,Virtual
+EV-0025,Plataforma de conexión,5.0,Virtual
+EV-0025,Convocatoria,5.0,Virtual
+EV-0025,Conferencistas,5.0,Virtual
+EV-0025,Relevancia de los temas,5.0,Virtual
+EV-0026,Plataforma de conexión,5.0,Virtual
+EV-0026,Convocatoria,4.0,Virtual
+EV-0026,Conferencistas,3.0,Virtual
+EV-0026,Relevancia de los temas,4.0,Virtual
+EV-0027,Plataforma de conexión,5.0,Virtual
+EV-0027,Convocatoria,5.0,Virtual
+EV-0027,Conferencistas,5.0,Virtual
+EV-0027,Relevancia de los temas,5.0,Virtual
+EV-0028,Plataforma de conexión,4.0,Virtual
+EV-0028,Convocatoria,4.0,Virtual
+EV-0028,Conferencistas,5.0,Virtual
+EV-0028,Relevancia de los temas,5.0,Virtual
+EV-0029,Plataforma de conexión,5.0,Virtual
+EV-0029,Convocatoria,5.0,Virtual
+EV-0029,Conferencistas,5.0,Virtual
+EV-0029,Relevancia de los temas,5.0,Virtual
+EV-0030,Plataforma de conexión,4.0,Virtual
+EV-0030,Convocatoria,4.0,Virtual
+EV-0030,Conferencistas,4.0,Virtual
+EV-0030,Relevancia de los temas,4.0,Virtual
+EV-0031,Plataforma de conexión,5.0,Virtual
+EV-0031,Convocatoria,3.0,Virtual
+EV-0031,Conferencistas,4.0,Virtual
+EV-0031,Relevancia de los temas,5.0,Virtual
+EV-0032,Plataforma de conexión,5.0,Virtual
+EV-0032,Convocatoria,5.0,Virtual
+EV-0032,Conferencistas,5.0,Virtual
+EV-0032,Relevancia de los temas,5.0,Virtual
+EV-0033,Plataforma de conexión,4.0,Virtual
+EV-0033,Convocatoria,5.0,Virtual
+EV-0033,Conferencistas,5.0,Virtual
+EV-0033,Relevancia de los temas,5.0,Virtual
+EV-0034,Plataforma de conexión,5.0,Virtual
+EV-0034,Convocatoria,5.0,Virtual
+EV-0034,Conferencistas,5.0,Virtual
+EV-0034,Relevancia de los temas,5.0,Virtual
+EV-0035,Plataforma de conexión,4.0,Virtual
+EV-0035,Convocatoria,4.0,Virtual
+EV-0035,Conferencistas,5.0,Virtual
+EV-0035,Relevancia de los temas,5.0,Virtual
+EV-0036,Plataforma de conexión,5.0,Virtual
+EV-0036,Convocatoria,5.0,Virtual
+EV-0036,Conferencistas,5.0,Virtual
+EV-0036,Relevancia de los temas,5.0,Virtual
+EV-0037,Plataforma de conexión,4.0,Virtual
+EV-0037,Convocatoria,4.0,Virtual
+EV-0037,Conferencistas,5.0,Virtual
+EV-0037,Relevancia de los temas,5.0,Virtual
+EV-0038,Plataforma de conexión,4.0,Virtual
+EV-0038,Convocatoria,4.0,Virtual
+EV-0038,Conferencistas,5.0,Virtual
+EV-0038,Relevancia de los temas,4.0,Virtual
+EV-0039,Plataforma de conexión,4.0,Virtual
+EV-0039,Convocatoria,4.0,Virtual
+EV-0039,Conferencistas,4.0,Virtual
+EV-0039,Relevancia de los temas,4.0,Virtual
+EV-0040,Plataforma de conexión,5.0,Virtual
+EV-0040,Convocatoria,5.0,Virtual
+EV-0040,Conferencistas,5.0,Virtual
+EV-0040,Relevancia de los temas,5.0,Virtual
+EV-0041,Plataforma de conexión,4.0,Virtual
+EV-0041,Convocatoria,3.0,Virtual
+EV-0041,Conferencistas,4.0,Virtual
+EV-0041,Relevancia de los temas,5.0,Virtual
+EV-0042,Plataforma de conexión,5.0,Virtual
+EV-0042,Convocatoria,5.0,Virtual
+EV-0042,Conferencistas,5.0,Virtual
+EV-0042,Relevancia de los temas,5.0,Virtual
+EV-0043,Plataforma de conexión,5.0,Virtual
+EV-0043,Convocatoria,5.0,Virtual
+EV-0043,Conferencistas,5.0,Virtual
+EV-0043,Relevancia de los temas,5.0,Virtual
+EV-0044,Plataforma de conexión,4.0,Virtual
+EV-0044,Convocatoria,5.0,Virtual
+EV-0044,Conferencistas,5.0,Virtual
+EV-0044,Relevancia de los temas,5.0,Virtual
+EV-0045,Plataforma de conexión,5.0,Virtual
+EV-0045,Convocatoria,5.0,Virtual
+EV-0045,Conferencistas,5.0,Virtual
+EV-0045,Relevancia de los temas,5.0,Virtual
+EV-0046,Plataforma de conexión,5.0,Virtual
+EV-0046,Convocatoria,5.0,Virtual
+EV-0046,Conferencistas,5.0,Virtual
+EV-0046,Relevancia de los temas,5.0,Virtual
+EV-0047,Plataforma de conexión,4.0,Virtual
+EV-0047,Convocatoria,4.0,Virtual
+EV-0047,Conferencistas,4.0,Virtual
+EV-0047,Relevancia de los temas,4.0,Virtual
+EV-0048,Plataforma de conexión,5.0,Virtual
+EV-0048,Convocatoria,5.0,Virtual
+EV-0048,Conferencistas,5.0,Virtual
+EV-0048,Relevancia de los temas,5.0,Virtual
+EV-0049,Plataforma de conexión,5.0,Virtual
+EV-0049,Convocatoria,5.0,Virtual
+EV-0049,Conferencistas,5.0,Virtual
+EV-0049,Relevancia de los temas,5.0,Virtual
+EV-0050,Plataforma de conexión,5.0,Virtual
+EV-0050,Convocatoria,5.0,Virtual
+EV-0050,Conferencistas,5.0,Virtual
+EV-0050,Relevancia de los temas,5.0,Virtual
+EV-0051,Plataforma de conexión,5.0,Virtual
+EV-0051,Convocatoria,5.0,Virtual
+EV-0051,Conferencistas,5.0,Virtual
+EV-0051,Relevancia de los temas,5.0,Virtual
+EV-0052,Plataforma de conexión,4.0,Virtual
+EV-0052,Convocatoria,4.0,Virtual
+EV-0052,Conferencistas,4.0,Virtual
+EV-0052,Relevancia de los temas,4.0,Virtual
+EV-0053,Plataforma de conexión,4.0,Virtual
+EV-0053,Convocatoria,4.0,Virtual
+EV-0053,Conferencistas,4.0,Virtual
+EV-0053,Relevancia de los temas,4.0,Virtual
+EV-0054,Plataforma de conexión,5.0,Virtual
+EV-0054,Convocatoria,5.0,Virtual
+EV-0054,Conferencistas,5.0,Virtual
+EV-0054,Relevancia de los temas,5.0,Virtual
+EV-0055,Plataforma de conexión,5.0,Virtual
+EV-0055,Convocatoria,5.0,Virtual
+EV-0055,Conferencistas,5.0,Virtual
+EV-0055,Relevancia de los temas,5.0,Virtual
+EV-0056,Plataforma de conexión,4.0,Virtual
+EV-0056,Convocatoria,4.0,Virtual
+EV-0056,Conferencistas,5.0,Virtual
+EV-0056,Relevancia de los temas,5.0,Virtual
+EV-0057,Plataforma de conexión,5.0,Virtual
+EV-0057,Convocatoria,5.0,Virtual
+EV-0057,Conferencistas,5.0,Virtual
+EV-0057,Relevancia de los temas,5.0,Virtual
+EV-0058,Plataforma de conexión,5.0,Virtual
+EV-0058,Convocatoria,5.0,Virtual
+EV-0058,Conferencistas,5.0,Virtual
+EV-0058,Relevancia de los temas,5.0,Virtual
+EV-0059,Plataforma de conexión,5.0,Virtual
+EV-0059,Convocatoria,5.0,Virtual
+EV-0059,Conferencistas,5.0,Virtual
+EV-0059,Relevancia de los temas,5.0,Virtual
+EV-0060,Plataforma de conexión,5.0,Virtual
+EV-0060,Convocatoria,5.0,Virtual
+EV-0060,Conferencistas,5.0,Virtual
+EV-0060,Relevancia de los temas,5.0,Virtual
+EV-0061,Plataforma de conexión,5.0,Virtual
+EV-0061,Convocatoria,5.0,Virtual
+EV-0061,Conferencistas,5.0,Virtual
+EV-0061,Relevancia de los temas,5.0,Virtual
+EV-0062,Plataforma de conexión,5.0,Virtual
+EV-0062,Convocatoria,5.0,Virtual
+EV-0062,Conferencistas,5.0,Virtual
+EV-0062,Relevancia de los temas,5.0,Virtual
+EV-0063,Plataforma de conexión,5.0,Virtual
+EV-0063,Convocatoria,5.0,Virtual
+EV-0063,Conferencistas,5.0,Virtual
+EV-0063,Relevancia de los temas,5.0,Virtual
+EV-0064,Plataforma de conexión,5.0,Virtual
+EV-0064,Convocatoria,5.0,Virtual
+EV-0064,Conferencistas,5.0,Virtual
+EV-0064,Relevancia de los temas,5.0,Virtual
+EV-0065,Plataforma de conexión,5.0,Virtual
+EV-0065,Convocatoria,5.0,Virtual
+EV-0065,Conferencistas,5.0,Virtual
+EV-0065,Relevancia de los temas,5.0,Virtual
+EV-0066,Plataforma de conexión,5.0,Virtual
+EV-0066,Convocatoria,5.0,Virtual
+EV-0066,Conferencistas,5.0,Virtual
+EV-0066,Relevancia de los temas,5.0,Virtual
+EV-0067,Plataforma de conexión,4.0,Virtual
+EV-0067,Convocatoria,4.0,Virtual
+EV-0067,Conferencistas,4.0,Virtual
+EV-0067,Relevancia de los temas,4.0,Virtual
+EV-0068,Plataforma de conexión,5.0,Virtual
+EV-0068,Convocatoria,5.0,Virtual
+EV-0068,Conferencistas,5.0,Virtual
+EV-0068,Relevancia de los temas,5.0,Virtual
+EV-0069,Plataforma de conexión,5.0,Virtual
+EV-0069,Convocatoria,5.0,Virtual
+EV-0069,Conferencistas,5.0,Virtual
+EV-0069,Relevancia de los temas,5.0,Virtual
+EV-0070,Plataforma de conexión,5.0,Virtual
+EV-0070,Convocatoria,5.0,Virtual
+EV-0070,Conferencistas,5.0,Virtual
+EV-0070,Relevancia de los temas,5.0,Virtual
+EV-0071,Plataforma de conexión,5.0,Virtual
+EV-0071,Convocatoria,5.0,Virtual
+EV-0071,Conferencistas,5.0,Virtual
+EV-0071,Relevancia de los temas,5.0,Virtual
+EV-0072,Plataforma de conexión,5.0,Virtual
+EV-0072,Convocatoria,5.0,Virtual
+EV-0072,Conferencistas,5.0,Virtual
+EV-0072,Relevancia de los temas,5.0,Virtual
+EV-0073,Plataforma de conexión,5.0,Virtual
+EV-0073,Convocatoria,5.0,Virtual
+EV-0073,Conferencistas,5.0,Virtual
+EV-0073,Relevancia de los temas,5.0,Virtual
+EV-0074,Plataforma de conexión,5.0,Virtual
+EV-0074,Convocatoria,5.0,Virtual
+EV-0074,Conferencistas,5.0,Virtual
+EV-0074,Relevancia de los temas,5.0,Virtual
+EV-0075,Plataforma de conexión,5.0,Virtual
+EV-0075,Convocatoria,5.0,Virtual
+EV-0075,Conferencistas,5.0,Virtual
+EV-0075,Relevancia de los temas,5.0,Virtual
+EV-0076,Plataforma de conexión,5.0,Virtual
+EV-0076,Convocatoria,5.0,Virtual
+EV-0076,Conferencistas,5.0,Virtual
+EV-0076,Relevancia de los temas,5.0,Virtual
+EV-0077,Plataforma de conexión,5.0,Virtual
+EV-0077,Convocatoria,5.0,Virtual
+EV-0077,Conferencistas,5.0,Virtual
+EV-0077,Relevancia de los temas,4.0,Virtual
+EV-0078,Plataforma de conexión,4.0,Virtual
+EV-0078,Convocatoria,5.0,Virtual
+EV-0078,Conferencistas,4.0,Virtual
+EV-0078,Relevancia de los temas,4.0,Virtual
+EV-0079,Plataforma de conexión,4.0,Virtual
+EV-0079,Convocatoria,4.0,Virtual
+EV-0079,Conferencistas,4.0,Virtual
+EV-0079,Relevancia de los temas,4.0,Virtual
+EV-0080,Plataforma de conexión,5.0,Virtual
+EV-0080,Convocatoria,5.0,Virtual
+EV-0080,Conferencistas,5.0,Virtual
+EV-0080,Relevancia de los temas,5.0,Virtual
+EV-0081,Plataforma de conexión,5.0,Virtual
+EV-0081,Convocatoria,5.0,Virtual
+EV-0081,Conferencistas,5.0,Virtual
+EV-0081,Relevancia de los temas,5.0,Virtual
+EV-0082,Plataforma de conexión,5.0,Virtual
+EV-0082,Convocatoria,4.0,Virtual
+EV-0082,Conferencistas,5.0,Virtual
+EV-0082,Relevancia de los temas,5.0,Virtual
+EV-0083,Plataforma de conexión,5.0,Virtual
+EV-0083,Convocatoria,5.0,Virtual
+EV-0083,Conferencistas,5.0,Virtual
+EV-0083,Relevancia de los temas,5.0,Virtual
+EV-0084,Plataforma de conexión,5.0,Virtual
+EV-0084,Convocatoria,5.0,Virtual
+EV-0084,Conferencistas,5.0,Virtual
+EV-0084,Relevancia de los temas,5.0,Virtual
+EV-0085,Plataforma de conexión,4.0,Virtual
+EV-0085,Convocatoria,4.0,Virtual
+EV-0085,Conferencistas,5.0,Virtual
+EV-0085,Relevancia de los temas,5.0,Virtual
+EV-0086,Plataforma de conexión,5.0,Virtual
+EV-0086,Convocatoria,5.0,Virtual
+EV-0086,Conferencistas,5.0,Virtual
+EV-0086,Relevancia de los temas,5.0,Virtual
+EV-0087,Plataforma de conexión,5.0,Virtual
+EV-0087,Convocatoria,5.0,Virtual
+EV-0087,Conferencistas,5.0,Virtual
+EV-0087,Relevancia de los temas,5.0,Virtual
+EV-0088,Plataforma de conexión,5.0,Virtual
+EV-0088,Convocatoria,5.0,Virtual
+EV-0088,Conferencistas,5.0,Virtual
+EV-0088,Relevancia de los temas,5.0,Virtual
+EV-0089,Plataforma de conexión,5.0,Virtual
+EV-0089,Convocatoria,5.0,Virtual
+EV-0089,Conferencistas,5.0,Virtual
+EV-0089,Relevancia de los temas,5.0,Virtual
+EV-0090,Plataforma de conexión,5.0,Virtual
+EV-0090,Convocatoria,5.0,Virtual
+EV-0090,Conferencistas,5.0,Virtual
+EV-0090,Relevancia de los temas,5.0,Virtual
+EV-0091,Plataforma de conexión,5.0,Virtual
+EV-0091,Convocatoria,5.0,Virtual
+EV-0091,Conferencistas,5.0,Virtual
+EV-0091,Relevancia de los temas,5.0,Virtual
+EV-0092,Plataforma de conexión,5.0,Virtual
+EV-0092,Convocatoria,5.0,Virtual
+EV-0092,Conferencistas,5.0,Virtual
+EV-0092,Relevancia de los temas,5.0,Virtual
+EV-0093,Plataforma de conexión,5.0,Virtual
+EV-0093,Convocatoria,5.0,Virtual
+EV-0093,Conferencistas,5.0,Virtual
+EV-0093,Relevancia de los temas,5.0,Virtual
+EV-0094,Plataforma de conexión,5.0,Virtual
+EV-0094,Convocatoria,5.0,Virtual
+EV-0094,Conferencistas,5.0,Virtual
+EV-0094,Relevancia de los temas,5.0,Virtual
+EV-0095,Plataforma de conexión,5.0,Virtual
+EV-0095,Convocatoria,5.0,Virtual
+EV-0095,Conferencistas,5.0,Virtual
+EV-0095,Relevancia de los temas,5.0,Virtual
+EV-0096,Plataforma de conexión,4.0,Virtual
+EV-0096,Convocatoria,4.0,Virtual
+EV-0096,Conferencistas,4.0,Virtual
+EV-0096,Relevancia de los temas,5.0,Virtual
+EV-0097,Plataforma de conexión,4.0,Virtual
+EV-0097,Convocatoria,4.0,Virtual
+EV-0097,Conferencistas,5.0,Virtual
+EV-0097,Relevancia de los temas,5.0,Virtual
+EV-0098,Plataforma de conexión,5.0,Virtual
+EV-0098,Convocatoria,5.0,Virtual
+EV-0098,Conferencistas,5.0,Virtual
+EV-0098,Relevancia de los temas,5.0,Virtual
+EV-0099,Plataforma de conexión,5.0,Virtual
+EV-0099,Convocatoria,5.0,Virtual
+EV-0099,Conferencistas,5.0,Virtual
+EV-0099,Relevancia de los temas,5.0,Virtual
+EV-0100,Plataforma de conexión,5.0,Virtual
+EV-0100,Convocatoria,5.0,Virtual
+EV-0100,Conferencistas,5.0,Virtual
+EV-0100,Relevancia de los temas,5.0,Virtual
+EV-0101,Plataforma de conexión,5.0,Virtual
+EV-0101,Convocatoria,5.0,Virtual
+EV-0101,Conferencistas,5.0,Virtual
+EV-0101,Relevancia de los temas,5.0,Virtual
+EV-0102,Plataforma de conexión,5.0,Virtual
+EV-0102,Convocatoria,5.0,Virtual
+EV-0102,Conferencistas,5.0,Virtual
+EV-0102,Relevancia de los temas,5.0,Virtual
+EV-0103,Plataforma de conexión,5.0,Virtual
+EV-0103,Convocatoria,5.0,Virtual
+EV-0103,Conferencistas,5.0,Virtual
+EV-0103,Relevancia de los temas,5.0,Virtual
+EV-0104,Plataforma de conexión,5.0,Virtual
+EV-0104,Convocatoria,5.0,Virtual
+EV-0104,Conferencistas,4.0,Virtual
+EV-0104,Relevancia de los temas,4.0,Virtual
+EV-0105,Plataforma de conexión,5.0,Virtual
+EV-0105,Convocatoria,2.0,Virtual
+EV-0105,Conferencistas,5.0,Virtual
+EV-0105,Relevancia de los temas,5.0,Virtual
+EV-0106,Plataforma de conexión,2.0,Virtual
+EV-0106,Convocatoria,4.0,Virtual
+EV-0106,Conferencistas,5.0,Virtual
+EV-0106,Relevancia de los temas,5.0,Virtual
+EV-0107,Plataforma de conexión,5.0,Virtual
+EV-0107,Convocatoria,5.0,Virtual
+EV-0107,Conferencistas,5.0,Virtual
+EV-0107,Relevancia de los temas,5.0,Virtual
+EV-0108,Plataforma de conexión,5.0,Virtual
+EV-0108,Convocatoria,5.0,Virtual
+EV-0108,Conferencistas,5.0,Virtual
+EV-0108,Relevancia de los temas,5.0,Virtual
+EV-0109,Plataforma de conexión,5.0,Virtual
+EV-0109,Convocatoria,5.0,Virtual
+EV-0109,Conferencistas,3.0,Virtual
+EV-0109,Relevancia de los temas,4.0,Virtual
+EV-0110,Plataforma de conexión,5.0,Virtual
+EV-0110,Convocatoria,5.0,Virtual
+EV-0110,Conferencistas,5.0,Virtual
+EV-0110,Relevancia de los temas,5.0,Virtual
+EV-0111,Plataforma de conexión,5.0,Virtual
+EV-0111,Convocatoria,5.0,Virtual
+EV-0111,Conferencistas,5.0,Virtual
+EV-0111,Relevancia de los temas,5.0,Virtual
+EV-0112,Plataforma de conexión,5.0,Virtual
+EV-0112,Convocatoria,5.0,Virtual
+EV-0112,Conferencistas,5.0,Virtual
+EV-0112,Relevancia de los temas,5.0,Virtual
+EV-0113,Plataforma de conexión,4.0,Virtual
+EV-0113,Convocatoria,4.0,Virtual
+EV-0113,Conferencistas,5.0,Virtual
+EV-0113,Relevancia de los temas,5.0,Virtual
+EV-0114,Plataforma de conexión,5.0,Virtual
+EV-0114,Convocatoria,5.0,Virtual
+EV-0114,Conferencistas,5.0,Virtual
+EV-0114,Relevancia de los temas,5.0,Virtual
+EV-0115,Plataforma de conexión,5.0,Virtual
+EV-0115,Convocatoria,5.0,Virtual
+EV-0115,Conferencistas,5.0,Virtual
+EV-0115,Relevancia de los temas,5.0,Virtual
+EV-0116,Plataforma de conexión,5.0,Virtual
+EV-0116,Convocatoria,5.0,Virtual
+EV-0116,Conferencistas,5.0,Virtual
+EV-0116,Relevancia de los temas,5.0,Virtual
+EV-0117,Plataforma de conexión,5.0,Virtual
+EV-0117,Convocatoria,4.0,Virtual
+EV-0117,Conferencistas,5.0,Virtual
+EV-0117,Relevancia de los temas,5.0,Virtual
+EV-0118,Plataforma de conexión,5.0,Virtual
+EV-0118,Convocatoria,5.0,Virtual
+EV-0118,Conferencistas,5.0,Virtual
+EV-0118,Relevancia de los temas,5.0,Virtual
+EV-0119,Plataforma de conexión,5.0,Virtual
+EV-0119,Convocatoria,5.0,Virtual
+EV-0119,Conferencistas,5.0,Virtual
+EV-0119,Relevancia de los temas,5.0,Virtual
+EV-0120,Plataforma de conexión,5.0,Virtual
+EV-0120,Convocatoria,5.0,Virtual
+EV-0120,Conferencistas,5.0,Virtual
+EV-0120,Relevancia de los temas,5.0,Virtual
+EV-0121,Plataforma de conexión,4.0,Virtual
+EV-0121,Convocatoria,5.0,Virtual
+EV-0121,Conferencistas,5.0,Virtual
+EV-0121,Relevancia de los temas,5.0,Virtual
+EV-0122,Plataforma de conexión,5.0,Virtual
+EV-0122,Convocatoria,5.0,Virtual
+EV-0122,Conferencistas,5.0,Virtual
+EV-0122,Relevancia de los temas,5.0,Virtual
+EV-0123,Plataforma de conexión,5.0,Virtual
+EV-0123,Convocatoria,5.0,Virtual
+EV-0123,Conferencistas,5.0,Virtual
+EV-0123,Relevancia de los temas,5.0,Virtual
+EV-0124,Plataforma de conexión,5.0,Virtual
+EV-0124,Convocatoria,5.0,Virtual
+EV-0124,Conferencistas,5.0,Virtual
+EV-0124,Relevancia de los temas,5.0,Virtual
+EV-0125,Plataforma de conexión,5.0,Virtual
+EV-0125,Convocatoria,5.0,Virtual
+EV-0125,Conferencistas,5.0,Virtual
+EV-0125,Relevancia de los temas,5.0,Virtual
+EV-0126,Plataforma de conexión,5.0,Virtual
+EV-0126,Convocatoria,5.0,Virtual
+EV-0126,Conferencistas,5.0,Virtual
+EV-0126,Relevancia de los temas,5.0,Virtual
+EV-0127,Plataforma de conexión,5.0,Virtual
+EV-0127,Convocatoria,5.0,Virtual
+EV-0127,Conferencistas,5.0,Virtual
+EV-0127,Relevancia de los temas,5.0,Virtual
+EV-0128,Plataforma de conexión,5.0,Virtual
+EV-0128,Convocatoria,5.0,Virtual
+EV-0128,Conferencistas,5.0,Virtual
+EV-0128,Relevancia de los temas,5.0,Virtual
+EV-0129,Plataforma de conexión,5.0,Virtual
+EV-0129,Convocatoria,5.0,Virtual
+EV-0129,Conferencistas,4.0,Virtual
+EV-0129,Relevancia de los temas,5.0,Virtual
+EV-0130,Plataforma de conexión,4.0,Virtual
+EV-0130,Convocatoria,4.0,Virtual
+EV-0130,Conferencistas,5.0,Virtual
+EV-0130,Relevancia de los temas,4.0,Virtual
+EV-0131,Plataforma de conexión,4.0,Virtual
+EV-0131,Convocatoria,4.0,Virtual
+EV-0131,Conferencistas,5.0,Virtual
+EV-0131,Relevancia de los temas,5.0,Virtual
+EV-0132,Plataforma de conexión,5.0,Virtual
+EV-0132,Convocatoria,4.0,Virtual
+EV-0132,Conferencistas,5.0,Virtual
+EV-0132,Relevancia de los temas,5.0,Virtual
+EV-0133,Plataforma de conexión,5.0,Virtual
+EV-0133,Convocatoria,5.0,Virtual
+EV-0133,Conferencistas,5.0,Virtual
+EV-0133,Relevancia de los temas,5.0,Virtual
+EV-0134,Plataforma de conexión,4.0,Virtual
+EV-0134,Convocatoria,4.0,Virtual
+EV-0134,Conferencistas,3.0,Virtual
+EV-0134,Relevancia de los temas,5.0,Virtual
+EV-0135,Plataforma de conexión,5.0,Virtual
+EV-0135,Convocatoria,4.0,Virtual
+EV-0135,Conferencistas,5.0,Virtual
+EV-0135,Relevancia de los temas,5.0,Virtual
+EV-0136,Plataforma de conexión,5.0,Virtual
+EV-0136,Convocatoria,4.0,Virtual
+EV-0136,Conferencistas,5.0,Virtual
+EV-0136,Relevancia de los temas,5.0,Virtual
+EV-0137,Plataforma de conexión,5.0,Virtual
+EV-0137,Convocatoria,5.0,Virtual
+EV-0137,Conferencistas,5.0,Virtual
+EV-0137,Relevancia de los temas,5.0,Virtual
+EV-0138,Plataforma de conexión,5.0,Virtual
+EV-0138,Convocatoria,5.0,Virtual
+EV-0138,Conferencistas,5.0,Virtual
+EV-0138,Relevancia de los temas,5.0,Virtual
+EV-0139,Plataforma de conexión,5.0,Virtual
+EV-0139,Convocatoria,5.0,Virtual
+EV-0139,Conferencistas,5.0,Virtual
+EV-0139,Relevancia de los temas,5.0,Virtual
+EV-0140,Plataforma de conexión,5.0,Virtual
+EV-0140,Convocatoria,5.0,Virtual
+EV-0140,Conferencistas,5.0,Virtual
+EV-0140,Relevancia de los temas,5.0,Virtual
+EV-0141,Plataforma de conexión,5.0,Virtual
+EV-0141,Convocatoria,5.0,Virtual
+EV-0141,Conferencistas,5.0,Virtual
+EV-0141,Relevancia de los temas,5.0,Virtual
+EV-0142,Plataforma de conexión,4.0,Virtual
+EV-0142,Convocatoria,4.0,Virtual
+EV-0142,Conferencistas,5.0,Virtual
+EV-0142,Relevancia de los temas,5.0,Virtual
+EV-0143,Plataforma de conexión,5.0,Virtual
+EV-0143,Convocatoria,4.0,Virtual
+EV-0143,Conferencistas,3.0,Virtual
+EV-0143,Relevancia de los temas,4.0,Virtual
+EV-0144,Plataforma de conexión,5.0,Virtual
+EV-0144,Convocatoria,5.0,Virtual
+EV-0144,Conferencistas,5.0,Virtual
+EV-0144,Relevancia de los temas,5.0,Virtual
+EV-0145,Plataforma de conexión,4.0,Virtual
+EV-0145,Convocatoria,4.0,Virtual
+EV-0145,Conferencistas,5.0,Virtual
+EV-0145,Relevancia de los temas,5.0,Virtual
+EV-0146,Plataforma de conexión,4.0,Virtual
+EV-0146,Convocatoria,5.0,Virtual
+EV-0146,Conferencistas,5.0,Virtual
+EV-0146,Relevancia de los temas,5.0,Virtual
+EV-0147,Plataforma de conexión,4.0,Virtual
+EV-0147,Convocatoria,4.0,Virtual
+EV-0147,Conferencistas,4.0,Virtual
+EV-0147,Relevancia de los temas,4.0,Virtual
+EV-0148,Plataforma de conexión,5.0,Virtual
+EV-0148,Convocatoria,5.0,Virtual
+EV-0148,Conferencistas,5.0,Virtual
+EV-0148,Relevancia de los temas,5.0,Virtual
+EV-0149,Plataforma de conexión,4.0,Virtual
+EV-0149,Convocatoria,4.0,Virtual
+EV-0149,Conferencistas,4.0,Virtual
+EV-0149,Relevancia de los temas,4.0,Virtual
+EV-0150,Plataforma de conexión,4.0,Virtual
+EV-0150,Convocatoria,4.0,Virtual
+EV-0150,Conferencistas,4.0,Virtual
+EV-0150,Relevancia de los temas,4.0,Virtual
+EV-0151,Plataforma de conexión,5.0,Virtual
+EV-0151,Convocatoria,5.0,Virtual
+EV-0151,Conferencistas,5.0,Virtual
+EV-0151,Relevancia de los temas,5.0,Virtual
+EV-0152,Plataforma de conexión,5.0,Virtual
+EV-0152,Convocatoria,4.0,Virtual
+EV-0152,Conferencistas,5.0,Virtual
+EV-0152,Relevancia de los temas,5.0,Virtual
+EV-0153,Plataforma de conexión,4.0,Virtual
+EV-0153,Convocatoria,5.0,Virtual
+EV-0153,Conferencistas,3.0,Virtual
+EV-0153,Relevancia de los temas,4.0,Virtual
+EV-0154,Plataforma de conexión,4.0,Virtual
+EV-0154,Convocatoria,4.0,Virtual
+EV-0154,Conferencistas,4.0,Virtual
+EV-0154,Relevancia de los temas,5.0,Virtual
+EV-0155,Plataforma de conexión,5.0,Virtual
+EV-0155,Convocatoria,5.0,Virtual
+EV-0155,Conferencistas,5.0,Virtual
+EV-0155,Relevancia de los temas,5.0,Virtual
+EV-0156,Plataforma de conexión,4.0,Virtual
+EV-0156,Convocatoria,4.0,Virtual
+EV-0156,Conferencistas,3.0,Virtual
+EV-0156,Relevancia de los temas,5.0,Virtual
+EV-0157,Plataforma de conexión,5.0,Virtual
+EV-0157,Convocatoria,5.0,Virtual
+EV-0157,Conferencistas,5.0,Virtual
+EV-0157,Relevancia de los temas,5.0,Virtual
+EV-0158,Plataforma de conexión,5.0,Virtual
+EV-0158,Convocatoria,5.0,Virtual
+EV-0158,Conferencistas,5.0,Virtual
+EV-0158,Relevancia de los temas,5.0,Virtual
+EV-0159,Plataforma de conexión,5.0,Virtual
+EV-0159,Convocatoria,5.0,Virtual
+EV-0159,Conferencistas,5.0,Virtual
+EV-0159,Relevancia de los temas,5.0,Virtual
+EV-0160,Plataforma de conexión,5.0,Virtual
+EV-0160,Convocatoria,5.0,Virtual
+EV-0160,Conferencistas,5.0,Virtual
+EV-0160,Relevancia de los temas,5.0,Virtual
+EV-0161,Plataforma de conexión,4.0,Virtual
+EV-0161,Convocatoria,4.0,Virtual
+EV-0161,Conferencistas,4.0,Virtual
+EV-0161,Relevancia de los temas,4.0,Virtual
+EV-0162,Plataforma de conexión,5.0,Virtual
+EV-0162,Convocatoria,5.0,Virtual
+EV-0162,Conferencistas,5.0,Virtual
+EV-0162,Relevancia de los temas,5.0,Virtual
+EV-0163,Plataforma de conexión,4.0,Virtual
+EV-0163,Convocatoria,4.0,Virtual
+EV-0163,Conferencistas,3.0,Virtual
+EV-0163,Relevancia de los temas,4.0,Virtual
+EV-0164,Plataforma de conexión,4.0,Virtual
+EV-0164,Convocatoria,4.0,Virtual
+EV-0164,Conferencistas,4.0,Virtual
+EV-0164,Relevancia de los temas,4.0,Virtual
+EV-0165,Plataforma de conexión,5.0,Virtual
+EV-0165,Convocatoria,5.0,Virtual
+EV-0165,Conferencistas,4.0,Virtual
+EV-0165,Relevancia de los temas,5.0,Virtual
+EV-0166,Plataforma de conexión,5.0,Virtual
+EV-0166,Convocatoria,5.0,Virtual
+EV-0166,Conferencistas,5.0,Virtual
+EV-0166,Relevancia de los temas,5.0,Virtual
+EV-0167,Plataforma de conexión,5.0,Virtual
+EV-0167,Convocatoria,5.0,Virtual
+EV-0167,Conferencistas,5.0,Virtual
+EV-0167,Relevancia de los temas,5.0,Virtual
+EV-0168,Plataforma de conexión,5.0,Virtual
+EV-0168,Convocatoria,5.0,Virtual
+EV-0168,Conferencistas,5.0,Virtual
+EV-0168,Relevancia de los temas,5.0,Virtual
+EV-0169,Plataforma de conexión,4.0,Virtual
+EV-0169,Convocatoria,4.0,Virtual
+EV-0169,Conferencistas,4.0,Virtual
+EV-0169,Relevancia de los temas,5.0,Virtual
+EV-0170,Plataforma de conexión,5.0,Virtual
+EV-0170,Convocatoria,5.0,Virtual
+EV-0170,Conferencistas,5.0,Virtual
+EV-0170,Relevancia de los temas,5.0,Virtual
+EV-0171,Plataforma de conexión,5.0,Virtual
+EV-0171,Convocatoria,5.0,Virtual
+EV-0171,Conferencistas,5.0,Virtual
+EV-0171,Relevancia de los temas,5.0,Virtual
+EV-0172,Plataforma de conexión,5.0,Virtual
+EV-0172,Convocatoria,5.0,Virtual
+EV-0172,Conferencistas,5.0,Virtual
+EV-0172,Relevancia de los temas,5.0,Virtual
+EV-0173,Plataforma de conexión,5.0,Virtual
+EV-0173,Convocatoria,5.0,Virtual
+EV-0173,Conferencistas,5.0,Virtual
+EV-0173,Relevancia de los temas,5.0,Virtual
+EV-0174,Plataforma de conexión,5.0,Virtual
+EV-0174,Convocatoria,5.0,Virtual
+EV-0174,Conferencistas,5.0,Virtual
+EV-0174,Relevancia de los temas,5.0,Virtual
+EV-0175,Plataforma de conexión,5.0,Virtual
+EV-0175,Convocatoria,5.0,Virtual
+EV-0175,Conferencistas,5.0,Virtual
+EV-0175,Relevancia de los temas,5.0,Virtual
+EV-0176,Plataforma de conexión,4.0,Virtual
+EV-0176,Convocatoria,4.0,Virtual
+EV-0176,Conferencistas,5.0,Virtual
+EV-0176,Relevancia de los temas,5.0,Virtual
+EV-0177,Plataforma de conexión,5.0,Virtual
+EV-0177,Convocatoria,5.0,Virtual
+EV-0177,Conferencistas,5.0,Virtual
+EV-0177,Relevancia de los temas,5.0,Virtual
+EV-0178,Plataforma de conexión,5.0,Virtual
+EV-0178,Convocatoria,4.0,Virtual
+EV-0178,Conferencistas,4.0,Virtual
+EV-0178,Relevancia de los temas,4.0,Virtual
+EV-0179,Plataforma de conexión,5.0,Virtual
+EV-0179,Convocatoria,5.0,Virtual
+EV-0179,Conferencistas,5.0,Virtual
+EV-0179,Relevancia de los temas,5.0,Virtual
+EV-0180,Plataforma de conexión,4.0,Virtual
+EV-0180,Convocatoria,4.0,Virtual
+EV-0180,Conferencistas,5.0,Virtual
+EV-0180,Relevancia de los temas,5.0,Virtual
+EV-0181,Plataforma de conexión,5.0,Virtual
+EV-0181,Convocatoria,5.0,Virtual
+EV-0181,Conferencistas,5.0,Virtual
+EV-0181,Relevancia de los temas,5.0,Virtual
+EV-0182,Plataforma de conexión,5.0,Virtual
+EV-0182,Convocatoria,5.0,Virtual
+EV-0182,Conferencistas,5.0,Virtual
+EV-0182,Relevancia de los temas,5.0,Virtual
+EV-0183,Plataforma de conexión,5.0,Virtual
+EV-0183,Convocatoria,5.0,Virtual
+EV-0183,Conferencistas,5.0,Virtual
+EV-0183,Relevancia de los temas,5.0,Virtual
+EV-0184,Plataforma de conexión,5.0,Virtual
+EV-0184,Convocatoria,5.0,Virtual
+EV-0184,Conferencistas,5.0,Virtual
+EV-0184,Relevancia de los temas,5.0,Virtual
+EV-0185,Plataforma de conexión,5.0,Virtual
+EV-0185,Convocatoria,5.0,Virtual
+EV-0185,Conferencistas,5.0,Virtual
+EV-0185,Relevancia de los temas,5.0,Virtual
+EV-0186,Plataforma de conexión,5.0,Virtual
+EV-0186,Convocatoria,5.0,Virtual
+EV-0186,Conferencistas,5.0,Virtual
+EV-0186,Relevancia de los temas,5.0,Virtual
+EV-0187,Plataforma de conexión,5.0,Virtual
+EV-0187,Convocatoria,5.0,Virtual
+EV-0187,Conferencistas,5.0,Virtual
+EV-0187,Relevancia de los temas,5.0,Virtual
+EV-0188,Plataforma de conexión,4.0,Virtual
+EV-0188,Convocatoria,5.0,Virtual
+EV-0188,Conferencistas,5.0,Virtual
+EV-0188,Relevancia de los temas,5.0,Virtual
+EV-0189,Plataforma de conexión,5.0,Virtual
+EV-0189,Convocatoria,5.0,Virtual
+EV-0189,Conferencistas,5.0,Virtual
+EV-0189,Relevancia de los temas,5.0,Virtual
+EV-0190,Plataforma de conexión,5.0,Virtual
+EV-0190,Convocatoria,5.0,Virtual
+EV-0190,Conferencistas,5.0,Virtual
+EV-0190,Relevancia de los temas,5.0,Virtual
+EV-0191,Plataforma de conexión,5.0,Virtual
+EV-0191,Convocatoria,5.0,Virtual
+EV-0191,Conferencistas,5.0,Virtual
+EV-0191,Relevancia de los temas,5.0,Virtual
+EV-0192,Plataforma de conexión,5.0,Virtual
+EV-0192,Convocatoria,5.0,Virtual
+EV-0192,Conferencistas,5.0,Virtual
+EV-0192,Relevancia de los temas,5.0,Virtual
+EV-0193,Plataforma de conexión,5.0,Virtual
+EV-0193,Convocatoria,5.0,Virtual
+EV-0193,Conferencistas,5.0,Virtual
+EV-0193,Relevancia de los temas,5.0,Virtual
+EV-0194,Plataforma de conexión,5.0,Virtual
+EV-0194,Convocatoria,5.0,Virtual
+EV-0194,Conferencistas,5.0,Virtual
+EV-0194,Relevancia de los temas,5.0,Virtual
+EV-0195,Plataforma de conexión,3.0,Virtual
+EV-0195,Convocatoria,5.0,Virtual
+EV-0195,Conferencistas,5.0,Virtual
+EV-0195,Relevancia de los temas,5.0,Virtual
+EV-0196,Plataforma de conexión,3.0,Virtual
+EV-0196,Convocatoria,4.0,Virtual
+EV-0196,Conferencistas,5.0,Virtual
+EV-0196,Relevancia de los temas,5.0,Virtual
+EV-0197,Plataforma de conexión,5.0,Virtual
+EV-0197,Convocatoria,5.0,Virtual
+EV-0197,Conferencistas,5.0,Virtual
+EV-0197,Relevancia de los temas,5.0,Virtual
+EV-0198,Plataforma de conexión,5.0,Virtual
+EV-0198,Convocatoria,4.0,Virtual
+EV-0198,Conferencistas,5.0,Virtual
+EV-0198,Relevancia de los temas,5.0,Virtual
+EV-0199,Plataforma de conexión,5.0,Virtual
+EV-0199,Convocatoria,5.0,Virtual
+EV-0199,Conferencistas,5.0,Virtual
+EV-0199,Relevancia de los temas,5.0,Virtual
+EV-0200,Plataforma de conexión,5.0,Virtual
+EV-0200,Convocatoria,5.0,Virtual
+EV-0200,Conferencistas,5.0,Virtual
+EV-0200,Relevancia de los temas,5.0,Virtual
+EV-0201,Plataforma de conexión,5.0,Virtual
+EV-0201,Convocatoria,5.0,Virtual
+EV-0201,Conferencistas,5.0,Virtual
+EV-0201,Relevancia de los temas,5.0,Virtual
+EV-0202,Plataforma de conexión,5.0,Virtual
+EV-0202,Convocatoria,5.0,Virtual
+EV-0202,Conferencistas,5.0,Virtual
+EV-0202,Relevancia de los temas,4.0,Virtual
+EV-0203,Plataforma de conexión,5.0,Virtual
+EV-0203,Convocatoria,5.0,Virtual
+EV-0203,Conferencistas,5.0,Virtual
+EV-0203,Relevancia de los temas,5.0,Virtual
+EV-0204,Plataforma de conexión,5.0,Virtual
+EV-0204,Convocatoria,5.0,Virtual
+EV-0204,Conferencistas,5.0,Virtual
+EV-0204,Relevancia de los temas,5.0,Virtual
+EV-0205,Plataforma de conexión,5.0,Virtual
+EV-0205,Convocatoria,5.0,Virtual
+EV-0205,Conferencistas,5.0,Virtual
+EV-0205,Relevancia de los temas,5.0,Virtual
+EV-0206,Plataforma de conexión,5.0,Virtual
+EV-0206,Convocatoria,5.0,Virtual
+EV-0206,Conferencistas,5.0,Virtual
+EV-0206,Relevancia de los temas,5.0,Virtual
+EV-0207,Plataforma de conexión,5.0,Virtual
+EV-0207,Convocatoria,5.0,Virtual
+EV-0207,Conferencistas,5.0,Virtual
+EV-0207,Relevancia de los temas,5.0,Virtual
+EV-0208,Plataforma de conexión,3.0,Virtual
+EV-0208,Convocatoria,4.0,Virtual
+EV-0208,Conferencistas,5.0,Virtual
+EV-0208,Relevancia de los temas,5.0,Virtual
+EV-0209,Plataforma de conexión,5.0,Virtual
+EV-0209,Convocatoria,5.0,Virtual
+EV-0209,Conferencistas,5.0,Virtual
+EV-0209,Relevancia de los temas,5.0,Virtual
+EV-0210,Plataforma de conexión,5.0,Virtual
+EV-0210,Convocatoria,5.0,Virtual
+EV-0210,Conferencistas,5.0,Virtual
+EV-0210,Relevancia de los temas,5.0,Virtual
+EV-0211,Plataforma de conexión,5.0,Virtual
+EV-0211,Convocatoria,5.0,Virtual
+EV-0211,Conferencistas,5.0,Virtual
+EV-0211,Relevancia de los temas,5.0,Virtual
+EV-0212,Plataforma de conexión,1.0,Virtual
+EV-0212,Convocatoria,5.0,Virtual
+EV-0212,Conferencistas,5.0,Virtual
+EV-0212,Relevancia de los temas,5.0,Virtual
+EV-0213,Plataforma de conexión,5.0,Virtual
+EV-0213,Convocatoria,4.0,Virtual
+EV-0213,Conferencistas,5.0,Virtual
+EV-0213,Relevancia de los temas,5.0,Virtual
+EV-0214,Plataforma de conexión,5.0,Virtual
+EV-0214,Convocatoria,5.0,Virtual
+EV-0214,Conferencistas,5.0,Virtual
+EV-0214,Relevancia de los temas,5.0,Virtual
+EV-0215,Plataforma de conexión,5.0,Virtual
+EV-0215,Convocatoria,4.0,Virtual
+EV-0215,Conferencistas,5.0,Virtual
+EV-0215,Relevancia de los temas,5.0,Virtual
+EV-0216,Plataforma de conexión,5.0,Virtual
+EV-0216,Convocatoria,5.0,Virtual
+EV-0216,Conferencistas,5.0,Virtual
+EV-0216,Relevancia de los temas,5.0,Virtual
+EV-0217,Plataforma de conexión,5.0,Virtual
+EV-0217,Convocatoria,5.0,Virtual
+EV-0217,Conferencistas,5.0,Virtual
+EV-0217,Relevancia de los temas,5.0,Virtual
+EV-0218,Plataforma de conexión,5.0,Virtual
+EV-0218,Convocatoria,5.0,Virtual
+EV-0218,Conferencistas,5.0,Virtual
+EV-0218,Relevancia de los temas,5.0,Virtual
+EV-0219,Plataforma de conexión,2.0,Virtual
+EV-0219,Convocatoria,4.0,Virtual
+EV-0219,Conferencistas,4.0,Virtual
+EV-0219,Relevancia de los temas,4.0,Virtual
+EV-0220,Plataforma de conexión,5.0,Virtual
+EV-0220,Convocatoria,5.0,Virtual
+EV-0220,Conferencistas,5.0,Virtual
+EV-0220,Relevancia de los temas,5.0,Virtual
+EV-0221,Plataforma de conexión,5.0,Virtual
+EV-0221,Convocatoria,4.0,Virtual
+EV-0221,Conferencistas,5.0,Virtual
+EV-0221,Relevancia de los temas,5.0,Virtual
+EV-0222,Plataforma de conexión,4.0,Virtual
+EV-0222,Convocatoria,5.0,Virtual
+EV-0222,Conferencistas,5.0,Virtual
+EV-0222,Relevancia de los temas,5.0,Virtual
+EV-0223,Plataforma de conexión,5.0,Virtual
+EV-0223,Convocatoria,5.0,Virtual
+EV-0223,Conferencistas,5.0,Virtual
+EV-0223,Relevancia de los temas,5.0,Virtual
+EV-0224,Plataforma de conexión,4.0,Virtual
+EV-0224,Convocatoria,4.0,Virtual
+EV-0224,Conferencistas,4.0,Virtual
+EV-0224,Relevancia de los temas,4.0,Virtual
+EV-0225,Plataforma de conexión,5.0,Virtual
+EV-0225,Convocatoria,5.0,Virtual
+EV-0225,Conferencistas,5.0,Virtual
+EV-0225,Relevancia de los temas,5.0,Virtual
+EV-0226,Plataforma de conexión,5.0,Virtual
+EV-0226,Convocatoria,5.0,Virtual
+EV-0226,Conferencistas,5.0,Virtual
+EV-0226,Relevancia de los temas,5.0,Virtual
+EV-0227,Plataforma de conexión,5.0,Virtual
+EV-0227,Convocatoria,5.0,Virtual
+EV-0227,Conferencistas,5.0,Virtual
+EV-0227,Relevancia de los temas,5.0,Virtual
+EV-0228,Plataforma de conexión,5.0,Virtual
+EV-0228,Convocatoria,5.0,Virtual
+EV-0228,Conferencistas,5.0,Virtual
+EV-0228,Relevancia de los temas,5.0,Virtual
+EV-0229,Plataforma de conexión,5.0,Virtual
+EV-0229,Convocatoria,5.0,Virtual
+EV-0229,Conferencistas,5.0,Virtual
+EV-0229,Relevancia de los temas,5.0,Virtual
+EV-0230,Plataforma de conexión,4.0,Virtual
+EV-0230,Convocatoria,4.0,Virtual
+EV-0230,Conferencistas,5.0,Virtual
+EV-0230,Relevancia de los temas,5.0,Virtual
+EV-0231,Plataforma de conexión,4.0,Virtual
+EV-0231,Convocatoria,4.0,Virtual
+EV-0231,Conferencistas,3.0,Virtual
+EV-0231,Relevancia de los temas,5.0,Virtual
+EV-0232,Plataforma de conexión,5.0,Virtual
+EV-0232,Convocatoria,5.0,Virtual
+EV-0232,Conferencistas,5.0,Virtual
+EV-0232,Relevancia de los temas,5.0,Virtual
+EV-0233,Plataforma de conexión,5.0,Virtual
+EV-0233,Convocatoria,5.0,Virtual
+EV-0233,Conferencistas,5.0,Virtual
+EV-0233,Relevancia de los temas,5.0,Virtual
+EV-0234,Plataforma de conexión,5.0,Virtual
+EV-0234,Convocatoria,5.0,Virtual
+EV-0234,Conferencistas,5.0,Virtual
+EV-0234,Relevancia de los temas,5.0,Virtual
+EV-0235,Plataforma de conexión,5.0,Virtual
+EV-0235,Convocatoria,5.0,Virtual
+EV-0235,Conferencistas,5.0,Virtual
+EV-0235,Relevancia de los temas,5.0,Virtual
+EV-0236,Plataforma de conexión,5.0,Virtual
+EV-0236,Convocatoria,5.0,Virtual
+EV-0236,Conferencistas,5.0,Virtual
+EV-0236,Relevancia de los temas,5.0,Virtual
+EV-0237,Plataforma de conexión,5.0,Virtual
+EV-0237,Convocatoria,5.0,Virtual
+EV-0237,Conferencistas,5.0,Virtual
+EV-0237,Relevancia de los temas,5.0,Virtual
+EV-0238,Plataforma de conexión,5.0,Virtual
+EV-0238,Convocatoria,5.0,Virtual
+EV-0238,Conferencistas,5.0,Virtual
+EV-0238,Relevancia de los temas,5.0,Virtual
+EV-0239,Plataforma de conexión,5.0,Virtual
+EV-0239,Convocatoria,5.0,Virtual
+EV-0239,Conferencistas,5.0,Virtual
+EV-0239,Relevancia de los temas,5.0,Virtual
+EV-0240,Plataforma de conexión,5.0,Virtual
+EV-0240,Convocatoria,5.0,Virtual
+EV-0240,Conferencistas,5.0,Virtual
+EV-0240,Relevancia de los temas,5.0,Virtual
+EV-0241,Plataforma de conexión,5.0,Virtual
+EV-0241,Convocatoria,5.0,Virtual
+EV-0241,Conferencistas,5.0,Virtual
+EV-0241,Relevancia de los temas,5.0,Virtual
+EV-0242,Plataforma de conexión,5.0,Virtual
+EV-0242,Convocatoria,5.0,Virtual
+EV-0242,Conferencistas,5.0,Virtual
+EV-0242,Relevancia de los temas,5.0,Virtual
+EV-0243,Plataforma de conexión,5.0,Virtual
+EV-0243,Convocatoria,5.0,Virtual
+EV-0243,Conferencistas,5.0,Virtual
+EV-0243,Relevancia de los temas,5.0,Virtual
+EV-0244,Plataforma de conexión,5.0,Virtual
+EV-0244,Convocatoria,5.0,Virtual
+EV-0244,Conferencistas,5.0,Virtual
+EV-0244,Relevancia de los temas,5.0,Virtual
+EV-0245,Plataforma de conexión,5.0,Virtual
+EV-0245,Convocatoria,5.0,Virtual
+EV-0245,Conferencistas,5.0,Virtual
+EV-0245,Relevancia de los temas,5.0,Virtual
+EV-0246,Plataforma de conexión,4.0,Virtual
+EV-0246,Convocatoria,4.0,Virtual
+EV-0246,Conferencistas,4.0,Virtual
+EV-0246,Relevancia de los temas,4.0,Virtual
+EV-0247,Plataforma de conexión,5.0,Virtual
+EV-0247,Convocatoria,5.0,Virtual
+EV-0247,Conferencistas,5.0,Virtual
+EV-0247,Relevancia de los temas,5.0,Virtual
+EV-0248,Plataforma de conexión,4.0,Virtual
+EV-0248,Convocatoria,5.0,Virtual
+EV-0248,Conferencistas,5.0,Virtual
+EV-0248,Relevancia de los temas,5.0,Virtual
+EV-0249,Plataforma de conexión,5.0,Virtual
+EV-0249,Convocatoria,5.0,Virtual
+EV-0249,Conferencistas,5.0,Virtual
+EV-0249,Relevancia de los temas,5.0,Virtual
+EV-0250,Plataforma de conexión,5.0,Virtual
+EV-0250,Convocatoria,5.0,Virtual
+EV-0250,Conferencistas,5.0,Virtual
+EV-0250,Relevancia de los temas,5.0,Virtual
+EV-0251,Plataforma de conexión,5.0,Virtual
+EV-0251,Convocatoria,5.0,Virtual
+EV-0251,Conferencistas,5.0,Virtual
+EV-0251,Relevancia de los temas,5.0,Virtual
+EV-0252,Plataforma de conexión,4.0,Virtual
+EV-0252,Convocatoria,4.0,Virtual
+EV-0252,Conferencistas,4.0,Virtual
+EV-0252,Relevancia de los temas,5.0,Virtual
+EV-0253,Plataforma de conexión,5.0,Virtual
+EV-0253,Convocatoria,5.0,Virtual
+EV-0253,Conferencistas,5.0,Virtual
+EV-0253,Relevancia de los temas,5.0,Virtual
+EV-0254,Plataforma de conexión,5.0,Virtual
+EV-0254,Convocatoria,3.0,Virtual
+EV-0254,Conferencistas,5.0,Virtual
+EV-0254,Relevancia de los temas,5.0,Virtual
+EV-0255,Plataforma de conexión,4.0,Virtual
+EV-0255,Convocatoria,5.0,Virtual
+EV-0255,Conferencistas,5.0,Virtual
+EV-0255,Relevancia de los temas,5.0,Virtual
+EV-0256,Plataforma de conexión,5.0,Virtual
+EV-0256,Convocatoria,5.0,Virtual
+EV-0256,Conferencistas,5.0,Virtual
+EV-0256,Relevancia de los temas,5.0,Virtual
+EV-0257,Plataforma de conexión,5.0,Virtual
+EV-0257,Convocatoria,5.0,Virtual
+EV-0257,Conferencistas,5.0,Virtual
+EV-0257,Relevancia de los temas,5.0,Virtual
+EV-0258,Plataforma de conexión,5.0,Virtual
+EV-0258,Convocatoria,5.0,Virtual
+EV-0258,Conferencistas,5.0,Virtual
+EV-0258,Relevancia de los temas,5.0,Virtual
+EV-0259,Plataforma de conexión,5.0,Virtual
+EV-0259,Convocatoria,5.0,Virtual
+EV-0259,Conferencistas,5.0,Virtual
+EV-0259,Relevancia de los temas,5.0,Virtual
+EV-0260,Plataforma de conexión,5.0,Virtual
+EV-0260,Convocatoria,5.0,Virtual
+EV-0260,Conferencistas,5.0,Virtual
+EV-0260,Relevancia de los temas,5.0,Virtual
+EV-0261,Plataforma de conexión,5.0,Virtual
+EV-0261,Convocatoria,5.0,Virtual
+EV-0261,Conferencistas,5.0,Virtual
+EV-0261,Relevancia de los temas,5.0,Virtual
+EV-0262,Plataforma de conexión,5.0,Virtual
+EV-0262,Convocatoria,5.0,Virtual
+EV-0262,Conferencistas,5.0,Virtual
+EV-0262,Relevancia de los temas,5.0,Virtual
+EV-0263,Plataforma de conexión,5.0,Virtual
+EV-0263,Convocatoria,5.0,Virtual
+EV-0263,Conferencistas,5.0,Virtual
+EV-0263,Relevancia de los temas,5.0,Virtual
+EV-0264,Plataforma de conexión,5.0,Virtual
+EV-0264,Convocatoria,4.0,Virtual
+EV-0264,Conferencistas,4.0,Virtual
+EV-0264,Relevancia de los temas,5.0,Virtual
+EV-0265,Plataforma de conexión,5.0,Virtual
+EV-0265,Convocatoria,5.0,Virtual
+EV-0265,Conferencistas,5.0,Virtual
+EV-0265,Relevancia de los temas,5.0,Virtual
+EV-0266,Plataforma de conexión,4.0,Virtual
+EV-0266,Convocatoria,5.0,Virtual
+EV-0266,Conferencistas,5.0,Virtual
+EV-0266,Relevancia de los temas,5.0,Virtual
+EV-0267,Plataforma de conexión,5.0,Virtual
+EV-0267,Convocatoria,5.0,Virtual
+EV-0267,Conferencistas,5.0,Virtual
+EV-0267,Relevancia de los temas,5.0,Virtual
+EV-0268,Plataforma de conexión,4.0,Virtual
+EV-0268,Convocatoria,3.0,Virtual
+EV-0268,Conferencistas,4.0,Virtual
+EV-0268,Relevancia de los temas,4.0,Virtual
+EV-0269,Plataforma de conexión,5.0,Virtual
+EV-0269,Convocatoria,5.0,Virtual
+EV-0269,Conferencistas,5.0,Virtual
+EV-0269,Relevancia de los temas,5.0,Virtual
+EV-0270,Plataforma de conexión,5.0,Virtual
+EV-0270,Convocatoria,5.0,Virtual
+EV-0270,Conferencistas,5.0,Virtual
+EV-0270,Relevancia de los temas,5.0,Virtual
+EV-0271,Plataforma de conexión,5.0,Virtual
+EV-0271,Convocatoria,5.0,Virtual
+EV-0271,Conferencistas,5.0,Virtual
+EV-0271,Relevancia de los temas,5.0,Virtual
+EV-0272,Plataforma de conexión,5.0,Virtual
+EV-0272,Convocatoria,5.0,Virtual
+EV-0272,Conferencistas,5.0,Virtual
+EV-0272,Relevancia de los temas,5.0,Virtual
+EV-0273,Plataforma de conexión,5.0,Virtual
+EV-0273,Convocatoria,5.0,Virtual
+EV-0273,Conferencistas,5.0,Virtual
+EV-0273,Relevancia de los temas,5.0,Virtual
+EV-0274,Plataforma de conexión,4.0,Virtual
+EV-0274,Convocatoria,4.0,Virtual
+EV-0274,Conferencistas,5.0,Virtual
+EV-0274,Relevancia de los temas,5.0,Virtual
+EV-0275,Plataforma de conexión,5.0,Virtual
+EV-0275,Convocatoria,3.0,Virtual
+EV-0275,Conferencistas,5.0,Virtual
+EV-0275,Relevancia de los temas,5.0,Virtual
+EV-0276,Plataforma de conexión,5.0,Virtual
+EV-0276,Convocatoria,5.0,Virtual
+EV-0276,Conferencistas,5.0,Virtual
+EV-0276,Relevancia de los temas,5.0,Virtual
+EV-0277,Plataforma de conexión,4.0,Virtual
+EV-0277,Convocatoria,5.0,Virtual
+EV-0277,Conferencistas,5.0,Virtual
+EV-0277,Relevancia de los temas,5.0,Virtual
+EV-0278,Plataforma de conexión,5.0,Virtual
+EV-0278,Convocatoria,5.0,Virtual
+EV-0278,Conferencistas,5.0,Virtual
+EV-0278,Relevancia de los temas,5.0,Virtual
+EV-0279,Plataforma de conexión,4.0,Virtual
+EV-0279,Convocatoria,3.0,Virtual
+EV-0279,Conferencistas,4.0,Virtual
+EV-0279,Relevancia de los temas,5.0,Virtual
+EV-0280,Plataforma de conexión,5.0,Virtual
+EV-0280,Convocatoria,5.0,Virtual
+EV-0280,Conferencistas,5.0,Virtual
+EV-0280,Relevancia de los temas,5.0,Virtual
+EV-0281,Plataforma de conexión,5.0,Virtual
+EV-0281,Convocatoria,5.0,Virtual
+EV-0281,Conferencistas,5.0,Virtual
+EV-0281,Relevancia de los temas,5.0,Virtual
+EV-0282,Plataforma de conexión,5.0,Virtual
+EV-0282,Convocatoria,5.0,Virtual
+EV-0282,Conferencistas,5.0,Virtual
+EV-0282,Relevancia de los temas,5.0,Virtual
+EV-0283,Plataforma de conexión,4.0,Virtual
+EV-0283,Convocatoria,4.0,Virtual
+EV-0283,Conferencistas,4.0,Virtual
+EV-0283,Relevancia de los temas,5.0,Virtual
+EV-0284,Plataforma de conexión,5.0,Virtual
+EV-0284,Convocatoria,4.0,Virtual
+EV-0284,Conferencistas,5.0,Virtual
+EV-0284,Relevancia de los temas,5.0,Virtual
+EV-0285,Plataforma de conexión,5.0,Virtual
+EV-0285,Convocatoria,5.0,Virtual
+EV-0285,Conferencistas,5.0,Virtual
+EV-0285,Relevancia de los temas,5.0,Virtual
+EV-0286,Plataforma de conexión,4.0,Virtual
+EV-0286,Convocatoria,4.0,Virtual
+EV-0286,Conferencistas,3.0,Virtual
+EV-0286,Relevancia de los temas,3.0,Virtual
+EV-0287,Plataforma de conexión,5.0,Virtual
+EV-0287,Convocatoria,5.0,Virtual
+EV-0287,Conferencistas,5.0,Virtual
+EV-0287,Relevancia de los temas,5.0,Virtual
+EV-0288,Plataforma de conexión,5.0,Virtual
+EV-0288,Convocatoria,4.0,Virtual
+EV-0288,Conferencistas,5.0,Virtual
+EV-0288,Relevancia de los temas,5.0,Virtual
+EV-0289,Plataforma de conexión,4.0,Virtual
+EV-0289,Convocatoria,3.0,Virtual
+EV-0289,Conferencistas,4.0,Virtual
+EV-0289,Relevancia de los temas,5.0,Virtual
+EV-0290,Plataforma de conexión,4.0,Virtual
+EV-0290,Convocatoria,5.0,Virtual
+EV-0290,Conferencistas,4.0,Virtual
+EV-0290,Relevancia de los temas,5.0,Virtual
+EV-0291,Plataforma de conexión,5.0,Virtual
+EV-0291,Convocatoria,5.0,Virtual
+EV-0291,Conferencistas,5.0,Virtual
+EV-0291,Relevancia de los temas,5.0,Virtual
+EV-0292,Plataforma de conexión,5.0,Virtual
+EV-0292,Convocatoria,5.0,Virtual
+EV-0292,Conferencistas,5.0,Virtual
+EV-0292,Relevancia de los temas,5.0,Virtual
+EV-0293,Plataforma de conexión,4.0,Virtual
+EV-0293,Convocatoria,4.0,Virtual
+EV-0293,Conferencistas,5.0,Virtual
+EV-0293,Relevancia de los temas,5.0,Virtual
+EV-0294,Plataforma de conexión,4.0,Virtual
+EV-0294,Convocatoria,4.0,Virtual
+EV-0294,Conferencistas,5.0,Virtual
+EV-0294,Relevancia de los temas,5.0,Virtual
+EV-0295,Plataforma de conexión,5.0,Virtual
+EV-0295,Convocatoria,5.0,Virtual
+EV-0295,Conferencistas,5.0,Virtual
+EV-0295,Relevancia de los temas,5.0,Virtual
+EV-0296,Plataforma de conexión,5.0,Virtual
+EV-0296,Convocatoria,5.0,Virtual
+EV-0296,Conferencistas,5.0,Virtual
+EV-0296,Relevancia de los temas,5.0,Virtual
+EV-0297,Plataforma de conexión,5.0,Virtual
+EV-0297,Convocatoria,5.0,Virtual
+EV-0297,Conferencistas,5.0,Virtual
+EV-0297,Relevancia de los temas,5.0,Virtual
+EV-0298,Plataforma de conexión,5.0,Virtual
+EV-0298,Convocatoria,5.0,Virtual
+EV-0298,Conferencistas,5.0,Virtual
+EV-0298,Relevancia de los temas,4.0,Virtual
+EV-0299,Plataforma de conexión,4.0,Virtual
+EV-0299,Convocatoria,4.0,Virtual
+EV-0299,Conferencistas,4.0,Virtual
+EV-0299,Relevancia de los temas,4.0,Virtual
+EV-0300,Plataforma de conexión,5.0,Virtual
+EV-0300,Convocatoria,5.0,Virtual
+EV-0300,Conferencistas,5.0,Virtual
+EV-0300,Relevancia de los temas,5.0,Virtual
+EV-0301,Plataforma de conexión,4.0,Virtual
+EV-0301,Convocatoria,5.0,Virtual
+EV-0301,Conferencistas,5.0,Virtual
+EV-0301,Relevancia de los temas,5.0,Virtual
+EV-0302,Plataforma de conexión,4.0,Virtual
+EV-0302,Convocatoria,4.0,Virtual
+EV-0302,Conferencistas,5.0,Virtual
+EV-0302,Relevancia de los temas,5.0,Virtual
+EV-0303,Plataforma de conexión,5.0,Virtual
+EV-0303,Convocatoria,5.0,Virtual
+EV-0303,Conferencistas,5.0,Virtual
+EV-0303,Relevancia de los temas,5.0,Virtual
+EV-0304,Plataforma de conexión,5.0,Virtual
+EV-0304,Convocatoria,5.0,Virtual
+EV-0304,Conferencistas,5.0,Virtual
+EV-0304,Relevancia de los temas,5.0,Virtual
+EV-0305,Plataforma de conexión,5.0,Virtual
+EV-0305,Convocatoria,5.0,Virtual
+EV-0305,Conferencistas,5.0,Virtual
+EV-0305,Relevancia de los temas,5.0,Virtual
+EV-0306,Plataforma de conexión,4.0,Virtual
+EV-0306,Convocatoria,3.0,Virtual
+EV-0306,Conferencistas,4.0,Virtual
+EV-0306,Relevancia de los temas,5.0,Virtual
+EV-0307,Plataforma de conexión,5.0,Virtual
+EV-0307,Convocatoria,5.0,Virtual
+EV-0307,Conferencistas,5.0,Virtual
+EV-0307,Relevancia de los temas,5.0,Virtual
+EV-0308,Plataforma de conexión,5.0,Virtual
+EV-0308,Convocatoria,5.0,Virtual
+EV-0308,Conferencistas,5.0,Virtual
+EV-0308,Relevancia de los temas,5.0,Virtual
+EV-0309,Plataforma de conexión,5.0,Virtual
+EV-0309,Convocatoria,5.0,Virtual
+EV-0309,Conferencistas,5.0,Virtual
+EV-0309,Relevancia de los temas,5.0,Virtual
+EV-0310,Plataforma de conexión,5.0,Virtual
+EV-0310,Convocatoria,5.0,Virtual
+EV-0310,Conferencistas,5.0,Virtual
+EV-0310,Relevancia de los temas,5.0,Virtual
+EV-0311,Plataforma de conexión,5.0,Virtual
+EV-0311,Convocatoria,5.0,Virtual
+EV-0311,Conferencistas,5.0,Virtual
+EV-0311,Relevancia de los temas,5.0,Virtual
+EV-0312,Plataforma de conexión,5.0,Virtual
+EV-0312,Convocatoria,5.0,Virtual
+EV-0312,Conferencistas,5.0,Virtual
+EV-0312,Relevancia de los temas,5.0,Virtual
+EV-0313,Plataforma de conexión,5.0,Virtual
+EV-0313,Convocatoria,3.0,Virtual
+EV-0313,Conferencistas,3.0,Virtual
+EV-0313,Relevancia de los temas,5.0,Virtual
+EV-0314,Plataforma de conexión,5.0,Virtual
+EV-0314,Convocatoria,4.0,Virtual
+EV-0314,Conferencistas,5.0,Virtual
+EV-0314,Relevancia de los temas,5.0,Virtual
+EV-0315,Plataforma de conexión,5.0,Virtual
+EV-0315,Convocatoria,5.0,Virtual
+EV-0315,Conferencistas,5.0,Virtual
+EV-0315,Relevancia de los temas,5.0,Virtual
+EV-0316,Plataforma de conexión,5.0,Virtual
+EV-0316,Convocatoria,5.0,Virtual
+EV-0316,Conferencistas,3.0,Virtual
+EV-0316,Relevancia de los temas,3.0,Virtual
+EV-0317,Plataforma de conexión,5.0,Virtual
+EV-0317,Convocatoria,5.0,Virtual
+EV-0317,Conferencistas,5.0,Virtual
+EV-0317,Relevancia de los temas,5.0,Virtual
+EV-0318,Plataforma de conexión,5.0,Virtual
+EV-0318,Convocatoria,5.0,Virtual
+EV-0318,Conferencistas,5.0,Virtual
+EV-0318,Relevancia de los temas,5.0,Virtual

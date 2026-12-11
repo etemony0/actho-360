@@ -1,0 +1,339 @@
+<title>Cómo construimos ACTHO 360</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: una columna de lectura con una línea de tiempo proporcional arriba; cada bloque del pitch es una fila "decir | mostrar". */
+:root {
+  --bg: #f6f5fa; --surface: #ffffff; --ink: #1c1633; --muted: #5f5a73; --line: #e3dfee;
+  --accent: #5a1fc0; --accent-soft: #efe8fb; --warm: #e2560f; --warm-soft: #fdeee6; --ok: #11815f;
+  --say: #f3effc; --show: #eef6f6;
+  --display: "Sora", "Segoe UI", system-ui, sans-serif;
+  --body: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #14111d; --surface: #1d1929; --ink: #ece8f6; --muted: #a8a1bd; --line: #332d45;
+  --accent: #b291ff; --accent-soft: #2a2140; --warm: #ff8a4c; --warm-soft: #3a2418; --ok: #4fd1a5;
+  --say: #241d36; --show: #182629; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #14111d; --surface: #1d1929; --ink: #ece8f6; --muted: #a8a1bd; --line: #332d45;
+  --accent: #b291ff; --accent-soft: #2a2140; --warm: #ff8a4c; --warm-soft: #3a2418; --ok: #4fd1a5;
+  --say: #241d36; --show: #182629; color-scheme: dark; }
+
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 400 15px/1.6 var(--body); }
+.wrap { max-width: 1080px; margin: 0 auto; padding-block: 40px 80px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: flex; flex-direction: column; gap: 40px; }
+h1, h2, h3 { font-family: var(--display); margin: 0; text-wrap: balance; line-height: 1.2; }
+h1 { font-size: clamp(28px, 4.4vw, 42px); font-weight: 700; letter-spacing: -.01em; }
+h2 { font-size: 22px; font-weight: 700; }
+h3 { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+p { margin: 0; }
+ul, ol { margin: 0; padding-left: 20px; }
+li + li { margin-top: 6px; }
+code, kbd { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: .88em; background: var(--accent-soft); color: var(--accent); padding: 1px 6px; border-radius: 5px; }
+b { font-weight: 600; }
+.lede { color: var(--muted); max-width: 68ch; font-size: 16px; }
+header.top { display: flex; flex-direction: column; gap: 14px; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px; }
+.tag { font-size: 12px; font-weight: 600; padding: 4px 11px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
+.tag.warm { background: var(--warm-soft); color: var(--warm); }
+
+/* Línea de tiempo: el ancho de cada tramo es su duración real. */
+.timeline { display: flex; flex-direction: column; gap: 10px; }
+.bar { display: flex; gap: 3px; height: 46px; }
+.bar a { flex: var(--s) 1 0; min-width: 0; background: var(--accent); color: #fff; border-radius: 6px; padding: 5px 7px; text-decoration: none; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; }
+.bar a.demo { background: var(--warm); }
+.bar a span { font-size: 11px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar a small { font-size: 10px; opacity: .85; font-variant-numeric: tabular-nums; }
+.bar a:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: 12.5px; color: var(--muted); }
+.legend i { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+
+/* Bloques del pitch */
+.block { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 16px; scroll-margin-top: 16px; }
+.block-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 16px; }
+.time { font-family: var(--display); font-weight: 600; font-size: 14px; color: var(--accent); font-variant-numeric: tabular-nums; }
+.block.is-demo .time { color: var(--warm); }
+.who { font-size: 12.5px; color: var(--muted); }
+.who code { font-size: 12px; }
+.corto { font-size: 11.5px; font-weight: 600; padding: 2px 9px; border-radius: 999px; border: 1px solid var(--ok); color: var(--ok); margin-left: auto; }
+.corto.no { border-color: var(--line); color: var(--muted); }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 14px; }
+.say, .show { border-radius: 10px; padding: 16px 18px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.say { background: var(--say); }
+.show { background: var(--show); }
+.say blockquote { margin: 0; font-size: 15.5px; line-height: 1.65; }
+.say blockquote + blockquote { margin-top: 4px; }
+.show ol li::marker { color: var(--muted); font-weight: 600; }
+.keys { display: flex; flex-wrap: wrap; gap: 8px; }
+.key { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; font-size: 13px; }
+.key b { font-family: var(--display); color: var(--warm); margin-right: 4px; }
+.tip { font-size: 13px; color: var(--muted); border-left: 3px solid var(--line); padding-left: 10px; }
+
+/* Secciones de apoyo */
+section.part { display: flex; flex-direction: column; gap: 16px; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 14px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.card h4 { margin: 0; font-family: var(--display); font-size: 15px; font-weight: 600; }
+.card p { color: var(--muted); font-size: 14px; }
+.check { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.check li { display: grid; grid-template-columns: 22px 1fr; gap: 8px; margin: 0; }
+.check li::before { content: ""; width: 16px; height: 16px; border: 2px solid var(--accent); border-radius: 4px; margin-top: 3px; }
+.check li.pend::before { border-color: var(--warm); background: var(--warm-soft); }
+.table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: 12px; color: var(--muted); font-weight: 600; }
+tr:last-child td { border-bottom: 0; }
+.pend-txt { color: var(--warm); font-weight: 600; }
+@media (max-width: 640px) { .bar a span { display: none; } .bar { height: 30px; } .corto { margin-left: 0; } }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+.say ul, .show ul { display: flex; flex-direction: column; gap: 6px; }
+.say li + li, .show li + li { margin-top: 0; }
+.card p { color: var(--ink); }
+</style>
+<div class="wrap">
+  <header class="top">
+    <div class="meta"><span class="tag">Reto Estudia · ACTHO</span><span class="tag">21 – 28 de noviembre de 2026</span><span class="tag warm">10 pasos, del reto a la entrega</span></div>
+    <h1>Cómo construimos ACTHO 360</h1>
+    <p class="lede">El recorrido completo del proyecto, en el orden en que se hizo: qué se buscaba en cada paso, qué se hizo, qué resultó y qué se decidió. Al final están las respuestas del formulario del reto, conectadas con estos pasos.</p>
+  </header>
+
+  <nav class="timeline" aria-label="Pasos del proyecto">
+    <div class="bar">
+      <a href="#p1" style="--s:10"><span>1 Reto</span><small>Entender</small></a>
+      <a href="#p2" style="--s:10"><span>2 Datos</span><small>Diagnóstico</small></a>
+      <a href="#p3" style="--s:14"><span>3 Limpieza</span><small>Unir</small></a>
+      <a href="#p4" style="--s:10"><span>4 Hallazgos</span><small>Analizar</small></a>
+      <a href="#p5" style="--s:12"><span>5 Riesgo</span><small>Modelo</small></a>
+      <a href="#p6" class="demo" style="--s:8"><span>6 Prototipo</span><small>Probar</small></a>
+      <a href="#p7" class="demo" style="--s:16"><span>7 MVP</span><small>Construir</small></a>
+      <a href="#p8" class="demo" style="--s:10"><span>8 Pruebas</span><small>Validar</small></a>
+      <a href="#p9" style="--s:10"><span>9 Más allá</span><small>Ampliar</small></a>
+      <a href="#p10" style="--s:8"><span>10 Entrega</span><small>Presentar</small></a>
+    </div>
+    <div class="legend"><span><i style="background:var(--accent)"></i>Datos y análisis</span><span><i style="background:var(--warm)"></i>Producto</span></div>
+  </nav>
+
+  <!-- 1 -->
+  <article class="block" id="p1">
+    <div class="block-head"><span class="time">Paso 1</span><h2>Entender el reto</h2></div>
+    <div class="cols">
+      <div class="say"><h3>Qué hicimos</h3>
+        <ul>
+          <li>Leímos los documentos de ACTHO: <i>Resultados esperados</i>, <i>Gestión de la información y dificultades</i>, el procedimiento comercial de Zoho y el diagrama del proceso.</li>
+          <li>Identificamos los usuarios (Junta y Dirección, equipo comercial y ejecutivas, Experiencias, Comunicaciones), las preguntas que debía responder el tablero, los indicadores, los 8 segmentos de comunicaciones y los 6 entregables.</li>
+          <li>Lo resumimos en una lista de "qué deben ver" para decidir qué construir.</li>
+        </ul>
+      </div>
+      <div class="show"><h3>Resultado y decisión</h3>
+        <p>Una lista de 17 cosas que el tablero debía mostrar y 10 indicadores, que fue la guía de todo el proyecto.</p>
+        <p class="tip">Decisión: la retención y el NPS 2027 son la meta de ACTHO, así que todo debía llevar a una acción concreta: a quién contactar y qué decirle.</p>
+        <div class="keys"><span class="key"><b>6</b>entregables</span><span class="key"><b>8</b>segmentos</span></div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 2 -->
+  <article class="block" id="p2">
+    <div class="block-head"><span class="time">Paso 2</span><h2>Diagnóstico de los datos</h2></div>
+    <div class="cols">
+      <div class="say"><h3>Qué hicimos</h3>
+        <ul>
+          <li>Inventariamos las fuentes: el exporte del CRM Zoho, el Excel de asistencia 2026, tres archivos de encuestas post-evento y el instrumento de la encuesta de 90 días (sin respuestas).</li>
+          <li>Revisamos columna por columna qué traía cada una y qué problemas tenía.</li>
+          <li>Comparamos los totales de ACTHO con lo que realmente había en los datos.</li>
+        </ul>
+      </div>
+      <div class="show"><h3>Resultado</h3>
+        <ul>
+          <li>Tildes dañadas (Bogotﾃ｡), tipo y categoría de membresía intercambiados, empresas duplicadas, una fecha de afiliación en 2066 y ningún registro de fecha o motivo de cancelación.</li>
+          <li>34 hojas de asistencia con 13 formatos distintos.</li>
+          <li>Encuestas que no dicen a qué evento corresponden.</li>
+          <li><b>La hoja GENERAL de asistencia contaba 1.285; evento por evento eran 2.120.</b></li>
+        </ul>
+        <div class="keys"><span class="key"><b>1.285 → 2.120</b>asistencias reales</span></div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 3 -->
+  <article class="block" id="p3">
+    <div class="block-head"><span class="time">Paso 3</span><h2>Limpieza y modelo de datos integrado</h2></div>
+    <div class="cols">
+      <div class="say"><h3>Qué hicimos</h3>
+        <ul>
+          <li>Programamos en Python (pandas) un proceso que lee los exportes tal como ACTHO los descarga y aplica las correcciones de forma automática.</li>
+          <li>Cada columna de asistencia se lee por su nombre y no por su posición, para soportar los 13 formatos.</li>
+          <li>Unimos las tres fuentes con un código común: <code>id_empresa</code> y <code>id_persona</code>.</li>
+          <li>Definimos reglas de negocio: afiliado vigente = Activo, Pronto a Expirar o Periodo de Gracia; un registro principal por empresa; cada encuesta se asigna a un evento por fecha (hasta 7 días), modalidad y ciudad.</li>
+          <li>Cada corrección queda registrada con el problema, la regla y los registros afectados.</li>
+        </ul>
+      </div>
+      <div class="show"><h3>Resultado y decisión</h3>
+        <p>Un modelo en estrella de 8 tablas en CSV (empresas, eventos, asistencias, encuestas, aspectos, membresías, temas y NPS de 90 días), listo también para Power BI.</p>
+        <p class="tip">Decisión: no usar la hoja GENERAL y contar las asistencias directamente en cada evento.</p>
+        <div class="keys"><span class="key"><b>35</b>reglas de calidad</span><span class="key"><b>8</b>tablas</span><span class="key"><b>10 s</b>por corrida</span></div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 4 -->
+  <article class="block" id="p4">
+    <div class="block-head"><span class="time">Paso 4</span><h2>Indicadores y hallazgos</h2></div>
+    <div class="cols">
+      <div class="say"><h3>Qué hicimos</h3>
+        <ul>
+          <li>Calculamos los indicadores del reto: afiliados vigentes por nivel, tipo, sector y ciudad; vencimientos a 30, 60 y 90 días; uso de servicios en el trimestre; satisfacción y NPS por evento; altas y retiros por mes.</li>
+          <li>Cruzamos participación, satisfacción y renovación para responder si están relacionadas.</li>
+        </ul>
+      </div>
+      <div class="show"><h3>Resultado</h3>
+        <ul>
+          <li><b>Quien participa, se queda:</b> asistió el 79 % de los afiliados activos y solo el 17 % de los que cancelaron.</li>
+          <li>La satisfacción es alta (4,8 sobre 5): el problema es la participación.</li>
+          <li>720 empresas no afiliadas asistieron a eventos: una base para crecer.</li>
+        </ul>
+        <div class="keys"><span class="key"><b>79 % vs 17 %</b>activos vs cancelados</span></div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 5 -->
+  <article class="block" id="p5">
+    <div class="block-head"><span class="time">Paso 5</span><h2>Modelo de riesgo de no renovación</h2></div>
+    <div class="cols">
+      <div class="say"><h3>Qué hicimos</h3>
+        <ul>
+          <li>Entrenamos una regresión logística con las 42 empresas que dejaron de renovar en 2026 y los 474 afiliados vigentes, midiendo los 60 días previos a cada decisión.</li>
+          <li>Lo validamos con datos que el modelo no había visto (validación cruzada en 5 partes).</li>
+          <li>Definimos el semáforo frente a la tasa normal de pérdida (8,1 %): alto al doble o más, medio por encima de lo normal y bajo por debajo.</li>
+        </ul>
+      </div>
+      <div class="show"><h3>Resultado y aprendizaje</h3>
+        <p>AUC de 0,81: el 20 % que el modelo marca como más riesgoso concentró el 57 % de las pérdidas.</p>
+        <p class="tip">Aprendizaje: la primera versión daba un AUC de 0,89, pero estaba sesgada porque comparaba ventanas de tiempo de distinto largo. La corregimos y nos quedamos con el resultado honesto. También dejamos por fuera los campos vacíos del CRM, que delataban a las canceladas por cómo se capturaron.</p>
+        <div class="keys"><span class="key"><b>57 %</b>de las pérdidas en el 20 % más riesgoso</span></div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 6 -->
+  <article class="block is-demo" id="p6">
+    <div class="block-head"><span class="time">Paso 6</span><h2>Primer prototipo del tablero</h2></div>
+    <div class="cols">
+      <div class="say"><h3>Qué hicimos</h3>
+        <ul>
+          <li>Armamos un primer tablero en línea con las cinco vistas (resumen, cartera y riesgo, eventos, comunicaciones y calidad) para validar qué mostrar y cómo.</li>
+        </ul>
+      </div>
+      <div class="show"><h3>Aprendizaje y decisión</h3>
+        <p>Sirvió para validar los contenidos, pero mostró tres límites: no podía controlar qué ve cada área, no se actualizaba solo y no permitía registrar la gestión de las ejecutivas.</p>
+        <p class="tip">Decisión: construir una aplicación web propia, donde los permisos, la actualización y el registro estén resueltos desde el servidor.</p>
+      </div>
+    </div>
+  </article>
+
+  <!-- 7 -->
+  <article class="block is-demo" id="p7">
+    <div class="block-head"><span class="time">Paso 7</span><h2>El MVP: la aplicación web ACTHO 360</h2></div>
+    <div class="cols">
+      <div class="say"><h3>Qué construimos</h3>
+        <ul>
+          <li><b>Acceso por área:</b> 7 roles con permisos aplicados en el servidor; por ejemplo, la ejecutiva solo recibe su cartera y la Junta solo ve cifras agregadas.</li>
+          <li><b>Vistas:</b> resumen ejecutivo, cartera y riesgo con ficha y guion de llamada, eventos y satisfacción, comunicaciones con segmentos exportables, calidad de datos y gobierno de datos con auditoría.</li>
+          <li><b>Filtros</b> por ejecutiva, nivel, tipo, sector, ciudad, tamaño, riesgo, vencimiento, participación, periodo, línea, formato y modalidad.</li>
+          <li><b>Actualización automática:</b> la app detecta los exportes nuevos, corre la limpieza y recalcula todo en segundos.</li>
+          <li><b>Identidad de ACTHO:</b> colores, logo y tipografía de su presentación comercial 2027.</li>
+        </ul>
+      </div>
+      <div class="show"><h3>Con qué</h3>
+        <p>Node.js y Express para el servidor, HTML, CSS y JavaScript para la interfaz, d3 para los gráficos y el proceso de Python del paso 3. Todo es software gratuito y no requiere base de datos.</p>
+        <div class="keys"><span class="key"><b>7</b>roles</span><span class="key"><b>8</b>vistas</span><span class="key"><b>0</b>licencias</span></div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 8 -->
+  <article class="block is-demo" id="p8">
+    <div class="block-head"><span class="time">Paso 8</span><h2>Pruebas y correcciones</h2></div>
+    <div class="cols">
+      <div class="say"><h3>Qué probamos</h3>
+        <ul>
+          <li><b>Permisos:</b> que una ejecutiva no pueda ver otra cartera aunque cambie la dirección web.</li>
+          <li><b>Actualización:</b> al guardar un exporte, el tablero se actualizó solo en 39 segundos.</li>
+          <li><b>Cifras:</b> revisamos cada pantalla y comparamos los números entre vistas.</li>
+          <li><b>Pantallas:</b> en computador y en celular, con cada rol.</li>
+        </ul>
+      </div>
+      <div class="show"><h3>Qué corregimos</h3>
+        <ul>
+          <li>Cifras que no cuadraban entre pantallas (vencimientos que incluían el periodo de gracia, conteos distintos de respuestas de satisfacción).</li>
+          <li>Un segmento de insatisfechos que salía vacío, porque las calificaciones de ACTHO son muy altas.</li>
+          <li>Textos cortados, tablas que no cabían y términos técnicos poco claros.</li>
+          <li>Ciudades mal escritas en asistencia y encuestas.</li>
+        </ul>
+      </div>
+    </div>
+  </article>
+
+  <!-- 9 -->
+  <article class="block" id="p9">
+    <div class="block-head"><span class="time">Paso 9</span><h2>Más allá del MVP</h2></div>
+    <div class="cols">
+      <div class="say"><h3>Qué agregamos</h3>
+        <ul>
+          <li><b>Seguimiento de la renovación de diciembre:</b> las ejecutivas registran cada gestión (contactado, propuesta, renovó, no renueva y su motivo) y el CRM confirma el resultado con cada exporte. Es la historia de renovaciones que ACTHO hoy no tiene.</li>
+          <li><b>Informe para la Junta:</b> 6 páginas en PDF con cifras agregadas y propuestas para decisión, que se escribe solo con los datos del día.</li>
+          <li><b>Diccionario de datos:</b> las 166 columnas documentadas, en la app y en Excel, que se regenera con cada carga.</li>
+        </ul>
+      </div>
+      <div class="show"><h3>Por qué</h3>
+        <p>Cerraban el ciclo de "dato a acto": no basta con ver el riesgo, hay que registrar qué se hizo y aprender de por qué se van los afiliados.</p>
+        <div class="keys"><span class="key"><b>302</b>afiliados en seguimiento</span><span class="key"><b>166</b>columnas documentadas</span></div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 10 -->
+  <article class="block" id="p10">
+    <div class="block-head"><span class="time">Paso 10</span><h2>Entrega y próximos pasos</h2></div>
+    <div class="cols">
+      <div class="say"><h3>Qué preparamos</h3>
+        <ul>
+          <li>Pitch de 5 y de 10 minutos, presentación de 8 diapositivas y preguntas probables del jurado.</li>
+          <li>Entregables en la carpeta <code>entregables/</code>: informe, diccionario, guiones y presentación.</li>
+        </ul>
+      </div>
+      <div class="show"><h3>Para que ACTHO lo use</h3>
+        <ul>
+          <li>Instalarlo en un servidor con HTTPS y usuarios reales.</li>
+          <li>Agregar la carga de exportes desde la misma app.</li>
+          <li>Aplicar las recomendaciones de captura, empezando por la fecha y el motivo de cancelación en Zoho.</li>
+          <li>Más adelante, conectarse directo a la API de Zoho y recibir la encuesta de 90 días.</li>
+        </ul>
+      </div>
+    </div>
+  </article>
+
+  <!-- Formulario -->
+  <section class="part" id="formulario">
+    <h2>Respuestas para el formulario del reto</h2>
+    <div class="grid2">
+      <div class="card"><h4>¿Cuál es la solución que propone el equipo?</h4>
+        <p>ACTHO 360, una aplicación web que une la afiliación (CRM Zoho), la participación (asistencia) y la satisfacción (encuestas) con un código común por empresa y por persona. Muestra a cada área solo lo que necesita, calcula con un modelo predictivo qué afiliados tienen más riesgo de no renovar y le da a cada ejecutiva una lista priorizada, con la próxima acción y el guion de la llamada. Ayuda porque el riesgo principal de ACTHO es la participación, no la satisfacción: 394 de 474 afiliados no usaron ningún servicio en 90 días y 302 membresías vencen el 31 de diciembre. Con la herramienta, ACTHO puede actuar a tiempo.</p></div>
+      <div class="card"><h4>¿Qué construirán como MVP?</h4>
+        <p>Una aplicación web con acceso por área que: (1) limpia y une automáticamente los exportes que ACTHO ya genera; (2) muestra un resumen ejecutivo con filtros por ejecutiva, nivel, tipo, sector, ciudad y tamaño; (3) calcula un semáforo de riesgo de no renovación; (4) ofrece a cada ejecutiva su cartera priorizada con ficha y guion de llamada; (5) entrega segmentos exportables para Comunicaciones; (6) se actualiza sola con cada exporte; y (7) documenta el diccionario de datos, la calidad y las recomendaciones de captura.</p></div>
+      <div class="card"><h4>Actividades</h4>
+        <p><b>1.</b> Diagnóstico y limpieza de las tres fuentes, con reglas automáticas documentadas (pasos 2 y 3).<br>
+        <b>2.</b> Modelo de datos integrado e indicadores del reto (pasos 3 y 4).<br>
+        <b>3.</b> Desarrollo y validación del modelo de riesgo de no renovación (paso 5).<br>
+        <b>4.</b> Desarrollo de la aplicación web por área, con permisos, filtros y actualización automática (pasos 6 y 7).<br>
+        <b>5.</b> Pruebas con cada rol, verificación de cifras y ajustes (paso 8).</p></div>
+      <div class="card"><h4>¿Qué recursos necesitan?</h4>
+        <p><b>Datos:</b> exportes anonimizados del CRM, asistencia 2026 y encuestas del paquete del reto. <b>Información:</b> documentos de ACTHO (resultados esperados, dificultades, procedimiento comercial, equivalencias de la oferta 2027). <b>Equipos:</b> computadores del equipo. <b>Software gratuito:</b> Python (pandas, NumPy, openpyxl), Node.js (Express), d3 y un navegador web. <b>Para producción:</b> un servidor pequeño o una máquina virtual en la nube. <b>Apoyo:</b> validación de reglas y cifras con el equipo de ACTHO.</p></div>
+      <div class="card"><h4>¿Cómo comprobarán que funciona?</h4>
+        <p><b>Prueba:</b> darle a una ejecutiva su usuario y pedirle que, en menos de 5 minutos y sin capacitación, identifique los 5 afiliados que debe llamar primero, explique por qué están en riesgo y registre la gestión de uno. <b>Resultado esperado:</b> que lo logre solo con la app, que vea únicamente su cartera y que la gestión aparezca en el avance de la renovación que ve la Dirección. <b>Además:</b> las cifras coinciden con las fuentes (2.120 asistencias reales), el tablero se actualiza solo en menos de un minuto al guardar un exporte, y el semáforo concentra el 57 % de las pérdidas en el 20 % más riesgoso (al azar sería el 20 %).</p></div>
+    </div>
+  </section>
+</div>
